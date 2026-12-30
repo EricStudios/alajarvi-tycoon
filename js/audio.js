@@ -1,0 +1,57 @@
+// Äänet: musiikki (oma kappale joka alueelle), taustaäänet ja tehosteet WebAudiolla
+(function(g){
+const A=g.SND={},LS={};let ctx,mBus,sBus,aBus,vBus,dry,wet,duck,sprite,meta,loops,cur=null,want=null,amb=null,wantAmb=null,ready=0,hidden=false,ever=0,gest=-1e4,ph=0,back=null,tArg=null,wd=0,mark=null,dc=null;
+const bufs=new Map(),S=()=>g.GAME.S.set;
+// purku erillisellä kontekstilla: puretut äänet säilyvät, vaikka soittokonteksti suljetaan
+const dec=async u=>{const r=await fetch(u);if(!r.ok)throw Error(u);const b=await r.arrayBuffer();dc||=new(g.OfflineAudioContext||g.webkitOfflineAudioContext)(2,64,44100);return new Promise((ok,no)=>{const q=dc.decodeAudioData(b,ok,no);q&&q.catch&&q.catch(no)})};
+// iPhone: 'ambient' soi muiden sovellusten rinnalla eikä tee peliäänestä mediasoitinta lukitusnäytölle tai Dynamic Islandiin
+A.sess=off=>{try{if(navigator.audioSession)navigator.audioSession.type=!off&&S().sil?'playback':'ambient'}catch(e){}try{const m=navigator.mediaSession;if(m){m.metadata=null;m.playbackState='none'}}catch(e){}};
+A.on=()=>!!ctx;
+A.start=()=>{gest=performance.now();ever=1;if(hidden)return;if(!ctx||ctx.state==='closed')return build();const c=ctx,t=performance.now();
+ if(c.state!=='running'){const q=c.resume();q&&q.catch(()=>{});mark=null;clearTimeout(wd);wd=setTimeout(()=>{if(ctx===c&&!hidden&&c.state!=='running')rebuild()},1500);return}
+ // iPhonen vika: tila on "running", mutta kello seisoo ja ääntä ei kuulu
+ if(mark&&t-mark.p>1500){const st=c.currentTime-mark.t<.05;mark={t:c.currentTime,p:t};if(st)rebuild()}else if(!mark)mark={t:c.currentTime,p:t}};
+const kill=()=>{const c=ctx;if(!c)return;if(cur)back={n:cur.name,b:Math.max(0,c.currentTime-cur.t0)};ctx=A.ctx=null;cur=amb=null;mark=null;clearTimeout(wd);c.onstatechange=null;try{c.suspend().catch(()=>{})}catch(e){}try{c.close().catch(()=>{})}catch(e){}};
+const rebuild=()=>{kill();build()};
+const build=async()=>{const C=g.AudioContext||g.webkitAudioContext;if(!C)return;A.sess();ctx=new C({latencyHint:'interactive'});A.ctx=ctx;for(const k in last)delete last[k];const c0=ctx;const kick=()=>{if(ctx===c0&&!hidden&&c0.state!=='running'){const q=c0.resume();q&&q.catch(()=>{})}};kick();setTimeout(kick,260);c0.onstatechange=()=>{if(ctx===c0&&!hidden&&c0.state!=='running')setTimeout(kick,400)};
+ const comp=ctx.createDynamicsCompressor();comp.threshold.value=-9;comp.ratio.value=5;comp.connect(ctx.destination);
+ duck=ctx.createGain();duck.connect(comp);mBus=ctx.createGain();mBus.connect(duck);sBus=ctx.createGain();dry=ctx.createGain();wet=ctx.createGain();wet.gain.value=0;sBus.connect(dry);dry.connect(comp);{const h=ctx.createBiquadFilter(),l=ctx.createBiquadFilter(),b=ctx.createBiquadFilter();h.type='highpass';h.frequency.value=520;l.type='lowpass';l.frequency.value=3100;b.type='peaking';b.frequency.value=1700;b.gain.value=7;b.Q.value=1.1;sBus.connect(h);h.connect(l);l.connect(b);b.connect(wet);wet.connect(comp)}vBus=ctx.createGain();vBus.connect(comp);aBus=ctx.createGain();aBus.connect(comp);A.vol();if(held)A.hold(held);if(ph)A.phone(ph);
+ if(ready){if(want)A.music(want,1);if(wantAmb)A.amb(wantAmb,1);if(tArg)A.tune(...tArg);if(A.onback)A.onback();return}if(A.ld)return;A.ld=1;
+ try{[meta,loops]=await Promise.all(['audio/sfx/sfx.json','audio/music/loops.json'].map(u=>fetch(u).then(r=>r.json())));A.loops=loops;ready=1;if(want)A.music(want,1);if(wantAmb)A.amb(wantAmb,1);sprite=await dec('audio/sfx/sfx.mp3')}catch(e){A.ld=0;console.warn('Ääniä ei saatu ladattua',e&&e.message)}};
+A.vol=()=>{if(!ctx)return;const s=S(),t=ctx.currentTime;mBus.gain.setTargetAtTime(s.mus*s.mus*.95,t,.05);sBus.gain.setTargetAtTime(s.sfx*s.sfx*1.1,t,.05);aBus.gain.setTargetAtTime(s.amb*s.amb*1.1*(held?.0:1),t,.05);vBus.gain.setTargetAtTime(Math.min(1.2,(s.voi??.9)*1.25),t,.05)};let held=0;
+// puheraita (mainokset), musiikin pysäytys, puhelinsuodin, muminat ja puhelimen omat sävelet
+A.hold=on=>{held=on;if(!ctx)return;const t=ctx.currentTime;duck.gain.cancelScheduledValues(t);duck.gain.setTargetAtTime(on===1?0:on?on:1,t,.08);A.vol()};
+const clips={};A.clipLoad=u=>ever?clips[u]||=dec(u).catch(e=>{delete clips[u];throw e}):Promise.reject(Error('ei ääntä'));
+A.clip=async(u,off=0)=>{const b=await A.clipLoad(u);if(!ctx)throw Error('piilossa');const s=ctx.createBufferSource();s.buffer=b;s.connect(vBus);s.start(0,Math.max(0,off));return{stop(){try{s.stop()}catch(e){}}}};
+A.phone=on=>{ph=on;if(!ctx)return;const t=ctx.currentTime;dry.gain.setTargetAtTime(on?0:1,t,.03);wet.gain.setTargetAtTime(on?1.25:0,t,.03)};
+const osc=(f,t,d,ty,v,to=sBus)=>{const o=ctx.createOscillator(),e=ctx.createGain();o.type=ty;o.frequency.setValueAtTime(f,t);e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(v,t+.008);e.gain.exponentialRampToValueAtTime(.0008,t+d);o.connect(e);e.connect(to);o.start(t);o.stop(t+d+.02);return o};
+const mute=()=>ctx.state!=='running'&&performance.now()-gest>600;
+A.blip=(f,v=.07)=>{if(!ctx||hidden||S().sfx<=0||mute())return;const t=ctx.currentTime,o=osc(f,t,.075,'triangle',v);o.frequency.exponentialRampToValueAtTime(f*.86,t+.07)};
+A.beep=(f,d=.1,ty='square',v=.08,to)=>{if(!ctx||hidden||mute())return;const t=ctx.currentTime,o=osc(f,t,d,ty,v);if(to)o.frequency.exponentialRampToValueAtTime(to,t+d)};
+let seq=null;const NT={C:0,D:2,E:4,F:5,G:7,A:9,B:11},fq=n=>{const m=n.match(/^([A-G])([#b]?)(\d)$/);return m?440*Math.pow(2,(NT[m[1]]+(m[2]==='#'?1:m[2]==='b'?-1:0)+(+m[3]+1)*12-69)/12):0};
+// tune: [bpm, johtoääni, basso, aaltomuoto, luuppi]; askel on kahdeksasosa, '.' tauko ja '-' pidennys
+A.tune=(T,loop=T[4]!==0)=>{A.tuneOff();tArg=[T,loop];if(!ctx)return;const L=T[1].trim().split(/\s+/),B=(T[2]||'').trim().split(/\s+/),st=30/T[0],q=seq={i:0,at:ctx.currentTime+.06};const go=()=>{if(seq!==q||!ctx)return;while(q.at<ctx.currentTime+.35){const k=q.i%L.length;if(!loop&&q.i>=L.length){seq=tArg=null;return}const len=(a,k)=>{let n=1;while(a[(k+n)%a.length]==='-'&&n<8)n++;return n};if(L[k]&&fq(L[k]))osc(fq(L[k]),q.at,st*len(L,k)*1.05,T[3]||'square',.055);const b=B[q.i%B.length];if(b&&fq(b))osc(fq(b),q.at,st*len(B,q.i%B.length),'triangle',.13);q.i++;q.at+=st}setTimeout(go,90)};go()};A.tuneOff=()=>{seq=tArg=null};A.tuneOn=()=>!!seq;
+// piilossa: ääni suljetaan kokonaan, ettei puhelimeen jää soitinta päälle. Palatessa kaikki rakennetaan uudelleen samasta kohdasta.
+A.hide=h=>{h=!!h;if(h===hidden)return;hidden=h;if(!ever)return;if(h){kill();A.sess(1);for(const k of[...bufs.keys()])if(k!=='m'+want&&k!=='a'+wantAmb)bufs.delete(k)}else build()};
+addEventListener('pagehide',()=>A.hide(true));addEventListener('freeze',()=>A.hide(true));addEventListener('pageshow',()=>A.hide(document.hidden));
+// iPhone avaa äänen vain sormen nostosta tai klikkauksesta
+for(const e of['touchend','click','keydown'])document.addEventListener(e,()=>{if(ever)A.start()},{capture:true,passive:true});
+// tehosteet
+const last={};
+A.play=(n,o={})=>{if(n==='coin')n=['coin1','coin2','coin3'][Math.random()*3|0];if(!ctx||!sprite||S().sfx<=0||hidden||mute())return;const m=meta.sfx[n];if(!m)return;const t=ctx.currentTime;if(last[n]&&t-last[n]<(o.gap??.045))return;last[n]=t;const b=ctx.createBufferSource();b.buffer=sprite;b.playbackRate.value=(o.rate||1)*(o.vary===0?1:1+(Math.random()-.5)*.08);const v=ctx.createGain();v.gain.value=o.v??.8;b.connect(v);let end=v;if(o.pan&&ctx.createStereoPanner){const p=ctx.createStereoPanner();p.pan.value=o.pan;v.connect(p);end=p}end.connect(sBus);b.start(t+(o.at||0),m[0],m[1]+.04)};
+A.coin=()=>A.play(['coin1','coin2','coin3'][Math.random()*3|0],{v:.35,gap:.07,rate:.95+Math.random()*.2});
+A.duck=(v,s)=>{if(!ctx)return;const t=ctx.currentTime;duck.gain.cancelScheduledValues(t);duck.gain.setTargetAtTime(v,t,.06);duck.gain.setTargetAtTime(1,t+s,.4)};
+// luupit: tiedostossa .1 s alkunostoa, saumakohta näytteen tarkkuudella
+const loop=async(kind,name,url,L)=>{const k=kind+name;if(!bufs.has(k)){bufs.set(k,dec(url).catch(e=>{bufs.delete(k);throw e}));const ks=[...bufs.keys()].filter(x=>x.startsWith(kind));if(ks.length>2)bufs.delete(ks[0])}const c=ctx,b=await bufs.get(k);if(!ctx||ctx!==c)throw 0;const s=ctx.createBufferSource();s.buffer=b;s.loop=true;s.loopStart=.1;s.loopEnd=Math.min(.1+L,b.duration);const v=ctx.createGain();v.gain.value=0;s.connect(v);return{s,v,name,L}};
+const stop=(x,f)=>{if(!x||!ctx)return;const t=ctx.currentTime;x.v.gain.cancelScheduledValues(t);x.v.gain.setTargetAtTime(0,t,f/3);x.s.stop(t+f*1.6)};
+A.now=()=>want;
+A.music=async(name,force)=>{if(want===name&&!force)return;want=name;if(!ready)return;if(cur&&cur.name===name)return;try{const x=await loop('m',name,'audio/music/'+name+'.mp3',loops[name]);if(want!==name||cur&&cur.name===name)return;stop(cur,.9);cur=x;x.v.connect(mBus);const T=ctx.currentTime+.05,o=back&&back.n===name?back.b:0;back=null;x.t0=T-o;x.s.start(T,.1+o%x.L);x.v.gain.setTargetAtTime(1,T,.25)}catch(e){if(e)console.warn('Musiikki ei lataudu',name)}};
+A.restart=async name=>{want=back=null;if(cur){stop(cur,.3);cur=null}await A.music(name)};
+A.beat=()=>cur&&ctx?ctx.currentTime-cur.t0:back?back.b:0;A.playing=()=>cur?cur.name:back?back.n:null;
+A.amb=async(name,force)=>{if(wantAmb===name&&!force)return;wantAmb=name;if(!ready)return;if(amb&&amb.name===name)return;if(!name){stop(amb,1.5);amb=null;return}try{const x=await loop('a',name,'audio/sfx/amb_'+name+'.mp3',meta.amb[name]);if(wantAmb!==name||amb&&amb.name===name)return;stop(amb,1.5);amb=x;x.v.connect(aBus);x.s.start(ctx.currentTime,.1);x.v.gain.setTargetAtTime(1,ctx.currentTime,.6)}catch(e){}};
+A.vib=p=>{try{S().vib&&navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
+// aluekohtainen maisema
+A.scene={saukonkyla:'metsa',kurejoki:'metsa',keskusta:'kaupunki',hoisko:'metsa',lehtimaki:'tuuli',kivijarvi:'jarvi',alavus:'kaupunki',seinajoki:'vaki'};
+// rakennuksen oma ääni napautettaessa
+A.biz={munkki:'sizzle',sali:'tambourine',mansikka:'pluck',korjaamo:'wrench',traktori:'engine',saha1:'saw',tupa:'drink',puutarha:'pluck',mehu:'drink',grilli:'sizzle',alakyla:'pencil',talli:'horse',jami:'pencil',saha2:'saw',tori:'bell',albert:'cook',pysakki:'drum',alareksi:'camera',kitro:'bat',koulukeskus:'bell',nelimarkka:'pencil',aalto:'page',kapy:'door',portti:'engine',tulivuori:'boing',lava:'tambourine',elain:'goat',clt:'hammer',alu:'metal',lgrilli:'sizzle',valkea:'whoosh',suokon:'soft',taimela:'bell',opisto:'pluck',hirsi:'chop',energia:'zap',paatti:'splash',kukko:'rooster',muikku:'splash',linnan:'cheer',vietsaari:'owl',tainio:'page',hannunkivi:'gull',nalle:'eat',harri:'pencil',kentta:'plane',tivoli:'whoosh2',tahti:'bell',onnela:'door',tuuri:'cash',tango:'trumpet',provinssi:'drum',stadion:'cheer',duudson:'crash',ideapark:'chips',areena:'cheer',risti:'bong'};
+})(globalThis);
