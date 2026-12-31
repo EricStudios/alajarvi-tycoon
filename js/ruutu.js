@@ -7,7 +7,7 @@ const puh=()=>matchMedia('(pointer:coarse)').matches&&Math.min(screen.width,scre
 let R=0,W0=0,H0=0,W=0,H=0,sa=null,pr=null,kv=-90,ed='',ko='';
 // turva-alueet mitataan pystyssä ja pidetään samoina käännettynä
 const reuna=()=>{if(!pr){pr=d.createElement('div');pr.style.cssText='position:fixed;visibility:hidden;pointer-events:none;top:0;left:0;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)';dE.append(pr)}const c=getComputedStyle(pr);return[parseFloat(c.paddingTop)||0,parseFloat(c.paddingBottom)||0,Math.max(parseFloat(c.paddingLeft)||0,parseFloat(c.paddingRight)||0)]};
-const mitoita=()=>{const k=kulma(),e=app();W0=dE.clientWidth||innerWidth;H0=innerHeight;
+const mitoita=()=>{const k=kulma(),e=app();W0=puh()?innerWidth:dE.clientWidth||innerWidth;H0=innerHeight;
  // iPhone vaihtaa koon joskus ennen kuin kertoo asennon: leveys ratkaisee, ja asento tarkentuu perässä
  const vaaka=puh()&&W0>H0&&(k||W0>Math.min(screen.width,screen.height)+40);if(vaaka&&k)kv=k;R=vaaka?kv:0;const s=reuna(),kt=koti();dE.classList.toggle('koti',kt);
  if(!R){W=W0;H=kt?H0:Math.max(H0,dE.clientHeight);sa=[s[0],s[1]];
