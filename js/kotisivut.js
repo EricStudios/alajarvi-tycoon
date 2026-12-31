@@ -28,8 +28,8 @@ const TIE={quiz:'vi',local:'kj',wheel:'on',album:'ta',ads:'mk',alo:'ao',revs:'ar
 U.puhS=k=>{const eka=!U.phOn();if(k==='mini'){A.phone();const L=document.querySelectorAll('.ksi');L.forEach((s,i)=>{if(s.querySelector('[data-ph^="mini:"]')&&!k.d){k={d:1};const v=$('.ksv');H().ks=i;v.scrollLeft=i*v.clientWidth;document.querySelectorAll('.kdt i').forEach((e,j)=>e.classList.toggle('on',j===i))}});return}if(eka)A.phone();if($('#ph'))setTimeout(()=>K.app(TIE[k]),eka?260:0)};
 const o0=U.open;U.open=(tab,sub)=>{const k=sub||tab;if(k==='phone')return A.phone();if((TIE[k]||k==='mini')&&U.un(k)&&U.un('phone'))return U.puhS(k);return o0(tab,sub)};
 // puhelimen päällä avattu ikkuna tai peli saa täydet äänet, sulkeutuessa palataan puhelimeen
-const aan=on=>{if(!U.phOn())return;SND.phone(on?0:1);SND.hold(on?0:.16)};
-const q0=A.quiz;A.quiz=()=>{q0();if(U.busy)aan(1)};const p0=A.playGo;A.playGo=id=>{aan(1);return p0(id)};const s0=U.scene;U.scene=(...a)=>{const r=s0(...a);aan(0);return r};
+const aan=on=>{if(!$('#ph:not(.bye)'))return;on=on||U.busy;SND.phone(on?0:1);SND.hold(on?0:.5)};U.aaniT=()=>aan(0);
+const s0=U.scene;U.scene=(...a)=>{const r=s0(...a);aan(0);return r};
 const ph0=A.phone;A.phone=()=>{ph0();$('#ph')&&$('#app').classList.add('puh')};const of0=U.phOff;U.phOff=()=>{of0();$('#app').classList.remove('puh')};K.off=U.phOff;
 // toiminto muuttaa paneelia, joka on auki puhelimessa
 const d0=U.draw;U.draw=(...a)=>{const r=d0(...a);paiv();return r};const paiv=()=>{if(!U.phOn()||!Q.app)return;const s=$('.phm .psc'),t=s?s.scrollTop:0;if(/^pn_/.test(Q.app)){const h=$('.pnl .seg'),l=h?h.scrollLeft:0;piirra(Q.app.slice(3));const q=$('.phm .psc'),i=$('.pnl .seg');if(q)q.scrollTop=t;if(i)i.scrollLeft=l}};
