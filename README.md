@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="docs/kuvat/kartta.webp" alt="Alajärven kartta pelissä" width="19%">
-  <img src="docs/kuvat/juliste.webp" alt="Oma mainosjuliste pelissä" width="19%">
+  <img src="docs/kuvat/henkilokunta.webp" alt="Kylän henkilökuntakuva pelissä" width="19%">
   <img src="docs/kuvat/radio.webp" alt="Radio" width="19%">
   <img src="docs/kuvat/peoplebook.webp" alt="People Book" width="19%">
   <img src="docs/kuvat/puhelu.webp" alt="Puhelu pelissä" width="19%">

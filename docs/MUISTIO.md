@@ -107,7 +107,7 @@ Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 mi
 - Peli käynnistyy aina, vaikka jokin sivu jäi auki. Jos sivua ei voi palauttaa, avautuu kartta.
 - Puuttuneita kuvakkeita lisätty. Yrityslistan kaksi rinnakkaista nappia mahtuvat myös isoilla summilla.
 
-## PR 6 – vaatekaappi, oikeat yritykset ja korjaukset
+## PR 6 – vaatekaappi, oikeat yritykset ja korjaukset (yhdistetty)
 
 **Tarrapussi ja muut nimitörmäykset**
 - Tarrapussi hajosi PR 5:ssä, koska kylän kello käytti samaa tyyliluokan nimeä kuin pussin kortit. Avaus on tehty kokonaan uusiksi.
@@ -122,7 +122,7 @@ Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 mi
 - Selaimessa yläpalkki saa kylän värin ja alapalkki valikon tummanharmaan. Koti-valikon koko näyttöön ei koskettu.
 - Safari 26 lukee värin reunaan kiinnitetystä elementistä, vanhemmat `theme-color`-tiedosta. Molemmat on tehty.
 
-**Vaatekaappi** (tasolta 3, Lisää-valikosta, omasta kuvasta tai työntekijän ikkunasta kohdasta Pue)
+**Vaatekaappi** (tasolta 3, Lisää-valikosta tai omasta kuvasta; työntekijöiden osalta katso PR 7)
 - 5 päähinettä ja 8 paitaa tai takkia, kolme väriä, merkki rinnassa ja iskulause selässä. Omat paikat, kylät ja oikeat yritykset.
 - Voi pukea oman hahmon, jokaisen työntekijän ja johtajat. Yksi nappi pukee kaikki oman paikan vaatteisiin.
 - Vaate mainostaa: oma hahmo +6 % per vaate, työntekijä +2 %. Yrityksen ja kylän vaate antaa neljäsosan siitä, mutta kaikille niiden paikoille. Yhteensä käytännössä noin +5–10 %.
@@ -139,6 +139,36 @@ Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 mi
 **Muuta**
 - Osta parhaat puolestani näyttää kuitin ostoista. Kauppiaan ikkuna, kylän kello ja muistikuvat siistitty.
 - Jokainen ikkuna on katsottu kuvina myös Safarin moottorilla (WebKit).
+
+## PR 7 – napit oikeisiin paikkoihin, työasut ja henkilökuntakuva
+
+**Miksi Pue-nappi vei väärään paikkaan**
+- Kaksi omaa virhettä PR 6:ssa. Nappi avasi naaman muokkauksen vaatteiden sijaan, ja ikkuna jäi jonoon työntekijän ikkunan taakse. Siksi nappi näytti kuolleelta.
+- Nyt ikkunasta avattu ikkuna tulee heti päälle, ja sulkeminen palauttaa edelliseen samaan kohtaan. Pelin itse avaamat ikkunat odottavat yhä vuoroaan.
+
+**Työasut** (tasolta 15)
+- Työasu kuuluu paikalle, ei ihmiselle. Uusi työntekijä saa sen heti päälleen, ja penkille siirtyvä saa omat vaatteensa takaisin.
+- Työntekijän ja johtajan naamaan ei voi koskea. Naaman voi muuttaa vain omalta hahmolta.
+- Kaikille-nappi laittaa saman mallin joka paikkaan paikan omissa väreissä.
+- PR 6:ssa vahingossa muutetut naamat palautuvat, ja vaatteet siirtyvät paikan työasuksi.
+
+**Napit käyty läpi koneella**
+- Jokainen nappi, sivu, ikkuna ja puhelimen sovellus painettiin viidellä eri tallennuksella. Raportoitiin, mihin nappi vei, kuinka nopeasti ja tuliko virhe.
+- Lisää-nappi avaa aina Lisää-valikon. Ennen se avasi viimeksi katsotun alasivun.
+- Kauppa alkaa aina arkuista ja mökit aina listasta, joten muistutuslista vie oikeaan kohtaan.
+- Jos peli avaa ikkunan juuri sormen alle, ensimmäinen osuma ei paina siinä olevaa nappia.
+- Puhelun vastausnappi ei enää kaadu, jos puhelu ehti loppua.
+- Toinen lataus Kuukkeli Playssa, jo luettu pikkupräntti ja tyhjä viesti ChatKPT:lle vastaavat nyt jotain.
+
+**Henkilökuntakuva** (Väki-sivulta tai vaatekaapista, kun työntekijöitä on kolme)
+- Kylän väki, johtajat ja oma hahmo samaan kuvaan maamerkin eteen, työasut päällä. Joku räpäyttää aina.
+- Kylän väki tai koko väki, enimmillään noin 50 hahmoa. Kuvan voi tallentaa tai jakaa.
+- Ensimmäinen kuva jokaisesta kylästä antaa 10 kahvia, ja joku kyläläinen kommentoi sitä tekstarilla.
+
+**Muuta**
+- Lukitut ruudut Lisää-valikossa olivat valkoista harmaalla, koska uutisilla oli sama tyyliluokka. Nyt ne lukee kunnolla.
+- Rahapussissa, pankissa ja kaaviossa oli dollari ja jeni. Nyt niissä on euro.
+- Kunnan palvelut kertovat, milloin työryhmä vapautuu, ja työn alla olevat ovat listan alussa.
 
 ## Ideat jonossa
 - Postikortin voi lähettää kyläläiselle, joka vastaa
@@ -157,3 +187,5 @@ Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 mi
 - Tyyliluokan ja toiminnon nimi saa olla käytössä vain yhdessä asiassa. Aja ennen julkaisua `tools/luokat.py` (luokat) ja `tools/nimet.py` (`U.`, `A.`, `P.` ja `G.`-nimet).
 - Simulaatiot: `tools/sim2.js` koko peli, `tools/alkusim.js` ensimmäinen tunti, `tools/porsaat.js` porsaanreiät (tarvitsee tallennuksen), `tools/kellotesti.js` kello ja kauppiaat.
 - Uusi mainosyritys: rivi ja piirros `js/oikeat.js`, ääni `audio/ads/<tunnus>.mp3`.
+- `data-a="nimi:a:b"` kutsuu `A.nimi(a,b,elementti,tapahtuma)`. Elementti tulee aina viimeisten argumenttien perään, joten valinnainen parametri pitää tarkistaa (`typeof x==='string'`). `tools/napit.py` listaa napit, joissa näin voi käydä.
+- `U.modal` pinoaa: napista ikkunan sisällä avattu uusi ikkuna menee päälle, muut jonoon. `U.alkuun` nollaa sivun sisäisen välilehden, kun sivu avataan.

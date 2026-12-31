@@ -132,7 +132,7 @@ O.vitsit=[
 const G=g.GAME,U=g.UI,Q=g.PHN;if(!Q)return;const{ic}=U,{K,N,PU,scr,bar}=Q,SND=g.SND;let os=null;
 const kaikki=()=>O.os.slice(0,5).flatMap(([k])=>O[k].map(v=>[k,v])),pvn=()=>Math.floor((G.now()-new Date(G.now()).getTimezoneOffset()*6e4)/864e5);
 const pva=()=>{const L=kaikki();return L[(pvn()*37)%L.length]},vit=()=>O.vitsit[pvn()%O.vitsit.length],san=()=>O.uudet[(pvn()*7)%O.uudet.length];
-const kort=(v,k)=>`<div class="lkk">${v[2]?`<img src="img/kuvat/u_${v[2]}.webp" alt="" loading="lazy">`:''}<div><b>${v[0]}</b>${v[1]?`<p>${v[1]}</p>`:''}</div></div>`;
+const kort=(v,k)=>`<div class="lkj">${v[2]?`<img src="img/kuvat/u_${v[2]}.webp" alt="" loading="lazy">`:''}<div><b>${v[0]}</b>${v[1]?`<p>${v[1]}</p>`:''}</div></div>`;
 const nay=()=>{Q.app='lk';if(os){const o=O.os.find(q=>q[0]===os);return scr('app lke',()=>bar(o[1],'#8a5a12','lkb')+`<div class="psc">${O[os].map(v=>kort(v)).join('')}</div>`)}
  const h=Q.H(),d=G.day(),p=pva();if(h.lkd!==d){h.lkd=d;const r=G.give({k:2});setTimeout(()=>Q.pay(r,'Päivän lakeus'),500)}
  scr('app lke',()=>bar('Lakeus','#8a5a12')+`<div class="psc"><h4>Päivän lakeus</h4>${kort(p[1])}<h4>Päivän vitsi</h4>${kort(vit())}<h4>Päivän mietelause</h4>${kort(san())}<div class="lkr">${O.os.map(o=>`<button data-ph="lko:${o[0]}">${ic(o[2],34)}<b>${o[1]}</b><small>${O[o[0]].length}</small></button>`).join('')}</div></div>`)};
