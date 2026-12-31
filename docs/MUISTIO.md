@@ -44,14 +44,42 @@ Pelaajan palaute testiversiosta, kaikki tehty:
 
 Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 min. Voitto noin 50–65 päivässä, kun pelaa 20–50 minuuttia päivässä.
 
-## PR 3 – iPhonen ruutu kuntoon
+## PR 3 – iPhonen ruutu kuntoon (yhdistetty)
 
 - [x] Kartta ei enää veny, kun puhelinta kääntää
 - [x] Yläpalkki ei jää käännettynä kameran alle
 - [x] Koti-valikosta avattu peli täyttää ruudun alareunaan asti, eikä sivu vierity
 - [x] Jos iPhone ei anna koko ruutua, alapalkin napit näkyvät silti kokonaan ja reuna on samaa väriä
 
+## PR 4 – yksi asia kerrallaan
+
+- [x] EricStudios-logo tarkalleen keskelle ruutua
+- [x] Kartta keskittyy omiin yrityksiin, kun kylään saapuu. Kartta-napin toinen painallus keskittää uudelleen
+- [x] Kolikot, konfetit ja äänet kuuluvat vain siihen näkymään, jossa ne syntyvät
+- [x] Pelin omat ilmoitukset odottavat, kunnes ollaan kartalla. Monta ilmoitusta tulee yhtenä koosteena
+- [x] Ylhäältä tulevat vain puhelimen ilmoitukset, pelin omat tulevat alas
+- [x] Isojen ikkunoiden, puheluiden ja viestien välissä on aina tauko
+- [x] Ohi menneet ilmoitukset voi lukea postilaatikosta kohdasta Äskettäin
+- [x] Pelin ilmoitukset saa pois päältä asetuksista
+- [x] Lyhyempi Odottaa sinua -lista ja rauhallisemmat numeromerkit
+- [x] Joka kylällä kolme omaa taustakappaletta, eikä sama soi missään muussa kylässä. Yhdeksän uutta sävellystä
+- [x] Puhelimeen 19 suomalaista taustakuvaa: juhannus, savusauna, revontulet, pilkki, löyly, kahvi ja muita. Piirrettyjä ja kevyitä, eivät liiku
+- [x] Kylien rahalla on oma kolikko. Kylään saapuessa näkyy hetken, missä raha käy
+- [x] Pyyhkäisy näytön sivusta vaihtaa välilehteä tai sulkee päällimmäisen ikkunan, sivun tai sovelluksen. Aivan alareunassa ele ei toimi. Voi peruuttaa kesken ja kytkeä pois
+- [x] Ikkunan ohi napauttaminen sulkee sen aina, kun ikkunan saa sulkea
+- [x] Työntekijän arvo pienellä tekstillä, uuden ja vanhan vertailu ennen valintaa
+- [x] Reppu: koko tavaraluettelo yhdessä paikassa
+- [x] Keräilykortit uusiksi. Pussi sulkeutuu sekunti sen jälkeen, kun kaikki on käännetty. Tuplilla saa puuttuvia
+- [x] Kartalla harvemmin asiaa ja löytöjä. Jos tehtävä tarvitsee jotain, se tulee heti. Löytö pysyy näkyvissä pidempään ja antaa enemmän
+- [x] Tapahtumien tehosteet kartalla pieniksi ja rauhallisiksi
+- [x] Opastava sormi ei näy välilehtien läpi. Jos jokin on kohteen päällä, sormi neuvoo ensin sulkemaan sen
+- [x] Radiossa kolme keskustelukanavaa vuorokauden ympäri, uutena Kylälanka 102,2. Luettelossa näkyy, mitä kanavalla on juuri nyt
+- [x] Muistot-sovellus: isoista hetkistä jää postikortti, jonka voi kääntää ja jakaa kuvana
+- [x] Kaikki 110 tehtävää käyty läpi yksitellen: jokainen vie oikeaan paikkaan. Omien paikkojen arvostelu toimii taas
+- [x] Uuden pelaajan ensimmäinen palkkio noin 25 sekunnissa
+
 ## Ideat jonossa
+- Postikortin voi lähettää kyläläiselle, joka vastaa
 - Oma radiokanava, jonka soittolistan pelaaja kokoaa
 - Kylien välinen talkoohaaste yhteistä tavoitetta varten
 - Lisää puhelintehtäviä, joissa kaksi soittajaa on eri mieltä

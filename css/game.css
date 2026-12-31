@@ -96,4 +96,4 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:7px 3px;b
 
 .b.g,.tag.g{flex:none}.f1,.eq>.b{flex:1!important}h3,.sm,.tile,.stk{hyphens:auto;overflow-wrap:break-word}
 #nav .on .ic,.seg .on .ic,.rb.hot .ic,.b .ic,.card.y .ic,#quest .b .ic{filter:drop-shadow(0 0 .8px var(--ink)) drop-shadow(0 0 .8px var(--ink)) drop-shadow(0 0 .5px var(--ink))}
-#app.sheet #toasts{top:auto!important;bottom:calc(84px + var(--sb))}#app.sheet .toast{animation-name:toastb}@keyframes toastb{0%{transform:translateY(40px) scale(.8);opacity:0}}
+

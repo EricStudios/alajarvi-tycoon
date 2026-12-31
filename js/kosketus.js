@@ -11,7 +11,7 @@ let s=null,lt=0,lx=0,ly=0;
 d.addEventListener('touchstart',e=>{const el=E(e.target);s=null;if(!el||!el.closest)return;if(e.touches.length>1){e.cancelable&&e.preventDefault();return}if(oma(el))return;const c=e.touches[0],f=txt(el);
  if(f){if(f!==d.activeElement){s={f,x:c.clientX,y:c.clientY};kuule(e.target)}return}
  const q=Date.now()-lt<380&&Math.hypot(c.clientX-lx,c.clientY-ly)<44;s={el,x:c.clientX,y:c.clientY,own:0};kuule(e.target);
- if((q||!vier(el))&&e.cancelable){e.preventDefault();s.own=1}},{passive:false});
+ if((q||!vier(el)||g.UI&&UI.reuna&&UI.reuna(c.clientX))&&e.cancelable){e.preventDefault();s.own=1}},{passive:false});
 // loppu kuunnellaan kohteesta itsestään: vaikka näkymä piirtyisi sormen alla uudelleen, napautus ei katoa
 const kuule=n=>{n.addEventListener('touchend',loppu,{once:true,passive:false})};
 d.addEventListener('touchcancel',()=>{s=null});

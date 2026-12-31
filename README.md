@@ -16,7 +16,7 @@
   <img src="docs/kuvat/puhelu.webp" alt="Puhelu pelissä" width="19%">
 </p>
 
-<p align="center">Oikea kartta · Oikea kello · 16 radiokanavaa · Puhelin, joka soi</p>
+<p align="center">Oikea kartta · Oikea kello · 17 radiokanavaa · Puhelin, joka soi</p>
 
 ### Koko näytölle
 

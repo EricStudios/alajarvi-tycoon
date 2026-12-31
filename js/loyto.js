@@ -27,5 +27,5 @@ G.mt.loydot=()=>D.biz.filter(G.bizOpen).length;
 if(!g.document)return;
 g.addEventListener('load',()=>{const U=g.UI,{A,ic,V,W}=U,M=g.MAP,SND=g.SND;
 A.vihje=id=>{const z=D.bi[id],q=G.loInfo(z);U.modal(()=>{const i=G.loInfo(z),r=(o,t,a,b)=>`<div class="omi row">${ic(o?'check-mark-button':'locked',24)}<span class="g">${t}</span><b>${Math.min(a,b)}/${b}</b></div>`;return`<div class="vih">${ic('magnifying-glass-tilted-left',56)}</div><h2>Mitähän täällä on?</h2><p class="c">”${G.vihje(z)}”</p><div class="card">${r(i.on>=i.lv,'Pelaajataso',i.on,i.lv)}${r(i.pn>=i.a,i.p.n,i.pn,i.a)}</div><p class="sm c">Paikka löytyy myös, kun ${i.p.n} on tasolla ${i.b}.</p><button class="b big" data-a="go:${i.p.id}">Vie kohteeseen ${i.p.n}</button>`});SND.play('q',{v:.6})};
-G.on('loyto',z=>{if(!U.started)return;SND.play('unlock');SND.play('power',{at:.18,v:.7});U.toast(z.ic,'Uusi paikka: '+z.n,'Löytyi alueelta '+D.reg[z.r].n+'.',1);if(M.reg===z.r)M.loyda(z);U.dirty()})});
+G.on('loyto',z=>{if(!U.started)return;U.kerro(z.ic,'Uusi paikka: '+z.n,'Löytyi alueelta '+D.reg[z.r].n+'.',1,{s:['unlock']});if(M.reg===z.r)M.loyda(z);U.dirty()})});
 })(globalThis);

@@ -61,10 +61,31 @@ button[data-on]::after{content:attr(data-on);display:block;flex-basis:100%;font:
 .bsp{display:grid!important;place-items:center;border-radius:9px!important}.bsk{width:calc(100% + 22px);margin:9px -11px -11px;height:164px;display:grid;place-items:center;align-content:center;gap:8px;color:#fff}.bsk b{background:#fff;color:#1f2a33;border-radius:6px;padding:5px 16px;font:400 17px Kyltti}.bbi{border-left:6px solid #1c3bb8}.bbi p{margin:3px 0 0}
 .bkr{margin-top:10px}.bkr .pbb,.pcd.row .pbb{flex:none;width:auto;padding:0 13px;min-height:42px}.btk{flex:none;min-height:42px;min-width:84px;padding:0 12px;border-radius:8px;background:var(--pk);color:var(--pt);font:600 15px Teksti}.btk.off{opacity:.55}
 #ph:has(.bta) .phx{display:none}
-#app:has(#pul) #toasts,#app:has(.rng) #toasts{visibility:hidden}
+
 
 /* koti-valikosta avattu peli: iPhone antaa koko ruudun vain, kun sivu pyytää sen itse. Selaimen välilehdessä näin ei saa tehdä */
 @media(display-mode:standalone),(display-mode:fullscreen){html,body{height:100vh}}
 html.koti,html.koti body{height:100vh}
 /* pelin ulkopuolelle jäävä kaistale on aina samaa väriä kuin pelin oma reuna */
 html{background:#26323b}html.alku,html.alku body{background:#4a1f86}
+
+/* ilmoitukset alhaalla, tehosteet vain omassa näkymässään (vuorot.js) */
+#toasts{top:auto}.toast{animation-name:toastb}.toast.bye{transform:translateY(16px)}
+#app:has(#pul,.rng,#ad,#stage,#hype,#ark,#mini.on) #toasts,#app:has(#ph:not(.bye)) #toasts:not(.oma){visibility:hidden}
+#app:has(#ph:not(.bye),#pul,.rng,#ad,#stage,#ark,#mini.on) #fx>.fly{display:none}
+.kos{flex:1;padding:2px 2px 3px}.kos i{display:flex;align-items:center;gap:8px;font:600 15.5px/1.2 Teksti;margin-top:5px;min-width:0}.kos i>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kos .ic,.kos .av{width:24px;height:24px;flex:none}.kos em{display:block;font:600 14px Teksti;color:var(--soft);margin:5px 0 0 32px}
+/* kahvin ja muikkujen muutos näkyy hetken luvun paikalla, ei muiden tekstien päällä */
+.ero{inset:0;top:0;right:0;display:grid;place-items:center;border-radius:6px;background:#1f7a4a;text-shadow:none;font-size:16.5px;animation:ero 1.35s ease-out forwards}.ero.mi{background:#8d2a2e;color:#fff}
+@keyframes ero{0%{opacity:0;transform:scale(.8)}12%{opacity:1;transform:none}78%{opacity:1}100%{opacity:0}}
+h2,.ldtip,.mo p.c,.bnr p{text-wrap:balance}
+#toasts{transition:bottom .18s}
+.ilh .row{gap:10px;padding:7px 2px;border-top:1.5px solid #1f2a331f;text-align:left}.ilh .ic,.ilh .av{width:28px;height:28px;flex:none}.ilh b{font-size:16px;line-height:1.15}.ilh small{display:block;font-size:14px;color:var(--soft);line-height:1.2}.ilh time{font:600 13.5px Teksti;color:var(--soft);white-space:nowrap}h3.ilh{margin:16px 0 4px}
+.odl .card.row{margin:0 0 7px;min-height:48px;padding:5px 11px}
+.rad .soi{color:#fff;background:#1f7a4a;border-radius:9px;padding:2px 7px;font-size:12px;flex:none}
+.wlh{font:400 18px/1 Kyltti;margin:14px 2px 2px;color:#1f2a33}.wlh:first-child{margin-top:4px}.wls button{height:150px!important;padding:0!important;overflow:hidden;position:relative;background-color:#5b7a86!important;background-size:cover!important;background-position:center!important}.wls button span{position:absolute;left:0;right:0;bottom:0;padding:14px 5px 5px;background:linear-gradient(#0000,#000a);font-size:12.5px;line-height:1.1;text-shadow:0 1px 2px #000c}.wls button.on{outline:4px solid #1f7a4a;outline-offset:1px}.t-tum .wlh,.t-mok .wlh{color:#e8eef2}
+.kir .hom .apg em,.kir .wid span,.kir .wid .wnx{background:#121c23a6;border-radius:7px;padding:1px 3px;text-shadow:none}.kir .wid span,.kir .wid .wnx{padding:2px 8px}.kir .wid span{display:table;margin:2px auto 4px}.kir .wid b{text-shadow:0 0 3px #000c,0 2px 12px #000c}.kir .kdt{background:#121c2373;border-radius:12px;width:max-content;margin-left:auto;margin-right:auto}.kir .dck{background:#121c2380}
+.vtt{color:var(--r);font-size:17px;letter-spacing:1px;white-space:nowrap;display:block}.vtt i{color:#c3ccc9;font-style:normal}.vtt small{display:block!important;white-space:nowrap;color:#58646b;font:600 14px/1.25 Teksti;letter-spacing:0}.vtt small b{font:400 15.5px/1 Kyltti;color:var(--ink)}.tile .vtt{font-size:14px;letter-spacing:0}.tile .vtt small{font-size:12.5px}.pre{position:absolute;left:50%;top:-11px;transform:translateX(-50%);background:#1f7a4a;color:#fff;font:400 14px/1 Kyltti;font-style:normal;border-radius:5px;padding:4px 8px;white-space:nowrap}
+.kka{position:relative;overflow:visible!important}.kka .ava{border-radius:5px;overflow:hidden}.kka small{position:absolute;left:50%;bottom:-7px;transform:translateX(-50%);color:#fff;border-radius:4px;padding:2px 4px 1px;font:400 12px/1 Kyltti!important;white-space:nowrap;box-shadow:0 0 0 1.5px #fff}
+
+.rkh{display:flex;align-items:center;gap:7px;font:400 18px/1 Kyltti;margin:14px 2px 5px;color:#1f2a33;text-align:left}.rkh:first-child{margin-top:4px}.rkn span{min-width:0;flex:1}.rkn small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rvu{width:100%;text-align:left;gap:10px;padding:9px 12px;margin-bottom:7px;align-items:center}.rvt{color:#b98200;font-size:19px;letter-spacing:1px}
