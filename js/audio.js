@@ -11,6 +11,8 @@ A.start=()=>{gest=performance.now();ever=1;if(hidden)return;if(!ctx||ctx.state==
  if(c.state!=='running'){const q=c.resume();q&&q.catch(()=>{});mark=null;clearTimeout(wd);wd=setTimeout(()=>{if(ctx===c&&!hidden&&c.state!=='running')rebuild()},1500);return}
  // iPhonen vika: tila on "running", mutta kello seisoo ja ääntä ei kuulu
  if(mark&&t-mark.p>1500){const st=c.currentTime-mark.t<.05;mark={t:c.currentTime,p:t};if(st)rebuild()}else if(!mark)mark={t:c.currentTime,p:t}};
+// yritys ilman sormea: jos selain ei anna soittaa, ensimmäinen kosketus käynnistää
+A.boot=()=>{ever=1;if(!hidden&&!ctx)build()};
 const kill=()=>{const c=ctx;if(!c)return;if(cur)back={n:cur.name,b:Math.max(0,c.currentTime-cur.t0)};ctx=A.ctx=null;cur=amb=null;mark=null;clearTimeout(wd);c.onstatechange=null;try{c.suspend().catch(()=>{})}catch(e){}try{c.close().catch(()=>{})}catch(e){}};
 const rebuild=()=>{kill();build()};
 const build=async()=>{const C=g.AudioContext||g.webkitAudioContext;if(!C)return;A.sess();ctx=new C({latencyHint:'interactive'});A.ctx=ctx;for(const k in last)delete last[k];const c0=ctx;const kick=()=>{if(ctx===c0&&!hidden&&c0.state!=='running'){const q=c0.resume();q&&q.catch(()=>{})}};kick();setTimeout(kick,260);c0.onstatechange=()=>{if(ctx===c0&&!hidden&&c0.state!=='running')setTimeout(kick,400)};
