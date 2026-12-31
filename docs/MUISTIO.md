@@ -1,0 +1,59 @@
+# Alajärvi Tycoon – muistio
+
+Tänne kirjataan, mitä peliin on tehty, missä PR:ssä mikäkin tuli ja mitä ideoita on vielä jonossa.
+
+## Peli lyhyesti
+- Suomenkielinen idle tycoon puhelimelle, pelataan pystyasennossa. Tekijä EricStudios.
+- Aloitetaan munkkikärrystä Saukonkylässä ja päädytään tekemään Alajärvestä pääkaupunki. 8 kylää, joilla jokaisella oma kassa.
+- Toimii selaimessa ilman asennusta. Tallennus on laitteella, siirtokoodilla pelin saa toiselle laitteelle.
+- Raha on pelin sisäistä. Oikeaa rahaa, kirjautumista tai seurantaa ei ole.
+- Leikkimielinen fanipeli: ei kaupungin, yritysten, koulujen eikä seurojen tekemä.
+
+## PR 1 – testiversio (yhdistetty)
+- Uusi ulkoasu, logo, EricStudios-alku, vuodenaikojen kartat, kylien omat kassat ja uusi alku.
+- Puhelin sovelluksineen, uutiset, Esson pöytä, kalenteri, pikkupelit, 952 visakysymystä, yli 90 mainosta.
+- Käsin käynnistetty mittari maksaa vasta lopussa. 100 kierrosta antaa 5 % bonuksen.
+- Kevyempi piirto. Musiikki väistää puhelinta.
+
+## PR 2 – iso radio ja pelaajan palaute
+Pelaajan palaute testiversiosta, kaikki tehty:
+- [x] Harmaa palkki pois alareunasta, peli täyttää näytön
+- [x] Peli pysyy pystyssä, vaikka puhelinta kääntää. Ei kääntöruutua, ei liiketunnistinta
+- [x] Yläpalkki pienemmäksi, puhelin alapalkkiin
+- [x] Muikut selviksi. Joka hinnassa näkyy, paljonko on ja paljonko tarvitaan
+- [x] Palkkaus ja muut valikot yksinkertaisemmiksi: työntekijät ja johtajat omilla välilehdillään
+- [x] Yrityslista tiiviiksi, taso ja hinta omassa palkissaan sivussa
+- [x] Ikkunat sulkeutuvat myös napauttamalla ulkopuolelta
+- [x] Paikan voi käynnistää myös tietopalkista ja yrityslistasta
+- [x] Rauhallisempi ja palkitsevampi alku: tasokortit, yllätykset, pidemmät mittarit, Maija neuvoo ensimmäiset kierrokset
+- [x] Kurejoelle ja radioon noin tasolla 5
+- [x] Saukonkylän paikat näkyvissä alusta asti, karttaa voi zoomata ulommas
+- [x] Lisää huhunkertojia: fakta vai valhe
+- [x] Kohtaamisissa pitää vastata nokkelasti. Omaa paikkaa voi suositella ja saada sinne asiakkaan
+- [x] Puhelut puheäänillä: 37 soittajaa, seitsemän erilaista tehtävää, aikarajat
+- [x] Ajat yksiköillä: h, min, s
+- [x] 21 pitkää soittoääntä ja 22 ilmoitusääntä, uusia avautuu tasoilla
+- [x] 14 uutta mainosta, yhteensä 104. Noin 20 minuutin välein tarjous: 1–3 mainosta ja 5–30 min tuotot heti
+- [x] Koko peli oikeassa ajassa. Pikakelaus antaa tuotot, mutta ei siirrä kelloa
+- [x] Kylätapahtumat harvemmin. Vihjeet People Bookissa, liput myyntiin oikeaan kellonaikaan, minuutti aikaa ostaa
+- [x] EricStudios-alku puoli sekuntia pidempi
+- [x] Iso radio: 16 kanavaa, 115 kappaletta (5,2 h), 2,5 h puhetta, tietokisa joka tunti vartin yli
+- [x] People Book: 80 julkaisua kuvineen päivän mittaan, tarinat, päivän kysely, kaverit, tökkäys ja synttärit
+- [x] Repon etusivu kuvineen ja tämä muistio
+- [x] Pitkät testit: tuhansia satunnaisia napautuksia kahdeksalla tallennuksella, kaikki mainokset, puhelut, päivämäärät, äänet ja pieni näyttö
+
+Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 min. Voitto noin 50–65 päivässä, kun pelaa 20–50 minuuttia päivässä.
+
+## Ideat jonossa
+- Oma radiokanava, jonka soittolistan pelaaja kokoaa
+- Kylien välinen talkoohaaste yhteistä tavoitetta varten
+- Lisää puhelintehtäviä, joissa kaksi soittajaa on eri mieltä
+- Kesän ja syksyn omat tapahtumat, kun vuodenaika vaihtuu
+
+## Pidettiin hyvänä, ei muuteta
+- Kartan ulkoasu, valikkojen ääniefektit, mainosten ilme, huhunkertojat
+
+## Kehittäjälle
+- Ei rakennusvaihetta: `index.html` lataa tiedostot `js/`-kansiosta järjestyksessä.
+- Äänet: `audio/music` pelin kappaleet, `audio/radio` radion musiikki ja puhe, `audio/puhe` puhelut, `audio/soitto` soitto- ja ilmoitusäänet, `audio/ads` mainokset.
+- Oikeita uutisia ja faktoja on vain ALE Uutisissa, tietovisassa ja Lakeus-sovelluksessa, ja niissä näkyy lähde. Kaikki muu on keksittyä.

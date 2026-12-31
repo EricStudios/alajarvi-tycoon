@@ -1,12 +1,30 @@
-# Alajärvi Tycoon
+<p align="center">
+  <a href="https://ericstudios.github.io/alajarvi-tycoon/"><img src="docs/kuvat/banneri.webp" alt="Alajärvi Tycoon. Munkkikärrystä pääkaupungiksi. Pelaa puhelimella." width="100%"></a>
+</p>
 
-**Puhelinpeli Järviseudulta.** Aloitat yhdestä munkkikärrystä Saukonkylässä ja kasvatat Alajärvestä Suomen pääkaupungin.
+<h3 align="center">Puhelinpeli Järviseudulta</h3>
 
-### ▶ [Pelaa puhelimella](https://ericstudios.github.io/alajarvi-tycoon/)
+<p align="center">Osta munkkikärry. Palkkaa Maija. Tee Alajärvestä Suomen pääkaupunki.</p>
 
-**iPhone, koko näyttö:** avaa sivu Safarissa, paina jakopainiketta ja valitse *Lisää Koti-valikkoon*.
+<h2 align="center"><a href="https://ericstudios.github.io/alajarvi-tycoon/">▶ Pelaa nyt</a></h2>
 
-Pelataan pystyasennossa. Peli tallentuu laitteelle.
+<p align="center">
+  <img src="docs/kuvat/kartta.webp" alt="Alajärven kartta pelissä" width="19%">
+  <img src="docs/kuvat/yritykset.webp" alt="Yrityslista" width="19%">
+  <img src="docs/kuvat/radio.webp" alt="Radio" width="19%">
+  <img src="docs/kuvat/peoplebook.webp" alt="People Book" width="19%">
+  <img src="docs/kuvat/puhelu.webp" alt="Puhelu pelissä" width="19%">
+</p>
+
+<p align="center">Oikea kartta · Oikea kello · 16 radiokanavaa · Puhelin, joka soi</p>
+
+### Koko näytölle
+
+**iPhone:** avaa peli Safarissa, paina jakopainiketta ja valitse *Lisää Koti-valikkoon*.<br>
+**Android:** avaa peli Chromessa, avaa valikko ja valitse *Lisää aloitusnäyttöön*.
+
+Peli on ilmainen ja tallentuu omaan puhelimeesi.
 
 ---
-© EricStudios. Leikkimielinen fanipeli: se ei ole Alajärven kaupungin eikä minkään mainitun kunnan, yrityksen, koulun tai seuran tekemä tai hyväksymä. Lähteet ja lisenssit löytyvät pelistä kohdasta Lisää > Tietoa pelistä.
+
+<sub>© EricStudios · [Muistio](docs/MUISTIO.md) · Leikkimielinen fanipeli, joka ei ole Alajärven kaupungin eikä minkään mainitun kunnan, yrityksen, koulun tai seuran tekemä tai hyväksymä. Lähteet ja lisenssit löytyvät pelistä: Lisää, Tietoa pelistä.</sub>
