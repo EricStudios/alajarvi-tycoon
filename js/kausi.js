@@ -1,6 +1,6 @@
 // Oikea vuodenaika: kartat, puut, katot, järvet ja päivän pituus seuraavat puhelimen päivää. Pelaaja voi valita kauden myös itse
 (function(g){
-const G=g.GAME,K=G.KA={t:['Talvi','snowflake','Lumi satoi. Järvet jäätyivät ja autot eivät lähteneet.'],k:['Kevät','tulip','Lumi suli. Alta löytyi hanskoja, pullanpala ja yksi lapio.'],s:['Kesä','sun','Yö jäi pois. Niin jäi naapurin uni, kun nurmikkoa leikataan kello 23.'],h:['Syksy','fallen-leaf','Ruska tuli, ja hirvikahvit alkavat kuudelta.']},J='tksh';
+const G=g.GAME,K=G.KA={t:['Talvi','snowflake','Lumi satoi. Järvet jäätyivät ja autot eivät lähteneet.'],k:['Kevät','tulip','Lumi suli. Alta löytyi hanskoja, pullanpala ja yksi lapio.'],s:['Kesä','sun','Yö jäi pois. Niin jäi naapurin uni, kun nurmikkoa leikataan kello 23.'],h:['Syksy','maple-leaf','Ruska tuli, ja hirvikahvit alkavat kuudelta.']},J='tksh';
 // Järviseudun vuosi: lunta marraskuun puolivälistä maaliskuun loppuun, kesä kesäkuun alusta elokuun loppuun
 const oik=d=>{const n=(d.getMonth()+1)*100+d.getDate();return n>=1115||n<401?'t':n<601?'k':n<901?'s':'h'};G.kausiOik=()=>oik(new Date(G.now()));
 G.kausi=()=>{const v=G.S&&G.S.set&&G.S.set.vk;return v&&K[v]?v:G.kausiOik()};G.kUrl=id=>id+'-'+G.kausi();

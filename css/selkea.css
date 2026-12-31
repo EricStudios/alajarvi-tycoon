@@ -89,3 +89,6 @@ h2,.ldtip,.mo p.c,.bnr p{text-wrap:balance}
 
 .rkh{display:flex;align-items:center;gap:7px;font:400 18px/1 Kyltti;margin:14px 2px 5px;color:#1f2a33;text-align:left}.rkh:first-child{margin-top:4px}.rkn span{min-width:0;flex:1}.rkn small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .rvu{width:100%;text-align:left;gap:10px;padding:9px 12px;margin-bottom:7px;align-items:center}.rvt{color:#b98200;font-size:19px;letter-spacing:1px}
+/* kaksi nappia rinnan: hinta omalle rivilleen, ettei se mene kuvan alle */
+.bz .lsa.n2 .b>span,.bz .lsa.n3 .b>span{flex-direction:column;gap:0;align-items:flex-start;line-height:1.12;white-space:nowrap}
+.bz .lsa.n2 .b,.bz .lsa.n3 .b{padding:4px 8px}
