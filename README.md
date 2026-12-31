@@ -23,7 +23,7 @@
 **iPhone:** avaa peli Safarissa, paina jakopainiketta ja valitse *Lisää Koti-valikkoon*.<br>
 **Android:** avaa peli Chromessa, avaa valikko ja valitse *Lisää aloitusnäyttöön*.
 
-Peli on ilmainen ja tallentuu omaan puhelimeesi.
+Peli on ilmainen ja tallentuu omaan puhelimeesi. Kun olet avannut sen kerran, se toimii myös ilman nettiä.
 
 ---
 

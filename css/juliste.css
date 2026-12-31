@@ -184,3 +184,6 @@ input[type=text],textarea{border:2px solid #1f2a33;border-radius:7px;min-height:
 /* kuukausijuhlan rata näkyviin: valkoiset kortit, seuraava keltaisella */
 .trk button{background:#fff;color:#1f2a33;opacity:1;--ik:#1f2a33;--tr:none}.trk button small{font:700 13px Teksti;color:#58646b}.trk .dn{opacity:1;background:#ffffffb8}.trk .ok{background:var(--yel)}.trk .ok small{color:#1f2a33}.mtr{white-space:nowrap}.gh small{font:600 13.5px Teksti;opacity:.95}
 @media(max-width:350px){.tile.vo{font-size:13.5px;letter-spacing:-.1px;padding-left:2px;padding-right:2px}}
+/* pieni piste: uutta katsottavaa, mutta mikään ei odota sinua */
+nav .dot.pie{min-width:12px;width:12px;height:12px;padding:0;border-radius:50%;top:3px;right:22%}
+@media(max-width:350px){#where time{display:none}}

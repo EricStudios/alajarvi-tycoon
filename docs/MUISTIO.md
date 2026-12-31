@@ -170,7 +170,7 @@ Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 mi
 - Rahapussissa, pankissa ja kaaviossa oli dollari ja jeni. Nyt niissä on euro.
 - Kunnan palvelut kertovat, milloin työryhmä vapautuu, ja työn alla olevat ovat listan alussa.
 
-## PR 8 – selkeät symbolit, Sininen tie, yhteiskuva ja kahdeksan uutta sovellusta
+## PR 8 – selkeät symbolit, Sininen tie, yhteiskuva ja kahdeksan uutta sovellusta (yhdistetty)
 
 **Symbolit**
 - Noin 60 merkkiä piirretty uudestaan: kahvikuppi ensin, sitten muikku, sauna, munkki, tuli, postilaatikko, puhelin, kilpi, kaaviot ja rakennukset.
@@ -215,6 +215,24 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Onnenpyörän osoitin ei peitä otsikkoa. Voimat-ikkuna kertoo, mitä voimat ovat.
 - Prosenttimerkki pysyy luvun kanssa samalla rivillä.
 
+## PR 9 – pienempi kyltti ja viisi arjen parannusta
+
+**Kyltit kartalla**
+- Sinisen tien kyltti on noin kolmasosa entisestä, ja tienumerot pienenivät samassa suhteessa. Napautusalue on yhä sormen kokoinen.
+- Aaltokuvio tulee kylttiin vasta, kun karttaa lähennetään.
+
+**Viisi uutta asiaa**
+1. **Nosta kaikki.** Postilaatikossa on yksi nappi, joka nostaa päiväputken, tehtävät, päivän tehtävät, viikkohaasteet, kuukausijuhlan ja juhlapäivän lahjan. Lopuksi näkyy, mitä tuli.
+2. **Varmuuskopiot.** Peli ottaa kopion joka päivä: tänään, edellinen pelipäivä ja noin viikko sitten. Asetuksista voi palauttaa kopion tai tallentaa pelin tiedostoon. Jos tallennus rikkoutuu, peli jatkuu kopiosta eikä ala alusta.
+3. **Toimii ilman nettiä.** Kun peli on avattu kerran netissä, se aukeaa myös ilman yhteyttä. Radio ja mainosten äänet tarvitsevat netin.
+4. **Uusi versio yhdellä napilla.** Peli huomaa itse, kun sivulla on uudempi versio, ja kertoo siitä postilaatikossa. Peliä ei tarvitse enää sulkea ja avata uudelleen.
+5. **Rauhallisemmat merkit.** Puhelimen numero laskee vain oman postin ja muistutukset, muu uusi näkyy pienenä pisteenä. Lisää-napin numero kertoo, montako kohtaa sivulla odottaa.
+
+**Pienet korjaukset**
+- Yläpalkissa lukee koko kylän nimi: Keskusta, Hoisko ja Alavus.
+- Teksti "käy vain keskustassa" ei mene rahasumman päälle.
+- Pelin alusta aloittaminen jättää vanhan pelin varmuuskopioihin.
+
 ## Ideat jonossa
 - Postikortin voi lähettää kyläläiselle, joka vastaa
 - Oma radiokanava, jonka soittolistan pelaaja kokoaa
@@ -228,6 +246,8 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 ## Kehittäjälle
 - Uusi merkki lisätään tiedostoon `js/symbolit.js`. Ääriviivan väri tulee muuttujasta `--ik` ja vaalea reuna muuttujasta `--tr`.
 - Tienumerot tulevat tiedostosta `js/tielinjat.js`, jonka `tools/pack_tiet.py` tekee OpenStreetMapin ja Overturen aineistosta.
+- `tools/build_web.py` tekee sivulle myös tiedostot `sw.js` (netittä pelaaminen) ja `versio.json` (uuden version huomaaminen). Jos netittä pelaaminen joskus sotkee jotain, kirjoita tiedostoon `versio.json` lisäksi `"sw":0`, niin pelit poistavat sen itse.
+- Mitä uutta -ikkunan teksti on tiedostossa `js/talteen.js`. Nosta samalla lukua `UN`, niin rivi näkyy taas kaikille.
 - Ei rakennusvaihetta: `index.html` lataa tiedostot `js/`-kansiosta järjestyksessä.
 - Äänet: `audio/music` pelin kappaleet, `audio/radio` radion musiikki ja puhe, `audio/puhe` puhelut, `audio/soitto` soitto- ja ilmoitusäänet, `audio/ads` mainokset.
 - Oikeita uutisia ja faktoja on vain ALE Uutisissa, tietovisassa ja Lakeus-sovelluksessa, ja niissä näkyy lähde. Lisäksi mainoksissa ja vaatteissa on oikeita paikallisia yrityksiä. Kaikki muu on keksittyä.
