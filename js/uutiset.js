@@ -193,7 +193,7 @@ N.gku=['tori','kahvi','valot','talo','kokous','kerros','yleiso','ovi','kartta','
 // ---------- sinusta: [otsikko, kappaleet, kuva] ----------
 N.sina={
 auki:s=>[`${s.p} avasi ovensa: ${s.b}`,[`Uuden yrittäjän ensimmäinen päivä sujui vilkkaasti. Ovella oli jono, tai ainakin kaksi ihmistä peräkkäin.`,`”Kahvi oli kuumaa ja vaihtoraha oikein”, kehui ensimmäinen asiakas.`,`Lehtemme seuraa, kuinka monta naapuria käy ”vain katsomassa”.`],'kauppa'],
-mgr:s=>[`${s.b} sai uuden vetäjän`,[`${s.x} aloitti työt heti ja kysyi ensimmäisenä, missä kahvinkeitin on. Se kertoo ammattitaidosta.`,`Yrittäjä ${s.p} vakuuttaa, että homma pyörii nyt myös silloin, kun hän itse on saunassa.`],'ovi'],
+mgr:s=>[`${s.b} sai uuden työntekijän`,[`${s.x} aloitti työt heti ja kysyi ensimmäisenä, missä kahvinkeitin on. Se kertoo ammattitaidosta.`,`Yrittäjä ${s.p} vakuuttaa, että homma pyörii nyt myös silloin, kun hän itse on saunassa.`],'ovi'],
 mile:s=>[`${s.b} kasvaa: jo ${s.x}. taso täynnä`,[`Laajennus näkyy kauas ja kuuluu lähelle. Naapurit ovat laskeneet autoja ikkunasta ja kirjanneet ne vihkoon.`,`”En minä kadehdi, minä vain lasken”, sanoo naapuri vihkoineen.`],'tyomaa'],
 region:s=>[`${s.p} laajentaa: seuraavaksi ${s.x}`,[`Tieto levisi kylällä nopeammin kuin auto ehti perille. Vastaanottokomitea leipoi ja jännitti.`,`Paikallisten toive on selvä: työtä, valoa ja kunnon munkit.`],'kartta'],
 level:s=>[`${s.p} nousi tasolle ${s.x} – ”mihin tämä vielä johtaa”`,[`Yrittäjän ura etenee. Kahvipöydissä muistellaan, että hän osasi jo pienenä laskea vaihtorahat.`,`Äiti on ylpeä. Äiti myös kysyi, onko pipo päässä.`],'juhla'],

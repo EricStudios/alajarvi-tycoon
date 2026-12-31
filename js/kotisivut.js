@@ -12,7 +12,7 @@ Object.assign(PU,{
  mk:['Mainoskatko','clapper-board','#d7dde0','ads',()=>mainos()],
  ao:['Aloite!','megaphone','#e2d3ee','alo',()=>A.alo()],
  ar:['Tähdet','memo','#f0dcc6','revs',paneeli('revs')],
- rd:['Radio','radio','#f7d0c0','radio',()=>A.radioV()]});
+ rd:['Radio','radio','#f7d0c0','radio',()=>A.radio()]});
 Object.assign(N,{vi:()=>S().q.next<=G.now()?1:0,kj:()=>0,on:()=>G.spinFree()?1:0,ta:()=>S().packs?1:0,mk:()=>0,ao:()=>G.aloReady()?1:0,ar:()=>0,rd:()=>0});
 // ---------- tietovisa ----------
 const visa=()=>{Q.app='vi';SND.play('open',{v:.5});scr('app',()=>bar('VisaVisa','#1d56a0')+`<div class="psc viz"><div class="vzh">${ava('liitu')}<div><b>Kysymyksiä ${g.QUIZ.length}</b><small>Nähty ${Object.keys(S().q.seen).length}, oikein ${S().c.quizRight||0}</small></div></div><p>Viisi kysymystä: Järviseutu, some, uutiset ja kaikki siltä väliltä.</p><button class="pbb big g" data-ph="visaP" ${E(()=>S().q.next<=G.now())}>${V(()=>S().q.next<=G.now()?'Pelaa':'Seuraava '+G.clock((S().q.next-G.now())/1000))}</button><div class="vil">${aiheet().map(a=>`<span>${a[0]} <b>${a[1]}</b></span>`).join('')}</div></div>`)};

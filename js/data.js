@@ -6,10 +6,10 @@ const D=g.DATA={};
 D.reg=[
 {id:'saukonkyla',n:'Saukonkylä',in:'Saukonkylässä',b:[23.68867,62.92743,23.79933,62.99457],c:'#c44b35',tag:'Kylä, josta kaikki alkaa',
  intro:'Taskussa on muutama euro, rasvakattila kuumenee ja koko kylä tuoksuu munkille. Tästä alkaa matka, jonka päässä Alajärvi on Suomen pääkaupunki.',
- pn:'Saukonkylän sali 2.0',pi:'classical-building',ph:[['Talkoot salin pihalla',10.2,400],['Uusi lava ja äänentoisto',60,700],['Avajaisillat',240,1100]]},
+ pn:'Saukonkylän sali 2.0',pi:'classical-building',ph:[['Talkoot salin pihalla',2.5,400],['Uusi lava ja äänentoisto',7,700],['Avajaisillat',13,1100]]},
 {id:'kurejoki',n:'Kurejoki',in:'Kurejoella',b:[23.61478,62.96644,23.76522,63.05756],c:'#d98b2b',tag:'Peltoja, puutarhoja ja JAMI',
  intro:'Joki virtaa Alajärvestä Lappajärveen, ja sen varrella kasvaa kaikki. Täällä opit, että hevosvoimia on monenlaisia.',
- pn:'Kurejoen suurnavetta',pi:'cow',ph:[['Kaavoitus ja maansiirto',180,900],['Runko pystyyn',480,1500],['Robottilypsy käyntiin',840,2600]]},
+ pn:'Kurejoen suurnavetta',pi:'cow',ph:[['Kaavoitus ja maansiirto',90,900],['Runko pystyyn',300,1500],['Robottilypsy käyntiin',600,2600]]},
 {id:'keskusta',n:'Alajärven keskusta',in:'Alajärven keskustassa',b:[23.77987,62.98252,23.84913,63.02448],c:'#2b8aa8',tag:'Aaltojen kaupunki',
  intro:'Kitro kohisee, Pysäkillä soi ja Järvikadulla paistuu Alajärvi-pizza. Nyt tehdään isoa bisnestä.',
  pn:'Aalto-torni',pi:'tokyo-tower',ph:[['Arkkitehtikilpailu',600,2500],['Perustukset järven rantaan',1200,4500],['Torni valmistuu',2160,8000]]},
@@ -90,11 +90,11 @@ const B=[
 ['risti','Lakeuden Risti',22.8453,62.7868,'church','church','#f2efe6','vierailijaa','Suntio Sointu','sointu']];
 const cnt=[7,7,8,7,7,7,7,7];let k=0;D.biz=[];D.bi={};
 // Taloussäädöt (tools/sim.js mittaa näillä pelin keston)
-const E=D.eco=Object.assign({c0:[4,60,900,1.5e4,2.5e5,4e6,6e7,1e9],kr:[1,20,600,2e4,2.5e5,1.5e6,1e7,5e7],vr:.35,ve:.01,v0:9,ta:[10,1.5],ratio:[6,7.5,8.5,9.5,10.5,11.5,12.5,13.5],jump:6,pay0:10,pp:2.2,payG:1.14,g0:1.15,g1:.012,g2:.002,mile:[25,50,100,200,300,400,500,600,700,800,900,1000],mileX:2,upLv:[5,20,50,100,175],upC:[20,900,9e4,8e7,5e12],upX:2.2,mgr:24,cycle:[[1.5,3,5,8,12,20,40,90],[3,6,10,18,30,60,150,600],[4,9,18,35,75,180,600,2700],[6,14,30,70,180,480,1800,9000],[8,20,50,130,360,1200,5400,25200],[10,30,80,240,720,2700,10800,50400],[14,45,140,480,1500,5400,21600,93600],[20,70,240,900,3600,14400,50400,144000]],ph:[[1.2,25,500],[1.5,120,1.2e4],[1.5,250,6e4]]},g.ECO||{});
+const E=D.eco=Object.assign({c0:[4,60,900,1.5e4,2.5e5,4e6,6e7,1e9],kr:[1,20,600,2e4,2.5e5,1.5e6,1e7,5e7],vr:.35,ve:.01,v0:9,ta:[10,1.5],ratio:[6,7.5,8.5,9.5,10.5,11.5,12.5,13.5],jump:6,pay0:10,pp:2.2,payG:1.14,g0:1.15,g1:.012,g2:.002,mile:[25,50,100,200,300,400,500,600,700,800,900,1000],mileX:2,upLv:[5,20,50,100,175],upC:[20,900,9e4,8e7,5e12],upX:2.2,mgr:24,cycle:[[4,8,14,22,35,60,100,150],[8,16,28,45,75,130,240,600],[4,9,18,35,75,180,600,2700],[6,14,30,70,180,480,1800,9000],[8,20,50,130,360,1200,5400,25200],[10,30,80,240,720,2700,10800,50400],[14,45,140,480,1500,5400,21600,93600],[20,70,240,900,3600,14400,50400,144000]],ph:[[1,10,60],[1.5,120,1.2e4],[1.5,250,6e4]]},g.ECO||{});
 D.reg.forEach((r,ri)=>{let c=r.c0=E.c0[ri];r.i=ri;r.biz=[];for(let j=0;j<cnt[ri];j++,k++){const a=B[k];if(j)c*=E.ratio[ri];
  const z={k,id:a[0],n:a[1],lon:a[2],lat:a[3],ic:a[4],t:a[5],c:a[6],pr:a[7],mn:a[8],ma:a[9],r:ri,j,cost:c,g:E.g0+E.g1*(j%4)+E.g2*ri,ips:c/(E.pay0*E.kr[ri]*Math.pow(j+1,E.pp)*Math.pow(E.payG,j)),T:E.cycle[ri][j]};
  z.x=(z.lon-r.b[0])/(r.b[2]-r.b[0]);z.y=(r.b[3]-z.lat)/(r.b[3]-r.b[1]);D.biz.push(z);D.bi[z.id]=z;r.biz.push(z)}
- r.cv=c;r.hr=ri?r.biz[Math.min(3,cnt[ri]-1)].cost/900:0;r.phCost=E.ph[Math.min(2,ri)].map(q=>q*c);r.phLv=[cnt[ri]*6,cnt[ri]*18,cnt[ri]*32]});
+ r.cv=c;r.hr=ri?r.biz[Math.min(3,cnt[ri]-1)].cost/900:0;r.phCost=E.ph[Math.min(2,ri)].map(q=>q*c);r.phLv=ri?[cnt[ri]*6,cnt[ri]*18,cnt[ri]*32]:[60,130,210]});
 const UP={ // päivitysten nimet rakennustyypeittäin
 cart:['Isompi rasvakattila','Vaaleanpunainen kuorrute','Kylän paras kahvi','Munkkidrone','Kultainen munkki'],
 def:['Kunnon opaste','Uudet työvälineet','Paikallislehden juttu','Automaatio','Maailmanmaine'],
@@ -137,7 +137,7 @@ D.tree=[
 ['kahvi','Isompi pannu','Kahvia +20 % kaikesta','kahvi',.2,10,9,1.7,'yo','hot-beverage'],
 ['tiedot','Lukeva kylä','Visapalkinnot +25 %','quiz',.25,8,10,1.7,'yo','open-book'],
 ['pelit','Talkoohenki','Minipelipalkinnot +25 %','mini',.25,8,10,1.7,'tiedot','joystick'],
-['jory','Isompi neukkari','+1 paikka johtoryhmään','slot',1,3,40,5,'kahvi','briefcase'],
+['jory','Isompi neukkari','+1 paikka johtajille','slot',1,3,40,5,'kahvi','briefcase'],
 ['vuokra','Mökkikuume','Vuokratulot +30 %','rent',.3,10,18,1.7,'halpa','key'],
 ['porssi','Pörssipoika','Pörssin raja +25 % ja osingot +10 %','stock',.25,8,18,1.7,'vuokra','bar-chart'],
 ['pizza','Juustoinen strategia','Pizzeriatulot +35 %','pizza',.35,8,16,1.7,'pelit','pizza'],
