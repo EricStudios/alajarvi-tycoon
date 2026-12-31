@@ -15,7 +15,7 @@ Tänne kirjataan, mitä peliin on tehty, missä PR:ssä mikäkin tuli ja mitä i
 - Käsin käynnistetty mittari maksaa vasta lopussa. 100 kierrosta antaa 5 % bonuksen.
 - Kevyempi piirto. Musiikki väistää puhelinta.
 
-## PR 2 – iso radio ja pelaajan palaute
+## PR 2 – iso radio ja pelaajan palaute (yhdistetty)
 Pelaajan palaute testiversiosta, kaikki tehty:
 - [x] Harmaa palkki pois alareunasta, peli täyttää näytön
 - [x] Peli pysyy pystyssä, vaikka puhelinta kääntää. Ei kääntöruutua, ei liiketunnistinta
@@ -43,6 +43,13 @@ Pelaajan palaute testiversiosta, kaikki tehty:
 - [x] Pitkät testit: tuhansia satunnaisia napautuksia kahdeksalla tallennuksella, kaikki mainokset, puhelut, päivämäärät, äänet ja pieni näyttö
 
 Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 min. Voitto noin 50–65 päivässä, kun pelaa 20–50 minuuttia päivässä.
+
+## PR 3 – iPhonen ruutu kuntoon
+
+- [x] Kartta ei enää veny, kun puhelinta kääntää
+- [x] Yläpalkki ei jää käännettynä kameran alle
+- [x] Koti-valikosta avattu peli täyttää ruudun alareunaan asti, eikä sivu vierity
+- [x] Jos iPhone ei anna koko ruutua, alapalkin napit näkyvät silti kokonaan ja reuna on samaa väriä
 
 ## Ideat jonossa
 - Oma radiokanava, jonka soittolistan pelaaja kokoaa
