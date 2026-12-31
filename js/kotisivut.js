@@ -25,7 +25,7 @@ const LY={pesis:'Kunnari',pizza:'Iltavuoro',mopo:'Mopolla',kala:'Muikkuapaja',ku
 K.mini=id=>A.play(id);K.miniL=id=>{const m=D.mini.find(m=>m.id===id);SND.play('no');note(LY[id],'Aukeaa: '+D.reg[m.r].n+' tai taso '+(2+m.r*2)+'.')};
 // ---------- oikopolut pelin muista ruuduista puhelimeen ----------
 const TIE={quiz:'vi',local:'kj',wheel:'on',album:'ta',ads:'mk',alo:'ao',revs:'ar',radio:'rd'};
-U.puhS=k=>{const eka=!U.phOn();if(k==='mini'){A.phone();const L=document.querySelectorAll('.ksi');L.forEach((s,i)=>{if(s.querySelector('[data-ph^="mini:"]')&&!k.d){k={d:1};const v=$('.ksv');H().ks=i;v.scrollLeft=i*v.clientWidth;document.querySelectorAll('.kdt i').forEach((e,j)=>e.classList.toggle('on',j===i))}});return}if(eka)A.phone();if($('#ph'))setTimeout(()=>K.app(TIE[k]),eka?260:0)};
+U.puhS=k=>{const eka=!$('#ph:not(.bye)');if(k==='mini'){A.phone();const L=document.querySelectorAll('.ksi');L.forEach((s,i)=>{if(s.querySelector('[data-ph^="mini:"]')&&!k.d){k={d:1};const v=$('.ksv');H().ks=i;v.scrollLeft=i*v.clientWidth;document.querySelectorAll('.kdt i').forEach((e,j)=>e.classList.toggle('on',j===i))}});return}if(eka)A.phone();if($('#ph'))setTimeout(()=>K.app(TIE[k]),eka?260:0)};
 const o0=U.open;U.open=(tab,sub)=>{const k=sub||tab;if(k==='phone')return A.phone();if((TIE[k]||k==='mini')&&U.un(k)&&U.un('phone'))return U.puhS(k);return o0(tab,sub)};
 // puhelimen päällä avattu ikkuna tai peli saa täydet äänet, sulkeutuessa palataan puhelimeen
 const aan=on=>{if(!$('#ph:not(.bye)'))return;on=on||U.busy;SND.phone(on?0:1);SND.hold(on?0:.5)};U.aaniT=()=>aan(0);

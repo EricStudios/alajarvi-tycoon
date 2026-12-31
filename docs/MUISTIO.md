@@ -62,8 +62,24 @@ Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 mi
 - [x] Ohi menneet ilmoitukset voi lukea postilaatikosta kohdasta Äskettäin
 - [x] Pelin ilmoitukset saa pois päältä asetuksista
 - [x] Lyhyempi Odottaa sinua -lista ja rauhallisemmat numeromerkit
+- [x] Joka kylällä kolme omaa taustakappaletta, eikä sama soi missään muussa kylässä. Yhdeksän uutta sävellystä
+- [x] Puhelimeen 19 suomalaista taustakuvaa: juhannus, savusauna, revontulet, pilkki, löyly, kahvi ja muita. Piirrettyjä ja kevyitä, eivät liiku
+- [x] Kylien rahalla on oma kolikko. Kylään saapuessa näkyy hetken, missä raha käy
+- [x] Pyyhkäisy näytön sivusta vaihtaa välilehteä tai sulkee päällimmäisen ikkunan, sivun tai sovelluksen. Aivan alareunassa ele ei toimi. Voi peruuttaa kesken ja kytkeä pois
+- [x] Ikkunan ohi napauttaminen sulkee sen aina, kun ikkunan saa sulkea
+- [x] Työntekijän arvo pienellä tekstillä, uuden ja vanhan vertailu ennen valintaa
+- [x] Reppu: koko tavaraluettelo yhdessä paikassa
+- [x] Keräilykortit uusiksi. Pussi sulkeutuu sekunti sen jälkeen, kun kaikki on käännetty. Tuplilla saa puuttuvia
+- [x] Kartalla harvemmin asiaa ja löytöjä. Jos tehtävä tarvitsee jotain, se tulee heti. Löytö pysyy näkyvissä pidempään ja antaa enemmän
+- [x] Tapahtumien tehosteet kartalla pieniksi ja rauhallisiksi
+- [x] Opastava sormi ei näy välilehtien läpi. Jos jokin on kohteen päällä, sormi neuvoo ensin sulkemaan sen
+- [x] Radiossa kolme keskustelukanavaa vuorokauden ympäri, uutena Kylälanka 102,2. Luettelossa näkyy, mitä kanavalla on juuri nyt
+- [x] Muistot-sovellus: isoista hetkistä jää postikortti, jonka voi kääntää ja jakaa kuvana
+- [x] Kaikki 110 tehtävää käyty läpi yksitellen: jokainen vie oikeaan paikkaan. Omien paikkojen arvostelu toimii taas
+- [x] Uuden pelaajan ensimmäinen palkkio noin 25 sekunnissa
 
 ## Ideat jonossa
+- Postikortin voi lähettää kyläläiselle, joka vastaa
 - Oma radiokanava, jonka soittolistan pelaaja kokoaa
 - Kylien välinen talkoohaaste yhteistä tavoitetta varten
 - Lisää puhelintehtäviä, joissa kaksi soittajaa on eri mieltä

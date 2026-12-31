@@ -44,9 +44,9 @@ m.warm=async()=>{const r=D.reg[m.reg];for(const z of r.biz){if(!G.bizOpen(z))con
 m.pulse=(id,v=1)=>pulse[id]=v;
 m.ring=(a,b,c='#fff')=>{rings.push({a,b,c,t:0});if(rings.length>10)rings.shift()};
 m.float=(a,b,t,c='#fff',ic)=>{if(fl.length>26)fl.shift();fl.push({x:a,y:b,t,c,ic,a:0})};
-m.burst=(a,b,n=14,ic)=>{for(let i=0;i<n&&parts.length<160;i++)parts.push({x:a,y:b,vx:(Math.random()-.5)*150,vy:-60-Math.random()*150,l:1,c:['#ffcf4a','#c44b35','#2f9fc2','#58a55c','#fff8e6'][i%5],r:3+Math.random()*4,ic})};
+m.burst=(a,b,n=14,ic)=>{n=Math.ceil(n*.6);for(let i=0;i<n&&parts.length<70;i++)parts.push({x:a,y:b,vx:(Math.random()-.5)*150,vy:-60-Math.random()*150,l:1,c:['#ffcf4a','#c44b35','#2f9fc2','#58a55c','#fff8e6'][i%5],r:3+Math.random()*4,ic})};
 const icz={};const ic=(n,s=64)=>{const k=n+s;if(icz[k]===undefined){icz[k]=null;g.ART.icon(n,s).then(c=>icz[k]=c)}return icz[k]};m.ic=ic;
-m.event=(p)=>{const r=D.reg[m.reg];if(!r)return null;for(let k=0;k<30;k++){const a=130+Math.random()*(MW-260),b=230+Math.random()*(MH-480);if(r.biz.every(z=>Math.hypot(z.px-a,z.py-b)>120)&&evs.every(e=>Math.hypot(e.x-a,e.y-b)>110)){const e={p,x:a,y:b,t:0,l:p[0]==='ufo'?16:26,vx:p[0]==='hirvi'||p[0]==='koira'?(Math.random()<.5?-1:1)*26:p[0]==='ufo'?34:0};evs.push(e);return e}}return null};
+m.event=(p)=>{const r=D.reg[m.reg];if(!r)return null;for(let k=0;k<44;k++){const a=130+Math.random()*(MW-260),b=230+Math.random()*(MH-480);if(k<24){const u=sx(a),w=sy(b);if(u<34||u>W-34||w<pad.t+70||w>H-pad.b-70)continue}if(r.biz.every(z=>Math.hypot(z.px-a,z.py-b)>120)&&evs.every(e=>Math.hypot(e.x-a,e.y-b)>110)){const e={p,x:a,y:b,t:0,l:p[0]==='ufo'?20:42,vx:p[0]==='hirvi'||p[0]==='koira'?(Math.random()<.5?-1:1)*26:p[0]==='ufo'?34:0};evs.push(e);return e}}return null};
 m.evDel=e=>{const i=evs.indexOf(e);if(i>=0)evs.splice(i,1)};
 // vuorokausi: 9 min kierto
 m.kausi=()=>{for(const k in imgs)delete imgs[k];m.tv=G.kausi()==='t';for(const k in spr)delete spr[k];if(m.reg<0)return;const i=m.reg,n=D.reg[i].id;load(n).then(q=>{if(m.reg===i)img=q}).catch(()=>{if(m.reg===i)img=vara(n)});m.warm()};

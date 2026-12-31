@@ -6,8 +6,8 @@ const oli={};let el=null,key='',n=0,tx='',ix=0,tm=0,pi=0,alku=0;const calm=()=>S
 const O=[
 ['moi',()=>S().quest===0&&!S().tut,'wave','Päivää! Olen Munkki-Maija. Tästä kylästä tehdään Suomen pääkaupunki.'],
 ['kar',()=>S().quest===0&&!G.questOk()&&!(U.sel&&U.sel.id==='munkki'),'point','Aloitetaan munkeista. Napauta kärryä.'],
-['pai0',()=>S().quest===0&&!G.questOk()&&tyh()&&mk().n<2&&!oli.odo&&!mk().run,'point','Paistetaan munkkeja! Napauta Aloita. Yksi napautus riittää.'],
-['odo',()=>S().quest===0&&!G.questOk()&&tyh()&&mk().n<2&&mk().run&&!oli.ryt,'think','Mittari täyttyy itsekseen. Kun se on täynnä, raha on sinun.'],
+['pai0',()=>S().quest===0&&!G.questOk()&&tyh()&&mk().n<3&&!oli.odo&&!mk().run,'point','Paistetaan munkkeja! Napauta Aloita. Yksi napautus riittää.'],
+['odo',()=>S().quest===0&&!G.questOk()&&tyh()&&mk().n<3&&mk().run&&!oli.ryt,'think','Mittari täyttyy itsekseen. Kun se on täynnä, raha on sinun.'],
 ['ryt',()=>S().quest===0&&!G.questOk()&&mk()?.n,'talk','Näin se käy: paista, osta taso, paista lisää. Viidestä tasosta saat palkkion.'],
 ['ost',()=>S().quest===0&&!G.questOk(),'talk','Osta viisi tasoa vihreästä napista. Kyllä se rasva siitä lämpenee.'],
 ['kuit',()=>S().quest<3&&G.questOk(),'cheer','Hyvä! Hae palkkio yläreunan tehtävästä.'],
