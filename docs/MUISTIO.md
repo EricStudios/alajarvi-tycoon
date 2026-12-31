@@ -78,7 +78,7 @@ Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 mi
 - [x] Kaikki 110 tehtävää käyty läpi yksitellen: jokainen vie oikeaan paikkaan. Omien paikkojen arvostelu toimii taas
 - [x] Uuden pelaajan ensimmäinen palkkio noin 25 sekunnissa
 
-## PR 5 – kylän kello ja kauppiaat
+## PR 5 – kylän kello ja kauppiaat (yhdistetty)
 
 **Osta parhaat puolestani**
 - Avautuu tasolla 10. Nappi näkyy harmaana tasolta 7 alkaen.
@@ -107,6 +107,39 @@ Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 mi
 - Peli käynnistyy aina, vaikka jokin sivu jäi auki. Jos sivua ei voi palauttaa, avautuu kartta.
 - Puuttuneita kuvakkeita lisätty. Yrityslistan kaksi rinnakkaista nappia mahtuvat myös isoilla summilla.
 
+## PR 6 – vaatekaappi, oikeat yritykset ja korjaukset
+
+**Tarrapussi ja muut nimitörmäykset**
+- Tarrapussi hajosi PR 5:ssä, koska kylän kello käytti samaa tyyliluokan nimeä kuin pussin kortit. Avaus on tehty kokonaan uusiksi.
+- Samasta syystä rikki olivat olleet tasokortin valinta, puhelimen kansiot, keskustelun kirjoituskenttä ja kaupan muikkumäärä. Kaikki korjattu.
+- Pörssin 10/25/50/100 % -napit toimivat taas. Niillä oli sama nimi kuin yrityslistan kylävalinnalla.
+
+**Maamerkit piirrettyinä**
+- 12 tunnistettavaa kohdetta, muun muassa kirkko, näkötorni, lava ja kukko. Näkyvät korttien taustalla, kellossa, kellokortissa ja tarra-albumissa.
+- Kuvat ovat omia piirroksia. Kuntien virallisia vaakunoita tai logoja ei käytetä.
+
+**Safarin palkit**
+- Selaimessa yläpalkki saa kylän värin ja alapalkki valikon tummanharmaan. Koti-valikon koko näyttöön ei koskettu.
+- Safari 26 lukee värin reunaan kiinnitetystä elementistä, vanhemmat `theme-color`-tiedosta. Molemmat on tehty.
+
+**Vaatekaappi** (tasolta 3, Lisää-valikosta, omasta kuvasta tai työntekijän ikkunasta kohdasta Pue)
+- 5 päähinettä ja 8 paitaa tai takkia, kolme väriä, merkki rinnassa ja iskulause selässä. Omat paikat, kylät ja oikeat yritykset.
+- Voi pukea oman hahmon, jokaisen työntekijän ja johtajat. Yksi nappi pukee kaikki oman paikan vaatteisiin.
+- Vaate mainostaa: oma hahmo +6 % per vaate, työntekijä +2 %. Yrityksen ja kylän vaate antaa neljäsosan siitä, mutta kaikille niiden paikoille. Yhteensä käytännössä noin +5–10 %.
+- Kyläläiset alkavat itse käyttää suosittujen paikkojen vaatteita, kun paikka on tasolla 100.
+- Sponsorisopimus: pidä yrityksen vaate päällä 1, 3 tai 8 tuntia oikeaa aikaa. Kaksi päivässä.
+- Mainosjuliste omasta hahmosta. Sen voi tallentaa tai jakaa, ja se seisoo tauluna kartalla tien varressa.
+
+**Oikeat yritykset mainoksissa**
+- 20 paikallista yritystä ja paikkaa sekä 10 suomalaista tuotetta. Mainoksen katsomisesta saa yrityksen vaatteet.
+- Pienet paikalliset yritykset ovat omalla nimellään. Teksteissä on vain julkisista lähteistä tarkistettuja asioita, ei hintoja, arvosteluja eikä logoja. Kauppasivulla lukee, ettei yritys ole tilannut eikä maksanut mainosta.
+- Isot merkit on nimetty vähän uudestaan (Nakia, Faser, Fiskarsi). Alkoholiyrityksiä ei ole.
+- Jos yritys haluaa pois, poista sen rivi tiedostosta `js/oikeat.js`.
+
+**Muuta**
+- Osta parhaat puolestani näyttää kuitin ostoista. Kauppiaan ikkuna, kylän kello ja muistikuvat siistitty.
+- Jokainen ikkuna on katsottu kuvina myös Safarin moottorilla (WebKit).
+
 ## Ideat jonossa
 - Postikortin voi lähettää kyläläiselle, joka vastaa
 - Oma radiokanava, jonka soittolistan pelaaja kokoaa
@@ -120,4 +153,7 @@ Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 mi
 ## Kehittäjälle
 - Ei rakennusvaihetta: `index.html` lataa tiedostot `js/`-kansiosta järjestyksessä.
 - Äänet: `audio/music` pelin kappaleet, `audio/radio` radion musiikki ja puhe, `audio/puhe` puhelut, `audio/soitto` soitto- ja ilmoitusäänet, `audio/ads` mainokset.
-- Oikeita uutisia ja faktoja on vain ALE Uutisissa, tietovisassa ja Lakeus-sovelluksessa, ja niissä näkyy lähde. Kaikki muu on keksittyä.
+- Oikeita uutisia ja faktoja on vain ALE Uutisissa, tietovisassa ja Lakeus-sovelluksessa, ja niissä näkyy lähde. Lisäksi mainoksissa ja vaatteissa on oikeita paikallisia yrityksiä. Kaikki muu on keksittyä.
+- Tyyliluokan ja toiminnon nimi saa olla käytössä vain yhdessä asiassa. Aja ennen julkaisua `tools/luokat.py` (luokat) ja `tools/nimet.py` (`U.`, `A.`, `P.` ja `G.`-nimet).
+- Simulaatiot: `tools/sim2.js` koko peli, `tools/alkusim.js` ensimmäinen tunti, `tools/porsaat.js` porsaanreiät (tarvitsee tallennuksen), `tools/kellotesti.js` kello ja kauppiaat.
+- Uusi mainosyritys: rivi ja piirros `js/oikeat.js`, ääni `audio/ads/<tunnus>.mp3`.

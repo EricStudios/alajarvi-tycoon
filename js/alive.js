@@ -1,6 +1,7 @@
 // Kartan elämä: paikannimet, veden kimallus, puhekuplat, kätköt, alueiden hiukkaset, pilvet ja uutistapahtumien koristeet
 (function(g){
 const m=g.MAP,G=g.GAME,L=g.LOCAL,R=Math.random,INK='#1b252d',fc={};let bub=null,bT=5,vig=null,vk='';
+g.AVA.tyhja.push(()=>{for(const k in fc){if(fc[k])URL.revokeObjectURL(fc[k].src);delete fc[k]}});
 m.face=id=>{if(fc[id]===undefined){fc[id]=null;const i=new Image();i.onload=()=>fc[id]=i;i.src=URL.createObjectURL(new Blob([g.AVA.of(id).replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="216" ')],{type:'image/svg+xml'}))}return fc[id]};
 const FX={saukonkyla:'bf',kurejoki:'seed',keskusta:'gull',hoisko:'leaf',lehtimaki:'ice',kivijarvi:'fly',alavus:'conf',seinajoki:'note'};
 m.under=e=>{const{x,sx,sy,cam,r,W,H,t,calm,na,minS,MW,MH,text}=e,k=cam.s/minS,S0=e.S;m.pts=[];
