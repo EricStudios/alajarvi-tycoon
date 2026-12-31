@@ -13,21 +13,21 @@ D.reg=[
 {id:'keskusta',n:'Alajärven keskusta',in:'Alajärven keskustassa',b:[23.77987,62.98252,23.84913,63.02448],c:'#2b8aa8',tag:'Aaltojen kaupunki',
  intro:'Kitro kohisee, Pysäkillä soi ja Järvikadulla paistuu Alajärvi-pizza. Nyt tehdään isoa bisnestä.',
  pn:'Aalto-torni',pi:'tokyo-tower',ph:[['Arkkitehtikilpailu',600,2500],['Perustukset järven rantaan',1200,4500],['Torni valmistuu',2160,8000]]},
-{id:'hoisko',n:'Hoisko ja Luoma-aho',in:'Hoiskossa ja Luoma-aholla',b:[23.80956,63.01763,23.93644,63.09437],c:'#8a5a9c',tag:'Tehtaita ja tanssilavoja',
+{id:'hoisko',n:'Hoisko ja Luoma-aho',in:'Hoiskossa ja Luoma-aholla',b:[23.80956,63.01763,23.93644,63.09437],c:'#6a7d8c',tag:'Tehtaita ja tanssilavoja',
  intro:'Pohjoisessa puretaan rekkoja päivät ja tanssitaan illat. Kraatterin reuna häämöttää horisontissa.',
- pn:'Kraatterin luotijuna-asema',pi:'locomotive',ph:[['Ratalinja kartalle',1440,6000],['Kiskot ja sillat',2520,10000],['Ensimmäinen juna Helsinkiin',4320,16000]]},
+ pn:'Kraatterin luotijuna-asema',pi:'locomotive',ph:[['Ratalinja kartalle',1152,6000],['Kiskot ja sillat',2016,10000],['Ensimmäinen juna Helsinkiin',3456,16000]]},
 {id:'lehtimaki',n:'Lehtimäki',in:'Lehtimäellä',b:[23.84231,62.75744,23.99169,62.84856],c:'#4f7fb8',tag:'Lakeuden Lappi',
  intro:'Lumi tulee tänne ensimmäisenä. Valkealammella hiihdetään, saunotaan ja lasketaan rahaa villasukat jalassa.',
- pn:'Lakeuden Lapin hiihtokeskus',pi:'skis',ph:[['Lumitykit ja ladut',2160,12000],['Gondolihissi Suokonmäelle',3960,20000],['Maailmancupin avaus',6120,32000]]},
+ pn:'Lakeuden Lapin hiihtokeskus',pi:'skis',ph:[['Lumitykit ja ladut',1555,12000],['Gondolihissi Suokonmäelle',2851,20000],['Maailmancupin avaus',4406,32000]]},
 {id:'kivijarvi',n:'Kivijärvi',in:'Kivijärvellä',b:[25.01839,63.09083,25.14161,63.16517],c:'#1f7f86',tag:'Kukkoja ja mökkejä',
  intro:'Täällä kirkon paikan päätti kukko. Laiturilla ei ole kiire, mutta mökkikauppa käy.',
- pn:'Kelluva kukkokylpylä',pi:'rooster',ph:[['Ponttonit vesille',2880,22000],['Saunalautat ja altaat',5040,34000],['Kukon kiekaisu',7920,52000]]},
+ pn:'Kelluva kukkokylpylä',pi:'rooster',ph:[['Ponttonit vesille',2074,22000],['Saunalautat ja altaat',3629,34000],['Kukon kiekaisu',5702,52000]]},
 {id:'alavus',n:'Alavus ja Tuuri',in:'Alavudella ja Tuurissa',b:[23.59484,62.54844,23.74316,62.63956],c:'#e0a21b',tag:'Leipää ja onnea',
  intro:'Nallenpesän uunista tulee pullaa ja Tuurin kultainen hevosenkenkä kiiltää. Nyt käydään kauppaa isolla vaihteella.',
- pn:'Maailman suurin kyläkauppa',pi:'shopping-bags',ph:[['Parkkipaikka miljoonalle autolle',3600,38000],['Hevosenkenkä avaruuteen näkyväksi',6480,56000],['Kaikkien aikojen avajaiset',10080,82000]]},
+ pn:'Maailman suurin kyläkauppa',pi:'shopping-bags',ph:[['Parkkipaikka miljoonalle autolle',2520,38000],['Hevosenkenkä avaruuteen näkyväksi',4536,56000],['Kaikkien aikojen avajaiset',7056,82000]]},
 {id:'seinajoki',n:'Seinäjoki',in:'Seinäjoella',b:[22.78097,62.74763,22.88703,62.81237],c:'#a32d4c',tag:'Lakeuden suurkaupunki',
  intro:'Lakeuden Risti, tango ja rock. Kun Seinäjoki on puolellasi, koko Suomi kuuntelee.',
- pn:'Pääkaupunkihaku',pi:'crown',ph:[['Maakunnan yhteinen rintama',8640,75000],['Eduskuntatalo Alajärvelle',11520,125000],['Kansanäänestys',14400,0]]}];
+ pn:'Pääkaupunkihaku',pi:'crown',ph:[['Maakunnan yhteinen rintama',10368,75000],['Eduskuntatalo Alajärvelle',13824,125000],['Kansanäänestys',17280,0]]}];
 D.goal=700000;D.startPop=9002;
 // ---------- YRITYKSET ---------- [id, nimi, lon, lat, ikoni, rakennustyyppi, väri, tuote, johtajan nimi, hahmo]
 const B=[
@@ -47,7 +47,7 @@ const B=[
 ['saha2','Alajärven saha',23.6840,63.0340,'carpentry-saw','factory','#c9924e','rekkaa sahatavaraa','Sirkkeli-Sirkka','sirkka'],
 ['tori','Palotori',23.8135,63.0030,'basket','market','#e8c15a','torikassia','Tori-Tauno','tauno'],
 ['albert','Pizzeria Albert',23.8158,63.0021,'pizza','pizzeria','#c8372d','pizzaa','Pizza-Pasi','pasi'],
-['pysakki','Pysäkki',23.8166,63.0018,'bus-stop','youth','#7b5bb5','nuorten iltaa','DJ Dösä','dosa'],
+['pysakki','Pysäkki',23.8166,63.0018,'bus-stop','youth','#5b88b5','nuorten iltaa','DJ Dösä','dosa'],
 ['alareksi','Elokuvateatteri Alareksi',23.8187,62.9995,'clapper-board','cinema','#a32d4c','näytöstä','Popkorni-Pena','pena'],
 ['kitro','Kitron stadion',23.8066,62.9993,'baseball','stadium','#d9713c','ottelua','Lukkari-Lasse','lasse'],
 ['koulukeskus','Alajärven koulukeskus',23.8185,63.007,'school','campus','#e09b3d','ylioppilasta','Lukio-Leena','leena'],
@@ -77,24 +77,24 @@ const B=[
 ['nalle','Nallenpesän leipomo',23.617,62.5869,'croissant','bakery','#c98a4b','pullapussia','Nalle Pullakäpälä','nalle'],
 ['harri','Taidekeskus Harri',23.6080,62.5760,'artist-palette','museum','#c55a7c','maalausta','Pensseli-Pinja','pinja'],
 ['kentta','Alavuden lentokenttä',23.6060,62.5575,'small-airplane','airfield','#7f99ad','lentoa','Kapteeni Pilvi','pilvi'],
-['tivoli','Miljoona Tivoli',23.7060,62.6080,'carousel-horse','park','#d94f8a','kierrosta','Tivoli-Tiina','tiina'],
+['tivoli','Miljoona Tivoli',23.7060,62.6080,'carousel-horse','park','#d94f58','kierrosta','Tivoli-Tiina','tiina'],
 ['tahti','Hotelli OnnenTähti',23.7222,62.6034,'hotel','tallhotel','#e2b23c','hotelliyötä','Respa-Rauno','rauno'],
 ['onnela','Karavaanialue Onnela',23.7280,62.6180,'camping','camp','#79a85b','vaunupaikkaa','Vaunu-Veera','veera'],
 ['tuuri','Veljekset Keskinen',23.7245,62.6029,'shopping-cart','mall','#efc12f','ostoskärryä','Kassa-Kaija','kaija'],
 ['tango','Tangokatu',22.8415,62.7904,'rose','stage','#a32d4c','tangoa','Tango-Tatu','tatu'],
 ['provinssi','Provinssi',22.8388,62.7646,'guitar','festival','#4aa58a','keikkaa','Roudari-Ronja','ronja'],
-['stadion','Jalkapallostadion',22.8152,62.7788,'soccer-ball','stadium','#3b3b46','maalijuhlaa','Maali-Mauri','mauri'],
+['stadion','Jalkapallostadion',22.8152,62.7788,'soccer-ball','stadium','#3d4144','maalijuhlaa','Maali-Mauri','mauri'],
 ['duudson','Duudsonit Park',22.8730,62.7890,'skateboard','park','#e8542f','mustelmaa','Temppu-Tommi','tommi'],
 ['ideapark','Ideapark',22.7935,62.794,'shopping-bags','mall','#4a90c2','shoppailureissua','Ostos-Outi','outi'],
 ['areena','Seinäjoki Areena',22.8227,62.7848,'microphone','arena','#5d6fb5','suurkonserttia','Valo-Valma','valma'],
 ['risti','Lakeuden Risti',22.8453,62.7868,'church','church','#f2efe6','vierailijaa','Suntio Sointu','sointu']];
 const cnt=[7,7,8,7,7,7,7,7];let k=0;D.biz=[];D.bi={};
 // Taloussäädöt (tools/sim.js mittaa näillä pelin keston)
-const E=D.eco=Object.assign({c0:4,ratio:[6,7.5,8.5,9.5,10.5,11.5,12.5,13.5],jump:6,pay0:9,pp:2.2,payG:1.12,g0:1.14,g1:.012,g2:.002,mile:[25,50,100,200,300,400,500,600,700,800,900,1000],mileX:2,upLv:[5,20,50,100,175],upC:[20,900,9e4,8e7,5e12],upX:2.5,mgr:24,cycle:[1,2,3,4,6,8,10,12],ph:[[1.2,25,500],[1.5,120,1.2e4],[1.5,250,6e4]]},g.ECO||{});
-let c=E.c0;D.reg.forEach((r,ri)=>{r.i=ri;r.biz=[];for(let j=0;j<cnt[ri];j++,k++){const a=B[k];if(k)c*=j?E.ratio[ri]:E.jump*E.ratio[ri];
- const z={k,id:a[0],n:a[1],lon:a[2],lat:a[3],ic:a[4],t:a[5],c:a[6],pr:a[7],mn:a[8],ma:a[9],r:ri,j,cost:c,g:E.g0+E.g1*(j%4)+E.g2*ri,ips:c/(E.pay0*Math.pow(k+1,E.pp)*Math.pow(E.payG,k)),T:E.cycle[j]};
+const E=D.eco=Object.assign({c0:[4,60,900,1.5e4,2.5e5,4e6,6e7,1e9],kr:[1,20,600,2e4,2.5e5,1.5e6,1e7,5e7],vr:.35,ve:.01,v0:9,ta:[10,1.5],ratio:[6,7.5,8.5,9.5,10.5,11.5,12.5,13.5],jump:6,pay0:10,pp:2.2,payG:1.14,g0:1.15,g1:.012,g2:.002,mile:[25,50,100,200,300,400,500,600,700,800,900,1000],mileX:2,upLv:[5,20,50,100,175],upC:[20,900,9e4,8e7,5e12],upX:2.2,mgr:24,cycle:[[1.5,3,5,8,12,20,40,90],[3,6,10,18,30,60,150,600],[4,9,18,35,75,180,600,2700],[6,14,30,70,180,480,1800,9000],[8,20,50,130,360,1200,5400,25200],[10,30,80,240,720,2700,10800,50400],[14,45,140,480,1500,5400,21600,93600],[20,70,240,900,3600,14400,50400,144000]],ph:[[1.2,25,500],[1.5,120,1.2e4],[1.5,250,6e4]]},g.ECO||{});
+D.reg.forEach((r,ri)=>{let c=r.c0=E.c0[ri];r.i=ri;r.biz=[];for(let j=0;j<cnt[ri];j++,k++){const a=B[k];if(j)c*=E.ratio[ri];
+ const z={k,id:a[0],n:a[1],lon:a[2],lat:a[3],ic:a[4],t:a[5],c:a[6],pr:a[7],mn:a[8],ma:a[9],r:ri,j,cost:c,g:E.g0+E.g1*(j%4)+E.g2*ri,ips:c/(E.pay0*E.kr[ri]*Math.pow(j+1,E.pp)*Math.pow(E.payG,j)),T:E.cycle[ri][j]};
  z.x=(z.lon-r.b[0])/(r.b[2]-r.b[0]);z.y=(r.b[3]-z.lat)/(r.b[3]-r.b[1]);D.biz.push(z);D.bi[z.id]=z;r.biz.push(z)}
- r.phCost=E.ph[Math.min(2,ri)].map(q=>q*c);r.phLv=[cnt[ri]*6,cnt[ri]*18,cnt[ri]*32]});
+ r.cv=c;r.hr=ri?r.biz[Math.min(3,cnt[ri]-1)].cost/900:0;r.phCost=E.ph[Math.min(2,ri)].map(q=>q*c);r.phLv=[cnt[ri]*6,cnt[ri]*18,cnt[ri]*32]});
 const UP={ // päivitysten nimet rakennustyypeittäin
 cart:['Isompi rasvakattila','Vaaleanpunainen kuorrute','Kylän paras kahvi','Munkkidrone','Kultainen munkki'],
 def:['Kunnon opaste','Uudet työvälineet','Paikallislehden juttu','Automaatio','Maailmanmaine'],
@@ -107,22 +107,22 @@ UP.cabins=UP.lodge=UP.camp=UP.tallhotel=UP.resort;UP.green=UP.farm;UP.arena=UP.s
 D.biz.forEach(z=>z.up=(UP[z.t]||UP.def).map((n,j)=>({n,lv:E.upLv[j],cost:z.cost*E.upC[j]})));
 // ---------- JOHTORYHMÄ ---------- eff: passiivinen [tyyppi, arvo/taso]; act: aktiivinen [tyyppi, kerroin, kesto s]
 D.lead=[
-{id:'koivunen',n:'Vesa Koivunen',ti:'Alajärven kaupunginjohtaja',k:'oikea',r:2,eff:['all',.10],act:['inc',3,90],at:'Kaupungin täysi tuki',av:'koivunen'},
-{id:'aninko',n:'Jaakko Aninko',ti:'Alajärven elinvoimajohtaja',k:'oikea',r:0,eff:['cost',.012],act:['cash',6,0],at:'Uusi yritys kylään',av:'aninko'},
-{id:'joensuu',n:'Antti Joensuu',ti:'Alajärven kaupunginvaltuuston puheenjohtaja',k:'oikea',r:2,eff:['votes',.05],act:['inc',2,180],at:'Yksimielinen päätös',av:'joensuu'},
-{id:'rintamaki',n:'Esko Rintamäki',ti:'Alajärven kaupunginhallituksen puheenjohtaja',k:'oikea',r:3,eff:['alaj',.16],act:['inc',2.5,120],at:'Asia hyväksytty',av:'rintamaki'},
-{id:'hanninen',n:'Jouni Hänninen',ti:'Alajärven tekninen johtaja',k:'oikea',r:1,eff:['proj',.004],act:['cash',5,0],at:'Kaikki tiet auki',av:'hanninen'},
-{id:'kantola',n:'Vesa Kantola',ti:'Alajärven sivistystoimenjohtaja',k:'oikea',r:1,eff:['quiz',.08],act:['quiz',1,0],at:'Tietovisa heti',av:'kantola'},
+{id:'koivunen',n:'Vesa Koivikko',ti:'Alajärven kaupunginjohtaja',k:'oikea',r:2,eff:['all',.10],act:['inc',3,90],at:'Kaupungin täysi tuki',av:'koivunen'},
+{id:'aninko',n:'Jaakko Aningas',ti:'Alajärven elinvoimajohtaja',k:'oikea',r:0,eff:['cost',.012],act:['cash',6,0],at:'Uusi yritys kylään',av:'aninko'},
+{id:'joensuu',n:'Antti Jokisuu',ti:'Alajärven kaupunginvaltuuston puheenjohtaja',k:'oikea',r:2,eff:['votes',.05],act:['inc',2,180],at:'Yksimielinen päätös',av:'joensuu'},
+{id:'rintamaki',n:'Esko Rintaharju',ti:'Alajärven kaupunginhallituksen puheenjohtaja',k:'oikea',r:3,eff:['alaj',.16],act:['inc',2.5,120],at:'Asia hyväksytty',av:'rintamaki'},
+{id:'hanninen',n:'Jouni Hännilä',ti:'Alajärven tekninen johtaja',k:'oikea',r:1,eff:['proj',.004],act:['cash',5,0],at:'Kaikki tiet auki',av:'hanninen'},
+{id:'kantola',n:'Vesa Kantonen',ti:'Alajärven sivistystoimenjohtaja',k:'oikea',r:1,eff:['quiz',.08],act:['quiz',1,0],at:'Tietovisa heti',av:'kantola'},
 {id:'taisto',n:'Mökkitalkkari Taisto',ti:'Kivijärven avainten vartija (keksitty)',k:'maskotti',r:5,eff:['rent',.12],act:['rent',3,180],at:'Mökkikansa tulee',av:'taisto'},
-{id:'saari',n:'Timo Saari',ti:'Alavuden kaupunginjohtaja',k:'oikea',r:6,eff:['reg6',.3],act:['inc',3,90],at:'Alavuden elinvoima',av:'saari'},
-{id:'kiiskila',n:'Jaakko Kiiskilä',ti:'Seinäjoen kaupunginjohtaja',k:'oikea',r:7,eff:['reg7',.3],act:['inc',4,60],at:'Maakunnan veturi',av:'kiiskila'},
-{id:'keskinen',n:'Vesa Keskinen',ti:'Tuurin kyläkauppias',k:'oikea',r:6,eff:['all',.14],act:['cash',15,0],at:'Hullu tarjous',av:'keskinen'},
+{id:'saari',n:'Timo Saarela',ti:'Alavuden kaupunginjohtaja',k:'oikea',r:6,eff:['reg6',.3],act:['inc',3,90],at:'Alavuden elinvoima',av:'saari'},
+{id:'kiiskila',n:'Jaakko Kiiskinen',ti:'Seinäjoen kaupunginjohtaja',k:'oikea',r:7,eff:['reg7',.3],act:['inc',4,60],at:'Maakunnan veturi',av:'kiiskila'},
+{id:'keskinen',n:'Vesku Keskivälinen',ti:'Tuurin kyläkauppias',k:'oikea',r:6,eff:['all',.14],act:['cash',15,0],at:'Hullu tarjous',av:'keskinen'},
 {id:'aaltoa',n:'Alvar Aalto',ti:'Arkkitehti (1898–1976)',k:'legenda',r:2,eff:['all',.16],act:['inc',5,60],at:'Nerokas luonnos',av:'aaltoa'},
 {id:'nelim',n:'Eero Nelimarkka',ti:'Taidemaalari (1891–1977)',k:'legenda',r:2,eff:['stick',.06],act:['pack',1,0],at:'Uusi taulu',av:'nelim'},
 {id:'adler',n:'C. J. Adlercreutz',ti:'Alavuden taistelun voittaja 1808',k:'legenda',r:6,eff:['all',.18],act:['inc',6,45],at:'Rynnäkkö!',av:'adler'},
 {id:'kuula',n:'Toivo Kuula',ti:'Säveltäjä Alavudelta (1883–1918)',k:'legenda',r:6,eff:['off',.08],act:['inc',2,300],at:'Sinfonia',av:'kuula'},
 {id:'kuori',n:'Jaakko Kuorikoski',ti:'Kirkonrakentaja, Kivijärven tapuli 16-vuotiaana',k:'legenda',r:5,eff:['proj',.004],act:['cash',9,0],at:'Tapuli päivässä',av:'kuori'},
-{id:'nallejo',n:'Nallenpesän Nalle',ti:'Maskotti ja pullantuoksun päällikkö',k:'maskotti',r:6,eff:['tap',.5],act:['inc',4,90],at:'Pullahalaus',av:'nalle'},
+{id:'nallejo',n:'Nallenpesän Nalle',ti:'Maskotti ja pullantuoksun päällikkö',k:'maskotti',r:6,eff:['event',.05],act:['inc',4,90],at:'Pullahalaus',av:'nalle'},
 {id:'ankkuri',n:'Ankkuri-Antero',ti:'Kitron villein fani',k:'maskotti',r:2,eff:['club',.12],act:['club',2,180],at:'Kannustusaalto',av:'antero'},
 {id:'kiekuja',n:'Kunnan kukko',ti:'Kivijärven vaakunalintu',k:'maskotti',r:5,eff:['event',.06],act:['event',5,0],at:'Kiekaisu',av:'kukko'}];
 D.li={};D.lead.forEach(l=>D.li[l.id]=l);
@@ -190,7 +190,7 @@ D.club=[
 {id:'ankkurit',n:'Alajärven Ankkurit',l:'Pesäpallo',ic:'baseball',c:'#2b5fa8',s:62},{id:'saukot',n:'Saukonkylän Saukot',l:'Mopopallo',ic:'motor-scooter',c:'#b8643a',s:44},
 {id:'rasti',n:'Järviseudun Rasti',l:'Suunnistus',ic:'compass',c:'#e07b2e',s:50},{id:'jyske',n:'Lehtimäen Jyske',l:'Hiihto',ic:'skis',c:'#4f7fb8',s:54},
 {id:'kure',n:'Kurejoen Kuokka',l:'Kyntö',ic:'tractor',c:'#6b8f3a',s:46},{id:'kivek',n:'Kivijärven Soutajat',l:'Kirkkovene',ic:'canoe',c:'#1f7f86',s:52},
-{id:'pv',n:'Alavuden Peli-Veikot',l:'Pesäpallo',ic:'baseball',c:'#c8372d',s:56},{id:'sjk',n:'SJK',l:'Jalkapallo',ic:'soccer-ball',c:'#33333d',s:66}];
+{id:'pv',n:'Alavuden Peli-Veikot',l:'Pesäpallo',ic:'baseball',c:'#c8372d',s:56},{id:'sjk',n:'SJK',l:'Jalkapallo',ic:'soccer-ball',c:'#35383b',s:66}];
 D.clubUp=[['valmennus','Valmennus','megaphone'],['juniorit','Juniorityö','running-shoe'],['varusteet','Varusteet','t-shirt']];
 // ---------- VIESTIT: huijaus vai aito? ----------
 D.mail=[
