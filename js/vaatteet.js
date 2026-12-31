@@ -70,9 +70,16 @@ V.sponsori=(a,n)=>{B['sp_'+a.id]={id:'sp_'+a.id,sp:a.id,n,s:a.slo,p:a.n,ic:a.ic,
 const OMA=.06,TYO=.02,KATTO=.1,LAAJA=.04;let mk=null;
 // jokainen mainos: [merkki, osuus]. Oma hahmo mainostaa eniten, työssä olevat ja johtoryhmä vähän
 const lue=()=>{const o={},t={},tl={},lis=(a,oma)=>{for(const id of[a.hat>14&&a.hb,a.o>11&&a.ob]){const b=id&&B[id];if(!b)continue;const q=oma?OMA:TYO,koh=b.sp?D.biz.map(z=>z.id):b.kyla?D.reg[b.r].biz.map(z=>z.id):[id];for(const k of koh){const m=oma?o:b.laaja?tl:t;m[k]=(m[k]||0)+q/(b.laaja?4:1)}}};lis(V.get('me'),1);const c=G.CR;if(c)for(const k in c.v)if(G.S.biz[k]?.ml)lis(V.get(c.v[k].f));for(const i of G.S.team||[]){const l=D.li[i];if(l)lis(V.get(l.av))}const r={};for(const k of new Set([...Object.keys(o),...Object.keys(t),...Object.keys(tl)]))r[k]=1+(o[k]||0)+Math.min(KATTO,t[k]||0)+Math.min(LAAJA,tl[k]||0);return r};
-G.mainos=id=>{if(!mk)try{mk=lue()}catch(e){mk={}}return mk[id]||1};const t0=G.touch;G.touch=()=>{mk=null;return t0()};
+G.mainos=id=>{if(!mk)try{mk=lue()}catch(e){mk={}}return mk[id]||1};const t0=G.touch;G.touch=()=>{mk=null;if(asuT()){V.ver++;for(const f of V.tyhja)f()}return t0()};
+// ---------- työasut: asu kuuluu paikalle eikä ihmiselle. Uusi työntekijä saa sen heti, eikä naamaan kosketa ----------
+const AV=['hat','hb','hv','o','ob','ov'],asut=G.asut=()=>X().asu||(X().asu={});
+const riisu=p=>{if(typeof p.f==='string'){const a=G.S.av[p.f];if(a)for(const k of AV)delete a[k]}else if(p.f0){p.f=p.f0;delete p.f0}delete p.ua};
+// vaihtaa asun vain, kun paikka, työntekijä tai asu on muuttunut
+const asuT=()=>{const c=G.CR;if(!c||!G.S||!X()||!X().asu)return 0;let n=0;for(const k in c.v){const p=c.v[k],u=X().asu[k],t=u?AV.map(q=>u[q]??'').join('.'):'';if((p.ua||'')===t)continue;riisu(p);if(u){if(typeof p.f==='string')Object.assign(G.S.av[p.f]||={},u);else{p.f0={...p.f};Object.assign(p.f,u)}p.ua=t}n++}for(const p of c.b)if(p.ua){riisu(p);n++}return n};
+// PR 6:n tallennus: puettu vaate siirtyy paikan työasuksi ja jokainen saa oman naamansa takaisin
+const asuU=()=>{const c=G.CR;if(X().asu||!c)return;const u=X().asu={},pois=p=>{if(typeof p.f==='string')delete G.S.av[p.f];else if(p.f0){p.f=p.f0;delete p.f0}};for(const k in c.v){const p=c.v[k],a=typeof p.f==='string'?G.S.av[p.f]||{}:p.f,o={};if(a.hat>14&&B[a.hb])Object.assign(o,{hat:a.hat,hb:a.hb},a.hv?{hv:a.hv}:{});if(a.o>11&&B[a.ob])Object.assign(o,{o:a.o,ob:a.ob},a.ov?{ov:a.ov}:{});if(Object.keys(o).length)u[k]=o;pois(p)}for(const p of c.b)pois(p)};
 const vm=G.vtM;G.vtM=(z,b)=>vm(z,b)*G.mainos(z.id);
-const ix=G.initX;G.initX=s=>{ix(s);mk=null};for(const n of['elect','uusiAlku']){const f=G[n];if(f)G[n]=(...a)=>{G.vaKirjaa();return f(...a)}}
+const ix=G.initX;G.initX=s=>{ix(s);mk=null;try{asuU();asuT()}catch(e){}};for(const n of['elect','uusiAlku']){const f=G[n];if(f)G[n]=(...a)=>{G.vaKirjaa();return f(...a)}}
 // kyläläiset pukeutuvat suosittujen paikkojen vaatteisiin: sama asu koko päivän, kartalla ja jutellessa
 const KV=['nuori','isanta','naapuri','turisti'],get0=V.get;let kd='',ko={};
 const kylaAsu=id=>{const d=G.dayOf();if(kd!==d){if(kd)setTimeout(V.muuttui,0);kd=d;ko={}}if(id in ko)return ko[id];const s=G.vaMerkit().filter(b=>!b.kyla&&taso(b.id)>=(b.sp?50:100));let h=0;for(const q of d+id)h=(h*31+q.charCodeAt(0))>>>0;if(!s.length||h%5>2)return ko[id]=null;const b=s[(h>>>4)%s.length],hv=V.HV.filter(v=>taso(b.id)>=v[2]),pv=V.PV.filter(v=>taso(b.id)>=v[2]),o={};if(h&8||id==='turisti')Object.assign(o,{hat:hv[(h>>>9)%hv.length][0],hb:b.id,hv:(h>>>13)%3});if(!o.hat||h&16)Object.assign(o,{o:pv[(h>>>6)%pv.length][0],ob:b.id,ov:(h>>>15)%3});return ko[id]=o};
