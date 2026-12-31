@@ -3,7 +3,7 @@
 let x;const INK='#29333b',A=g.ART={INK},cache={};
 const hex=(c,k)=>{const n=parseInt(c.slice(1),16);return'rgb('+[16,8,0].map(b=>Math.max(0,Math.min(255,k<=1?((n>>b)&255)*k:255-(255-((n>>b)&255))*(2-k)))|0).join()+')'};A.shade=hex;
 const svgCache={};
-A.svg=(n,s='')=>`<svg class="ic" viewBox="0 0 32 32" ${s} aria-hidden="true">${g.ICONS[n]||g.ICONS.star}</svg>`;
+A.svg=(n,s='')=>{if(!g.ICONS[n])n='star';return`<svg class="ic${g.SYM.yk(n)?' yk':''}" viewBox="0 0 32 32" ${s} aria-hidden="true">${g.SYM.reuna(n)}${g.ICONS[n]}</svg>`};
 // kuvake tarraksi: kermanvärinen reunus + musta ääriviiva
 A.icon=(n,size=64)=>new Promise(res=>{const k=n+size;if(svgCache[k])return res(svgCache[k]);const im=new Image();im.onload=()=>{const c=document.createElement('canvas');c.width=c.height=size;const x=c.getContext('2d'),p=size*.11,w=size-2*p;const sil=document.createElement('canvas');sil.width=sil.height=size;const sx=sil.getContext('2d');sx.drawImage(im,p,p,w,w);sx.globalCompositeOperation='source-in';sx.fillStyle=INK;sx.fillRect(0,0,size,size);const ring=(r,col)=>{const t=document.createElement('canvas');t.width=t.height=size;const y=t.getContext('2d');for(let a=0;a<16;a++)y.drawImage(sil,Math.cos(a/16*6.283)*r,Math.sin(a/16*6.283)*r);y.globalCompositeOperation='source-in';y.fillStyle=col;y.fillRect(0,0,size,size);x.drawImage(t,0,0)};ring(size*.085,INK);ring(size*.05,'#fff8e6');x.drawImage(im,p,p,w,w);res(svgCache[k]=c)};im.onerror=()=>res(null);im.src=URL.createObjectURL(new Blob([`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 32 32">${g.ICONS[n]||g.ICONS.star}</svg>`],{type:'image/svg+xml'}))});
 // ---------- isometriset palikat ----------

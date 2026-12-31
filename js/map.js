@@ -72,6 +72,8 @@ m.draw=(t,low)=>{if(!img||!W)return;let dt=Math.min(.1,t-lastT);const calm=g.GAM
  else if(!ptr.size&&(Math.abs(vel.x)>.2||Math.abs(vel.y)>.2)){cam.x+=vel.x/cam.s;cam.y+=vel.y/cam.s;vel.x*=.9;vel.y*=.9;clamp()}
  if(!pohja()){x.setTransform(dpr,0,0,dpr,0,0);maa(x)}
  const S=bs(),r=D.reg[m.reg],na=nightA();
+ // Sininen tie
+ m.tieviiva&&m.tieviiva(x,r,sx,sy,cam.s);
  // veneet
  for(const b of boats){b.a+=dt*.5;const a=sx(b.x+Math.cos(b.a*.35)*22),q=sy(b.y+Math.sin(b.a*.5)*8);if(a<-40||a>W+40||q<-40||q>H+40)continue;const k=.5+cam.s*.75;if(m.tv){jaa(b,a,q,k,t);continue}x.save();x.translate(a,q);x.scale(k,k);x.rotate(Math.sin(b.a*1.7)*.06);x.strokeStyle='#ffffff99';x.lineWidth=2;x.beginPath();x.ellipse(0,9,19,4,0,0,7);x.stroke();x.lineWidth=2;x.strokeStyle=INK;x.fillStyle=b.k?'#d6644a':'#fff8e6';x.beginPath();x.moveTo(-15,0);x.quadraticCurveTo(0,4,16,-2);x.quadraticCurveTo(10,9,0,9);x.quadraticCurveTo(-11,9,-15,0);x.fill();x.stroke();if(b.k){x.beginPath();x.moveTo(0,1);x.lineTo(0,-24);x.stroke();x.fillStyle='#fff8e6';x.beginPath();x.moveTo(1,-24);x.quadraticCurveTo(14,-13,12,-3);x.lineTo(1,-2);x.closePath();x.fill();x.stroke()}else{x.fillStyle='#d6452f';x.beginPath();x.arc(0,-6,4.5,0,7);x.fill();x.stroke()}x.restore()}
  // autot oikeilla teillä
