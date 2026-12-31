@@ -51,7 +51,7 @@ Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 mi
 - [x] Koti-valikosta avattu peli täyttää ruudun alareunaan asti, eikä sivu vierity
 - [x] Jos iPhone ei anna koko ruutua, alapalkin napit näkyvät silti kokonaan ja reuna on samaa väriä
 
-## PR 4 – yksi asia kerrallaan
+## PR 4 – yksi asia kerrallaan (yhdistetty)
 
 - [x] EricStudios-logo tarkalleen keskelle ruutua
 - [x] Kartta keskittyy omiin yrityksiin, kun kylään saapuu. Kartta-napin toinen painallus keskittää uudelleen
@@ -77,6 +77,35 @@ Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 mi
 - [x] Muistot-sovellus: isoista hetkistä jää postikortti, jonka voi kääntää ja jakaa kuvana
 - [x] Kaikki 110 tehtävää käyty läpi yksitellen: jokainen vie oikeaan paikkaan. Omien paikkojen arvostelu toimii taas
 - [x] Uuden pelaajan ensimmäinen palkkio noin 25 sekunnissa
+
+## PR 5 – kylän kello ja kauppiaat
+
+**Osta parhaat puolestani**
+- Avautuu tasolla 10. Nappi näkyy harmaana tasolta 7 alkaen.
+- 10 käyttökertaa päivässä, uudet keskiyöllä. Nappi kertoo, montako on jäljellä. Turha painallus ei vie kertaa, eikä puhelimen kellon siirto tuo lisää.
+
+**Kylän kello** (tasolta 4, avautuu yläreunan kellonajasta tai Lisää-valikosta)
+- Kolme tehtävää päivässä: aamu 5–10, päivä 10–16, ilta 16–22. Vain siinä ajassa tehty lasketaan.
+- Kellokortti: 12 leimaa = arkku ja muikkuja. Koko päivä = tarrapussi.
+- Ruuhka-ajat: jokainen paikka tuottaa +25 % omina tunteinaan, esimerkiksi lounaspaikat keskipäivällä.
+- Viikon tavat, esimerkiksi hernekeittotorstai ja lauantain tanssit: niiden paikat tuottavat +50 %.
+- Aurinko nousee ja laskee Alajärven oikeisiin aikoihin.
+
+**Kyläläiset kartalla**
+- Kartalla kävelijä on sama henkilö, joka puhuu. Sisältö arvotaan jo, kun kävelijä tulee kartalle.
+- Kävelevät teitä pitkin. Myöhään yöllä liikkuvat vain yövirkut.
+
+**Kauppiaat** (tasolta 6)
+- 12 keksittyä kauppiasta. Jokaisella on oma maine, joka on eri pelaajilla erilainen ja muuttuu lainojen mukaan.
+- Viisi kauppaa: laina (taustat), osuus (laske riski), tavaraerä (laske), vanha esine (tutki aitous), kausitavara (katso kalenteri).
+- Vastaus on aina pääteltävissä. Ainoa arpa on lainan ja osuuden toteutuminen, ja sen todennäköisyys näkyy.
+- Laina maksetaan takaisin oikeaan kellonaikaan, ei koskaan yöllä. Maksusta tulee tekstiviesti.
+- Kahvia saa oikeasta päätöksestä, myös kun kieltäytyy. Aina kyllä tai aina ei ei kannata.
+- Puhelimen Vihko näyttää avoimet lainat, historian ja kauppiaiden maineen.
+
+**Korjattu samalla**
+- Peli käynnistyy aina, vaikka jokin sivu jäi auki. Jos sivua ei voi palauttaa, avautuu kartta.
+- Puuttuneita kuvakkeita lisätty. Yrityslistan kaksi rinnakkaista nappia mahtuvat myös isoilla summilla.
 
 ## Ideat jonossa
 - Postikortin voi lähettää kyläläiselle, joka vastaa

@@ -5,7 +5,7 @@ G.UN={day:['Päiväputki','calendar',2],phone:['Puhelin','mobile-phone',3],tasot
 // ennen tätä päivitystä pitkälle pelannut pitää kaiken avaamansa
 G.auki=k=>{const u=G.UN[k];return!u||X().lv>=u[2]||!!X().unK};
 // ---------- tehtävät ----------
-const TM={stock:'inv',prop:'prop',pizza:'pizza',club:'club',local:'local',phone:'phone',wheel:'wheel',city:'city',album:'album',rev:'revs',ads:'ads',elect:'elect',lead:'lead',mini:'mini',quiz:'quiz',hol:'hol',day:'day',tahti:'tahti'},LV={post:6,fol:15,pg:8,donate:17,uud:0};
+const TM={stock:'inv',prop:'prop',pizza:'pizza',club:'club',local:'local',phone:'phone',wheel:'wheel',city:'city',album:'album',rev:'revs',ads:'ads',elect:'elect',lead:'lead',mini:'mini',quiz:'quiz',hol:'hol',day:'day',tahti:'tahti',kello:'kello',kaup:'kaup'},LV={post:6,fol:15,pg:8,donate:17,uud:0};
 const kelpo=q=>{const k=TM[q.go];return(!k||G.auki(k))&&X().lv>=(LV[q.m]||0)},teh=()=>S().qd||={},ok=q=>G.metric(q.m)>=q.n;
 G.qLista=(n=4)=>{const o=[],d=teh();for(const i of G.qJ||G.quests.keys()){if(o.length>=n)break;if(!d[i]&&kelpo(G.quests[i]))o.push(i)}return o};
 // ensimmäiset seitsemän kulkevat järjestyksessä, sen jälkeen valmis tehtävä nousee aina esiin
