@@ -9,7 +9,7 @@ G.fresh=()=>({v:1,born:now(),last:now(),play:0,kas:D.reg.map((r,i)=>i?0:D.biz[0]
  biz:{},bl:{},reg:1,cur:0,proj:D.reg.map(()=>0),pa:null,lead:{},team:[],cd:{},tree:{},st:{},packs:0,packSince:0,buff:[],
  q:{next:now()+90e3,n:0,right:0,perfect:0,seen:{}},mini:{},miniCd:{},prop:{},pIdx:{m:1,k:1},stock:{},news:[],stockT:0,divT:0,newsT:40,pend:[],orders:{},
  bank:{sav:0,term:[],loan:0,rep:0},club:{},season:{n:1,round:0,t:150,tab:{}},troph:0,pizza:{},maine:0,don:0,rev:{},ach:{},quest:0,daily:null,streak:{d:'',n:0},
- mail:{t:240,cur:null,right:0,wrong:0,seen:[]},c:{},set:{mus:.55,sfx:.8,amb:.35,vib:1,num:0,fx:1,voi:.9,pop:1,adw:1},av:{},won:0,wonAt:0,hist:[],al:{next:now()+420e3,seen:[],n:0},tut:0,rst:0,autoB:0,seenR:0});
+ mail:{t:240,cur:null,right:0,wrong:0,seen:[]},c:{},set:{mus:.55,sfx:.8,amb:.35,vib:1,num:0,fx:1,voi:.9,pop:1,adw:1,ilm:1},av:{},won:0,wonAt:0,hist:[],al:{next:now()+420e3,seen:[],n:0},tut:0,rst:0,autoB:0,seenR:0});
 // joka kylällä on oma kassa. S.cash tarkoittaa aina sen kylän rahoja, jossa pelaaja on
 const nol=()=>D.reg.map(()=>0);G.alkuP=r=>r.c0*(r.i?30:1.01)*Math.pow(4,S.tree.alku||0);
 const kytke=()=>{let cu=S.cur|0;delete S.cur;delete S.cash;Object.defineProperty(S,'cur',{enumerable:true,configurable:true,get:()=>cu,set:v=>{cu=v;dirty=1}});Object.defineProperty(S,'cash',{enumerable:false,configurable:true,get:()=>S.kas[cu],set:v=>{S.kas[cu]=v}})};

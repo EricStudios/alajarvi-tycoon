@@ -44,12 +44,24 @@ Pelaajan palaute testiversiosta, kaikki tehty:
 
 Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 min. Voitto noin 50–65 päivässä, kun pelaa 20–50 minuuttia päivässä.
 
-## PR 3 – iPhonen ruutu kuntoon
+## PR 3 – iPhonen ruutu kuntoon (yhdistetty)
 
 - [x] Kartta ei enää veny, kun puhelinta kääntää
 - [x] Yläpalkki ei jää käännettynä kameran alle
 - [x] Koti-valikosta avattu peli täyttää ruudun alareunaan asti, eikä sivu vierity
 - [x] Jos iPhone ei anna koko ruutua, alapalkin napit näkyvät silti kokonaan ja reuna on samaa väriä
+
+## PR 4 – yksi asia kerrallaan
+
+- [x] EricStudios-logo tarkalleen keskelle ruutua
+- [x] Kartta keskittyy omiin yrityksiin, kun kylään saapuu. Kartta-napin toinen painallus keskittää uudelleen
+- [x] Kolikot, konfetit ja äänet kuuluvat vain siihen näkymään, jossa ne syntyvät
+- [x] Pelin omat ilmoitukset odottavat, kunnes ollaan kartalla. Monta ilmoitusta tulee yhtenä koosteena
+- [x] Ylhäältä tulevat vain puhelimen ilmoitukset, pelin omat tulevat alas
+- [x] Isojen ikkunoiden, puheluiden ja viestien välissä on aina tauko
+- [x] Ohi menneet ilmoitukset voi lukea postilaatikosta kohdasta Äskettäin
+- [x] Pelin ilmoitukset saa pois päältä asetuksista
+- [x] Lyhyempi Odottaa sinua -lista ja rauhallisemmat numeromerkit
 
 ## Ideat jonossa
 - Oma radiokanava, jonka soittolistan pelaaja kokoaa
