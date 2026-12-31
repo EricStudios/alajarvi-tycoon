@@ -62,3 +62,9 @@ button[data-on]::after{content:attr(data-on);display:block;flex-basis:100%;font:
 .bkr{margin-top:10px}.bkr .pbb,.pcd.row .pbb{flex:none;width:auto;padding:0 13px;min-height:42px}.btk{flex:none;min-height:42px;min-width:84px;padding:0 12px;border-radius:8px;background:var(--pk);color:var(--pt);font:600 15px Teksti}.btk.off{opacity:.55}
 #ph:has(.bta) .phx{display:none}
 #app:has(#pul) #toasts,#app:has(.rng) #toasts{visibility:hidden}
+
+/* koti-valikosta avattu peli: iPhone antaa koko ruudun vain, kun sivu pyytää sen itse. Selaimen välilehdessä näin ei saa tehdä */
+@media(display-mode:standalone),(display-mode:fullscreen){html,body{height:100vh}}
+html.koti,html.koti body{height:100vh}
+/* pelin ulkopuolelle jäävä kaistale on aina samaa väriä kuin pelin oma reuna */
+html{background:#26323b}html.alku,html.alku body{background:#4a1f86}
