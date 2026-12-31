@@ -74,6 +74,8 @@ s('camping',p('M2.500 27.500 14.500 7l12 20.500z',KE)+p('M14.500 7l6 20.500H8.50
 s('beach-with-umbrella',p('M2.500 29c4-6 23-6 27 0z','#edd39a')+p('M17 25 12.500 8.500')+p('M2.500 15C2.500 7 9 3 14 3.500S25 8 25.500 13c-2.500-1.500-5-1-7.500.300-2.500-1.300-5.300-.800-7.700.700-2.800-1.200-5.300-1-7.800 1z',PU)+p('M10.300 14c0-4.500 1-8 2.700-10.500 2.800 2.300 4.500 5.500 5 9.800',VA)+c(26,5,2.500,KE));
 s('television',p('M11 2.500l5 5 5-5')+p('M3 7.500h26v18.500H3z','#a5643a')+p('M6 10.500h15.500v12.500H6z',VS)+c(25.2,13,1.300,KE,'stroke-width="1.400"')+c(25.2,18,1.300,KE,'stroke-width="1.400"')+p('M8.500 26v3M23.500 26v3')+p('M9 15.500l3-2.500','none','stroke="#fff" stroke-width="2"'));
 s('tuuli',k2('M3 11.500h15a4 4 0 1 0-4-4M3 17h22a4 4 0 1 1-4 4M3 22.500h9.500a3.300 3.300 0 1 1-3.300 3.300','#7fc4ea',6,3.400));
+s('floppy',p('M5 5h17.500L27 9.500V27H5z','#3b78c2')+p('M10 5h10.500v7.500H10z','#e7edf0')+p('M9 17h14v10H9z','#fff')+p('M17 7v3.500M12 20.500h8M12 23.700h5','none'));
+s('open-file-folder',p('M4 26V7h9l3 3.500h10V14','#e0a01c')+p('M4 26l4-12h21l-4 12z','#ffd35c'));
 s('sinitie',p('M8 20v9.500M24 20v9.500','none','stroke-width="3.200"')+p('M2.500 4.500h27v16.500h-27z','#1d5fb8')+p('M5.300 7.300h21.400v10.900H5.300z','none','stroke="#fff" stroke-width="1.300"')+p('M7.500 13.300q2.100-3.200 4.250 0t4.250 0 4.250 0 4.250 0','none','stroke="#fff" stroke-width="2.200"'));
 // yksiväriset merkit saavat seurata tekstin väriä, muut pitävät tumman ääriviivan ja saavat väripohjalla vaalean reunan
 const YK=['cross-mark','plus','minus','musical-note','musical-notes','bust-in-silhouette','busts-in-silhouette','paw-prints'],R={};

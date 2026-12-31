@@ -23,7 +23,7 @@ const yksi=(q,oma)=>nayta(kuva(q.i)+`<span><b>${q.h}</b>${q.t}</span>`,q.y?'y':'
 const kooste=L=>nayta(`<span class="kos"><b>${L.length} uutta asiaa</b>${L.slice(0,3).map(q=>`<i>${kuva(q.i)}<span>${q.h}</span></i>`).join('')}${L.length>3?`<em>ja ${L.length-3} muuta</em>`:''}</span>`,'',4800,L);
 // viimeiset ilmoitukset jäävät talteen: ne voi lukea postilaatikosta
 const L0=()=>G.S.x.il||=[],muista=q=>{const l=L0();if(l[0]&&l[0][1]===q.h){l[0][2]=q.t;l[0][3]=G.now();return}l.unshift([q.i,q.h,q.t,G.now()]);if(l.length>8)l.length=8};
-U.ilmL=()=>{const l=L0();return l.length?`<h3 class="gh ilh">Äskettäin</h3><div class="ilh">${l.map(q=>`<div class="row">${kuva(q[0])}<span class="g"><b>${q[1]}</b><small>${q[2]}</small></span><time>${new Date(q[3]).toLocaleTimeString('fi-FI',{hour:'numeric',minute:'2-digit'})}</time></div>`).join('')}</div>`:''};
+U.ilmL=(m=6)=>{const l=L0().slice(0,m);return l.length?`<h3 class="gh ilh">Äskettäin</h3><div class="ilh">${l.map(q=>`<div class="row">${kuva(q[0])}<span class="g"><b>${q[1]}</b><small>${q[2]}</small></span><time>${new Date(q[3]).toLocaleTimeString('fi-FI',{hour:'numeric',minute:'2-digit'})}</time></div>`).join('')}</div>`:''};
 // o: auto = peli kertoo itse, k = saman asian avain, yh = yhdistä samaan, ph = kuuluu puhelimeen, s = ääni, kun ilmoitus näkyy, ttl = vanhenee, heti = ei odota taukoa
 U.toast=(i,h,t='',y,o={})=>{if(typeof o!=='object')o={};const n=nyt(),oma=!o.auto&&n-tapT<700,p=pinta(),q={i,h,t,y,o,k:o.k||i+h,at:n};
  if($('#ph:not(.bye)')&&(o.ph||oma)&&p==='puhelin'&&g.PHN){PHN.note(h,t);return}
