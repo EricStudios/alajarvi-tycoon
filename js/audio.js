@@ -3,7 +3,9 @@
 const A=g.SND={},LS={};let ctx,mLp,aLp,oma=0,mBus,sBus,aBus,vBus,dry,wet,duck,sprite,meta,loops,cur=null,want=null,amb=null,wantAmb=null,ready=0,hidden=false,ever=0,gest=-1e4,ph=0,back=null,tArg=null,wd=0,mark=null,dc=null;
 const bufs=new Map(),S=()=>g.GAME.S.set;
 // purku erillisellä kontekstilla: puretut äänet säilyvät, vaikka soittokonteksti suljetaan
-const dec=async u=>{const r=await fetch(u);if(!r.ok)throw Error(u);const b=await r.arrayBuffer();dc||=new(g.OfflineAudioContext||g.webkitOfflineAudioContext)(2,64,44100);return new Promise((ok,no)=>{const q=dc.decodeAudioData(b,ok,no);q&&q.catch&&q.catch(no)})};
+// lyhyet äänet voivat olla koottuina isompiin tiedostoihin (PAKIT: osoite -> [paketti, alku, pituus])
+const pak=new Map(),hae=async(u,sig)=>{const q=g.PAKIT&&g.PAKIT[u];if(!q){const r=await fetch(u,sig?{signal:sig}:{});if(!r.ok)throw Error(u);return r.arrayBuffer()}const n=q[0];let h=pak.get(n);if(!h){h=fetch('audio/pak/'+n+'.mp3').then(r=>{if(!r.ok)throw Error(n);return r.arrayBuffer()});h.catch(()=>pak.delete(n));pak.set(n,h);if(pak.size>4)pak.delete(pak.keys().next().value)}return(await h).slice(q[1],q[1]+q[2])};
+const dec=async u=>{const b=await hae(u);dc||=new(g.OfflineAudioContext||g.webkitOfflineAudioContext)(2,64,44100);return new Promise((ok,no)=>{const q=dc.decodeAudioData(b,ok,no);q&&q.catch&&q.catch(no)})};
 // iPhone: 'ambient' soi muiden sovellusten rinnalla eikä tee peliäänestä mediasoitinta lukitusnäytölle tai Dynamic Islandiin
 A.sess=off=>{try{if(navigator.audioSession)navigator.audioSession.type=!off&&S().sil?'playback':'ambient'}catch(e){}try{const m=navigator.mediaSession;if(m){m.metadata=null;m.playbackState='none'}}catch(e){}};
 A.on=()=>!!ctx;
@@ -29,7 +31,7 @@ const hetki=s=>{if(!ph||!ctx)return;const e=performance.now()+s*1000;if(e<=hilj)
 const muk=()=>{if(!ctx||!duck)return;const t=ctx.currentTime,v=taso(),k=held===1?.08:v<(muk.v??1)?.14:.45;muk.v=v;duck.gain.cancelScheduledValues(t);duck.gain.setTargetAtTime(v,t,k);for(const f of[mLp,aLp]){f.frequency.cancelScheduledValues(t);f.frequency.setTargetAtTime(ph?640:20000,t,ph?.12:.3)}{const r=!rad||held===1||oma||seq||ph&&hilj>performance.now()?0:(A.rNak?1:(held||1)*(ph?.4:1));rG.gain.cancelScheduledValues(t);rG.gain.setTargetAtTime(r,t,r?.35:.06);rL.frequency.setTargetAtTime(ph&&!A.rNak?1100:20000,t,.15);A.rTaso=r}A.vol()};
 // radio: oma väylä, joka hiljenee mainoksissa, puheluissa ja kun puhelimen sovellus soittaa omaansa
 A.radOn=on=>{rad=on?1:0;muk()};A.radNak=on=>{A.rNak=on;muk()};
-let d24=null;A.dec24=async(u,sig)=>{const r=await fetch(u,sig?{signal:sig}:{});if(!r.ok)throw Error(u);const b=await r.arrayBuffer();d24||=new(g.OfflineAudioContext||g.webkitOfflineAudioContext)(1,64,24000);return new Promise((ok,no)=>{const q=d24.decodeAudioData(b,ok,no);q&&q.catch&&q.catch(no)})};
+let d24=null;A.dec24=async(u,sig)=>{const b=await hae(u,sig);d24||=new(g.OfflineAudioContext||g.webkitOfflineAudioContext)(1,64,24000);return new Promise((ok,no)=>{const q=d24.decodeAudioData(b,ok,no);q&&q.catch&&q.catch(no)})};
 A.hold=on=>{held=on;muk()};A.oma=on=>{oma=on?1:0;muk()};A.taso=()=>({taso:taso(),ph,held,oma,seq:!!seq,g:duck&&duck.gain.value,f:mLp&&mLp.frequency.value});
 const clips={};A.clipLoad=u=>ever?clips[u]||=dec(u).catch(e=>{delete clips[u];throw e}):Promise.reject(Error('ei ääntä'));
 A.clip=async(u,off=0)=>{const b=await A.clipLoad(u);if(!ctx)throw Error('piilossa');const s=ctx.createBufferSource();s.buffer=b;s.connect(vBus);s.start(0,Math.max(0,off));hetki(b.duration-off+.4);return{d:b.duration-off,stop(){try{s.stop()}catch(e){}hilj=0;muk()}}};
