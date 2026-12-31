@@ -16,7 +16,8 @@ const place=()=>{const W2=228,H2=206,P=1.3,ero=(dx,dy)=>Math.pow(Math.pow(Math.a
  Q.forEach(q=>{q.z.px=q.x;q.z.py=q.y});let best=null;for(let y=230;y<MH-230;y+=30)for(let xx=150;xx<MW-140;xx+=30){let d=9;for(const q of Q)d=Math.min(d,ero(q.x-xx,q.y-y));const v=Math.min(d,1.1)*3-Math.hypot(xx-600,y-800)/2600;if(!best||v>best.v)best={v,x:xx,y}}r.site={n:'site',x:best.x,y:best.y}}};
 m.init=(canvas,callbacks)=>{cv=canvas;x=cv.getContext('2d');cb=callbacks;cv.addEventListener('contextlost',e=>e.preventDefault());cv.addEventListener('contextrestored',()=>m.fix());place();m.size();
 // kartta seuraa aina omaa kokoaan, joten kuva ei voi jäädä venyneeksi
-if(g.ResizeObserver)new ResizeObserver(()=>{if(cv.offsetWidth&&(cv.offsetWidth!==W||cv.offsetHeight!==H))m.size()}).observe(cv);
+// (kesken käännön koko on hetken väärä: silloin odotetaan, että ruutu.js on laskenut oikean)
+if(g.ResizeObserver)new ResizeObserver(()=>{if(cv.offsetWidth&&Math.abs(cv.offsetHeight-g.RUUTU.h)<2&&(cv.offsetWidth!==W||cv.offsetHeight!==H))m.size()}).observe(cv);
 cv.addEventListener('pointerdown',down);cv.addEventListener('pointermove',move);for(const e of['pointerup','pointercancel'])cv.addEventListener(e,up);cv.addEventListener('wheel',e=>{e.preventDefault();zoom(e.offsetX,e.offsetY,Math.exp(-e.deltaY*.0015))},{passive:false})};
 m.size=()=>{if(!cv.offsetWidth)return;W=cv.offsetWidth;H=cv.offsetHeight;dpr=Math.min(g.devicePixelRatio||1,g.GAME.S&&g.GAME.S.set.fx===0?1.25:2);cv.width=W*dpr;cv.height=H*dpr;refS=Math.max(W/MW,H/MH);minS=Math.min(refS,W/MW);cam.s=Math.max(minS,Math.min(cam.s,refS*3.4));clamp()};
 const clamp=()=>{const w=W/2/cam.s,h=H/2/cam.s;cam.x=Math.max(w,Math.min(MW-w,cam.x));const a=h-pad.t/cam.s,b=MH-h+pad.b/cam.s;cam.y=a>b?(a+b)/2:Math.max(a,Math.min(b,cam.y))};m.pad=(t,b)=>{pad.t=t;pad.b=b;if(W)clamp()};
