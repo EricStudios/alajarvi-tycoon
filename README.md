@@ -13,10 +13,10 @@
   <img src="docs/kuvat/henkilokunta.webp" alt="Kylän henkilökuntakuva pelissä" width="19%">
   <img src="docs/kuvat/radio.webp" alt="Radio" width="19%">
   <img src="docs/kuvat/peoplebook.webp" alt="People Book" width="19%">
-  <img src="docs/kuvat/puhelu.webp" alt="Puhelu pelissä" width="19%">
+  <img src="docs/kuvat/sininentie.webp" alt="Sininen tie ja isännän traktorimatka pelissä" width="19%">
 </p>
 
-<p align="center">Oikea kartta · Oikea kello · 17 radiokanavaa · Puhelin, joka soi</p>
+<p align="center">Oikea kartta · Oikea kello · 17 radiokanavaa · Sininen tie traktorilla</p>
 
 ### Koko näytölle
 

@@ -140,7 +140,7 @@ Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 mi
 - Osta parhaat puolestani näyttää kuitin ostoista. Kauppiaan ikkuna, kylän kello ja muistikuvat siistitty.
 - Jokainen ikkuna on katsottu kuvina myös Safarin moottorilla (WebKit).
 
-## PR 7 – napit oikeisiin paikkoihin, työasut ja henkilökuntakuva
+## PR 7 – napit oikeisiin paikkoihin, työasut ja henkilökuntakuva (yhdistetty)
 
 **Miksi Pue-nappi vei väärään paikkaan**
 - Kaksi omaa virhettä PR 6:ssa. Nappi avasi naaman muokkauksen vaatteiden sijaan, ja ikkuna jäi jonoon työntekijän ikkunan taakse. Siksi nappi näytti kuolleelta.
@@ -170,6 +170,51 @@ Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 mi
 - Rahapussissa, pankissa ja kaaviossa oli dollari ja jeni. Nyt niissä on euro.
 - Kunnan palvelut kertovat, milloin työryhmä vapautuu, ja työn alla olevat ovat listan alussa.
 
+## PR 8 – selkeät symbolit, Sininen tie, yhteiskuva ja kahdeksan uutta sovellusta
+
+**Symbolit**
+- Noin 60 merkkiä piirretty uudestaan: kahvikuppi ensin, sitten muikku, sauna, munkki, tuli, postilaatikko, puhelin, kilpi, kaaviot ja rakennukset.
+- "Valkoinen tekstuuri" johtui siitä, että merkin ääriviiva vaihtui valkoiseksi värillisellä pohjalla. Nyt ääriviiva on aina tumma, ja värillisellä pohjalla on ohut vaalea reuna.
+
+**Sininen tie** (Blå vägen, taso 9 ja Kurejoki auki)
+- Kartalla on oikeat tienumerot oikeilla teillä: valtatiet 16 ja 18 punaisella, kantatiet 58, 66, 67 ja 68 keltaisella, seututiet valkoisella. Saukonkylässä katkoviivainen 16 tarkoittaa, että tie vie valtatielle 16.
+- Valtatie 16 on kartalla maalattu siniseksi ja sen varrella on SINISEN TIEN kyltti. Kylttiä voi napauttaa.
+- Isännän traktorimatka: 13 etappia Lapualta Mo i Ranaan ja takaisin itään Tohmajärvelle. Matka kestää oikeaa aikaa, traktori ajaa 40 km/h.
+- Joka etapilta tulee piirretty postikortti, jossa on oikea fakta ja isännän terveiset. Kortti antaa pysyvästi +1 % Kurejoelle, Alajärven keskustaan ja Hoiskoon.
+- Neljä tehtävää, kymmenen visakysymystä, huhuja, latausnäytön vihjeitä ja kolme kohtaamista kartalla.
+
+**Yhteiskuva**
+- Ennen kuvaa näkyy heti, ketkä siinä ovat ja missä järjestyksessä. Ennen siinä oli pelkkä harmaa ruutu.
+- Kylän väki tai kaikki kylät, järjestyksen voi arpoa uudestaan, ja nappi kertoo ihmisten määrän.
+- Safarissa kuva näytetään vasta, kun se on purettu valmiiksi. Muuten ruutu ehti näkyä tyhjänä.
+
+**Latausnäyttö** kestää aina vähintään kolme sekuntia tekijäruudun jälkeen, ja palkki täyttyy tasaisesti.
+
+**Uudet sovellukset Kuukkeli Playssa**
+
+| Taso | Sovellus | Mitä tekee |
+|---|---|---|
+| 10 | Murrekone | kääntää oman lauseen eteläpohjalaiseksi |
+| 13 | Taskukantele | viisi kieltä, kaksi sävelmää opeteltavaksi |
+| 16 | Päivän sana | viisikirjaiminen sana, joka päivä uusi |
+| 20 | Mummon reseptit | määrät lasketaan syöjien mukaan |
+| 24 | Hiljaisuus | kuusi luonnon ja kylän ääntä päällekkäin, pelin musiikki vaikenee |
+| 26 | Neljän suora | mummo pelaa vastaan |
+| 30 | Tähtitaivas | viisi tähtikuviota viivoitettavaksi |
+| 33 | Yli vai ali | kirpputorin hintojen arvausta |
+
+Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
+
+**Muut huomiot, jotka korjattiin**
+- Valmiit tehtävät nostetaan yhdellä napautuksella.
+- Lukitut johtajat ja paikat olivat kapeana pinona, koska uutisilla oli sama tyyliluokka.
+- Kahvi-ikkuna näyttää, mistä kahvia saa juuri nyt, ja vie sinne.
+- Tyhjä työntekijäsivu neuvoo avaamaan ensimmäisen paikan.
+- Repun numerot eivät peitä kuvia. Haasteiden kuukausirata erottuu ja näyttää pisteet.
+- Valitun välilehden painike vieritetään aina näkyviin. Pitkä otsikko pienenee yhdelle riville.
+- Onnenpyörän osoitin ei peitä otsikkoa. Voimat-ikkuna kertoo, mitä voimat ovat.
+- Prosenttimerkki pysyy luvun kanssa samalla rivillä.
+
 ## Ideat jonossa
 - Postikortin voi lähettää kyläläiselle, joka vastaa
 - Oma radiokanava, jonka soittolistan pelaaja kokoaa
@@ -181,6 +226,8 @@ Tahti simulaatiossa: taso 5 noin 10 min, Kurejoki noin 38 min, taso 8 noin 75 mi
 - Kartan ulkoasu, valikkojen ääniefektit, mainosten ilme, huhunkertojat
 
 ## Kehittäjälle
+- Uusi merkki lisätään tiedostoon `js/symbolit.js`. Ääriviivan väri tulee muuttujasta `--ik` ja vaalea reuna muuttujasta `--tr`.
+- Tienumerot tulevat tiedostosta `js/tielinjat.js`, jonka `tools/pack_tiet.py` tekee OpenStreetMapin ja Overturen aineistosta.
 - Ei rakennusvaihetta: `index.html` lataa tiedostot `js/`-kansiosta järjestyksessä.
 - Äänet: `audio/music` pelin kappaleet, `audio/radio` radion musiikki ja puhe, `audio/puhe` puhelut, `audio/soitto` soitto- ja ilmoitusäänet, `audio/ads` mainokset.
 - Oikeita uutisia ja faktoja on vain ALE Uutisissa, tietovisassa ja Lakeus-sovelluksessa, ja niissä näkyy lähde. Lisäksi mainoksissa ja vaatteissa on oikeita paikallisia yrityksiä. Kaikki muu on keksittyä.

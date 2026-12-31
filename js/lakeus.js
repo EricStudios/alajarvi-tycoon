@@ -135,7 +135,7 @@ const pva=()=>{const L=kaikki();return L[(pvn()*37)%L.length]},vit=()=>O.vitsit[
 const kort=(v,k)=>`<div class="lkj">${v[2]?`<img src="img/kuvat/u_${v[2]}.webp" alt="" loading="lazy">`:''}<div><b>${v[0]}</b>${v[1]?`<p>${v[1]}</p>`:''}</div></div>`;
 const nay=()=>{Q.app='lk';if(os){const o=O.os.find(q=>q[0]===os);return scr('app lke',()=>bar(o[1],'#8a5a12','lkb')+`<div class="psc">${O[os].map(v=>kort(v)).join('')}</div>`)}
  const h=Q.H(),d=G.day(),p=pva();if(h.lkd!==d){h.lkd=d;const r=G.give({k:2});setTimeout(()=>Q.pay(r,'Päivän lakeus'),500)}
- scr('app lke',()=>bar('Lakeus','#8a5a12')+`<div class="psc"><h4>Päivän lakeus</h4>${kort(p[1])}<h4>Päivän vitsi</h4>${kort(vit())}<h4>Päivän mietelause</h4>${kort(san())}<div class="lkr">${O.os.map(o=>`<button data-ph="lko:${o[0]}">${ic(o[2],34)}<b>${o[1]}</b><small>${O[o[0]].length}</small></button>`).join('')}</div></div>`)};
+ scr('app lke',()=>bar('Lakeus','#8a5a12')+`<div class="psc"><h4>Päivän lakeus</h4>${kort(p[1])}<h4>Päivän vitsi</h4>${kort(vit())}<h4>Päivän mietelause</h4>${kort(san())}<div class="lkh">${O.os.map(o=>`<button data-ph="lko:${o[0]}">${ic(o[2],34)}<b>${o[1]}</b><small>${O[o[0]].length}</small></button>`).join('')}</div></div>`)};
 PU.lk=['Lakeus','sheaf-of-rice','#f3e0b0','local',()=>{os=null;SND.play('open',{v:.5});nay()}];N.lk=()=>Q.H().lkd===G.day()?0:1;
 K.lko=k=>{os=k;SND.play('page',{v:.5});nay()};K.lkb=()=>{os=null;SND.play('page',{v:.4});nay()};
 // julkisuudesta tuttuja hahmoja naamioituina: nimet ja puheet ovat pelin omia

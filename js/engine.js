@@ -66,7 +66,7 @@ G.buyMgr=z=>{const b=S.biz[z.id];if(!b||!b.n)return false;if(!b.ml){if(!G.payR(z
 // Käsin käynnistys: yksi painallus aloittaa kierroksen, ja palkkio tulee vasta, kun mittari on perillä.
 // Lisäpainallukset eivät nopeuta eivätkä maksa mitään, eikä työntekijän hoitamaa paikkaa tarvitse painaa.
 G.tapBiz=z=>{const b=S.biz[z.id];if(!b||!b.n||b.kii>0)return'kiinni';if(b.ml)return'vetaja';if(b.run)return'kay';b.run=1;b.p=b.p||0;inc('taps');return'alku'};
-// käsin loppuun asti pyöritetyt kierrokset: joka sadas maksaa 5 % siitä, mitä sata kierrosta tuotti
+// käsin loppuun asti pyöritetyt kierrokset: joka sadas maksaa 5 % siitä, mitä sata kierrosta tuotti
 const PUT=G.PUT={n:100,k:.05};const kasi=(z,b,v)=>{v*=M.kasi;const on=Math.random()<.03;if(on)v*=3;b.kn=(b.kn||0)+1;b.ks=(b.ks||0)+v;inc('kier');let bo=0;if(b.kn>=PUT.n){bo=b.ks*PUT.k;b.kn=0;b.ks=0;inc('putk')}b.te=(b.te||0)+v+bo;G.earnR(z.r,v+bo);emit('cycle',z,v,on);if(bo)emit('putki',z,bo)};
 // ---------- suurhankkeet ----------
 G.phase=r=>{const p=S.proj[r.i];if(p>=3)return null;const a=r.ph[p];return{p,n:a[0],min:a[1],pop:a[2],cost:r.phCost[p]*(G.M().cost),lv:r.phLv[p],dur:a[1]*60*(1-M.proj),needPop:r.i===7&&p===2,needMood:r.i===7&&p===2?60:0}};

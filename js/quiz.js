@@ -96,7 +96,7 @@ globalThis.QUIZ=[
 ['Raha','Mitä talletussuoja tarkoittaa?','Säästöt on turvattu tiettyyn rajaan asti, jos pankki kaatuu','Pankkikortti on panssaroitu','Rahat ovat aina kasvussa','Kukaan ei näe tiliäsi','Suomessa raja on 100 000 euroa pankkia kohti.'],
 ['Turva','Mikä on varma merkki huijausviestistä?','Kiire ja linkki, joka pyytää pankkitunnuksia','Lähettäjä on kirjasto','Viestissä ei ole linkkiä','Viesti on suomeksi','Pankki ei koskaan kysy tunnuksia viestillä.'],
 ['Turva','Mitä teet, jos kaveri pyytää rahaa uudesta numerosta?','Soitan hänen vanhaan numeroonsa ja varmistan','Lähetän rahat heti','Lähetän korttini kuvan','Lähetän tuplasti','Näin huijarin juoni paljastuu.'],
-['Turva','”Taattu 500 % tuotto viikossa.” Mikä tämä on?','Huijaus','Hyvä diili','Pankin peruskorko','Osinko','Kukaan ei voi taata tuottoja.'],
+['Turva','”Taattu 500 % tuotto viikossa.” Mikä tämä on?','Huijaus','Hyvä diili','Pankin peruskorko','Osinko','Kukaan ei voi taata tuottoja.'],
 ['Turva','Millainen on hyvä salasana?','Pitkä ja eri palvelussa erilainen','123456','Oma etunimi','Sama kaikkialla','Pitkä lause on helppo muistaa.'],
 ['Turva','Mihin numeroon soitat hätätilanteessa Suomessa?','112','020202','118','911','112 toimii kaikkialla EU:ssa.'],
 ['Luonto','Mikä näistä puista pudottaa neulasensa syksyllä?','Lehtikuusi','Mänty','Kuusi','Kataja','Muut säilyttävät neulasensa.'],
