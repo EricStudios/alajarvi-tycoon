@@ -1,30 +1,48 @@
-<p align="center">
-  <a href="https://ericstudios.github.io/alajarvi-tycoon/"><img src="docs/kuvat/banneri.webp" alt="Alajärvi Tycoon. Munkkikärrystä pääkaupungiksi. Pelaa puhelimella." width="100%"></a>
-</p>
-
-<h3 align="center">Puhelinpeli Järviseudulta</h3>
-
-<p align="center">Osta munkkikärry. Palkkaa Maija. Tee Alajärvestä Suomen pääkaupunki.</p>
-
-<h2 align="center"><a href="https://ericstudios.github.io/alajarvi-tycoon/">▶ Pelaa nyt</a></h2>
+<a href="https://ericstudios.github.io/alajarvi-tycoon/">
+  <picture>
+    <source media="(min-width: 700px)" srcset="docs/kuvat/alku-leve.webp">
+    <img src="docs/kuvat/alku.webp" alt="Alajärvi Tycoon. Kaikki alkaa munkkikärrystä." width="100%">
+  </picture>
+</a>
 
 <p align="center">
-  <img src="docs/kuvat/kartta.webp" alt="Alajärven kartta pelissä" width="19%">
-  <img src="docs/kuvat/henkilokunta.webp" alt="Kylän henkilökuntakuva pelissä" width="19%">
-  <img src="docs/kuvat/radio.webp" alt="Radio" width="19%">
-  <img src="docs/kuvat/sisatilat.webp" alt="Munkkikärryn sisätilat, jotka pelaaja on sisustanut" width="19%">
-  <img src="docs/kuvat/sininentie.webp" alt="Sininen tie ja isännän traktorimatka pelissä" width="19%">
+  <a href="https://ericstudios.github.io/alajarvi-tycoon/"><img src="docs/kuvat/pelaa.webp" alt="Pelaa nyt" width="420"></a>
 </p>
 
-<p align="center">Oikea kartta · Oikea kello · 17 radiokanavaa · Omat sisätilat · 8 puhelinpeliä kuudessa maailmassa · Oma pieni tekoäly · Kyläläiset puhuvat ääneen</p>
+<p align="center"><b>Ilmainen suomenkielinen puhelinpeli Järviseudulta.</b><br>Aukeaa selaimessa, ilman latausta ja kirjautumista.</p>
 
-### Koko näytölle
+<a href="https://ericstudios.github.io/alajarvi-tycoon/">
+  <picture>
+    <source media="(min-width: 700px)" srcset="docs/kuvat/yritykset-leve.webp">
+    <img src="docs/kuvat/yritykset.webp" alt="Kasvata kylän yrityksiä. Osta, palkkaa ja kehitä. Kylä tienaa, vaikka puhelin on taskussa." width="100%">
+  </picture>
+</a>
 
-**iPhone:** avaa peli Safarissa, paina jakopainiketta ja valitse *Lisää Koti-valikkoon*.<br>
-**Android:** avaa peli Chromessa, avaa valikko ja valitse *Lisää aloitusnäyttöön*.
+<a href="https://ericstudios.github.io/alajarvi-tycoon/">
+  <picture>
+    <source media="(min-width: 700px)" srcset="docs/kuvat/kylalaiset-leve.webp">
+    <img src="docs/kuvat/kylalaiset.webp" alt="Tapaa kyläläiset. Jokaisella on asiaa. Kaikki siitä ei ole tärkeää." width="100%">
+  </picture>
+</a>
 
-Peli on ilmainen ja tallentuu omaan puhelimeesi. Kun olet avannut sen kerran, se toimii myös ilman nettiä.
+<a href="https://ericstudios.github.io/alajarvi-tycoon/">
+  <picture>
+    <source media="(min-width: 700px)" srcset="docs/kuvat/vuodenajat-leve.webp">
+    <img src="docs/kuvat/vuodenajat.webp" alt="Kylä elää oikeassa ajassa. Illat ja vuodenajat vaihtuvat silloin, kun ne vaihtuvat Alajärvellä." width="100%">
+  </picture>
+</a>
+
+### Lisää kotinäytölle
+
+Peli aukeaa silloin koko näytölle ja toimii myös ilman nettiä. Eteneminen tallentuu omaan puhelimeesi.
+
+**iPhone**<br>
+Avaa peli Safarissa, paina jakopainiketta ja valitse *Lisää Koti-valikkoon*.
+
+**Android**<br>
+Avaa peli Chromessa, avaa valikko ja valitse *Lisää aloitusnäyttöön*.
 
 ---
 
-<sub>© EricStudios · [Muistio](docs/MUISTIO.md) · Leikkimielinen fanipeli, joka ei ole Alajärven kaupungin eikä minkään mainitun kunnan, yrityksen, koulun tai seuran tekemä tai hyväksymä. Lähteet ja lisenssit löytyvät pelistä: Lisää, Tietoa pelistä.</sub>
+<sub>© EricStudios</sub><br>
+<sub>Leikkimielinen fanipeli. Ei Alajärven kaupungin eikä minkään mainitun kunnan, yrityksen, koulun tai seuran tekemä tai hyväksymä. Lähteet ja lisenssit löytyvät pelistä kohdasta Tietoa pelistä.</sub>
