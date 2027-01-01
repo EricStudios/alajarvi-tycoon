@@ -20,5 +20,13 @@ for u in PK:
     if b and(len(b)+len(q)>(900000 if k in('ads','kyla') else 1700000) or k!=last):ulos()
     last=k;X[u]=[n,len(b),len(q)];b+=q
 ulos();open(f'{R}/js/pakit.js','w').write('window.PAKIT='+json.dumps(X,separators=(',',':')))
-h=open(f'{S}/index.html').read();a='<script src="js/audio.js"></script>';assert h.count(a)==1
+h=open(f'{S}/index.html').read();
+# peräkkäisiä pieniä osia yhteen, koska versiossa saa olla enintään 512 tiedostoa. Järjestys ei muutu, ja kpt.js pysyy omana (se lukee oman osoitteensa)
+for uusi,osat in(('tiedot',('quiz','local','quiz2','quiz3','society','satire','betadata')),('kylaosat',('kylat','selkea','vaatekaappi','kortit','tavara','pussi'))):
+    rivit=[f'<script src="js/{o}.js"></script>' for o in osat];i=h.index(rivit[0]);j=h.index(rivit[-1])+len(rivit[-1]);assert h[i:j].split()==' '.join(rivit).split(),h[i:j]
+    h=h[:i]+f'<script src="js/{uusi}.js"></script>'+h[j:];t=''
+    for o in osat:t+=open(f'{R}/js/{o}.js').read().rstrip()+'\n;\n';os.remove(f'{R}/js/{o}.js')
+    open(f'{R}/js/{uusi}.js','w').write(t)
+a='<script src="js/audio.js"></script>';assert h.count(a)==1
 open(f'{R}/index.html','w').write(h.replace(a,'<script src="js/pakit.js"></script>\n'+a));print(n,'pakettia',len(X),'ääntä')
+maara=sum(len(f) for _,_,f in os.walk(R));print(maara,'tiedostoa');assert maara<=512
