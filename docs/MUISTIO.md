@@ -233,7 +233,7 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Teksti "käy vain keskustassa" ei mene rahasumman päälle.
 - Pelin alusta aloittaminen jättää vanhan pelin varmuuskopioihin.
 
-## PR 10 – minipelit osuvat ja punaiset merkit lähtevät
+## PR 10 – minipelit osuvat ja punaiset merkit lähtevät (yhdistetty)
 
 **Minipelit**
 - Napit toimivat siinä, missä ne näkyvät. Pelialue mitattiin ennen kesken avautumisanimaation, joten peli luuli ruutua pienemmäksi kuin se oli. Vika koski kaikkia kahdeksaa minipeliä, pahiten pizzaa ja kukkojahtia.
@@ -250,6 +250,47 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Yritykset-sivulla numero näkyy sen kylän välilehdessä, jossa uusi parannus on.
 - Lisää-sivun huutomerkki jää ruutuun, kunnes palkinto on nostettu, mutta alapalkin numero lähtee heti.
 - Tarrakorttien tuplat näkyvät muodossa ×3 eivätkä näytä ilmoituksilta.
+
+## PR 11 – sisätilat, kovat kelit, varkaat ja puhuvat kyläläiset
+
+**Sisätilat (taso 7, paikka tasolla 10)**
+- Rakennuksen kortissa on nappi Sisätilat. Huoneessa työntekijä seisoo tiskin takana, ja asiakkaat tulevat ovesta, jonottavat, ostavat ja käyttävät esineitä: istuvat sohvalla, laulavat lavalla, lämmittelevät uunilla.
+- Erilaisia huoneita on 8 ja esineitä 42. Jokaisessa huoneessa on kolme paikkaa: pieni, keskikokoinen ja iso.
+- Muokkaa-nappi tyhjentää huoneen ja näyttää paikat. Jokaiseen sopii neljä esinettä: yksi on asiakkaiden toive, yksi kelpaa, yksi on turha ja yksi haittaa myyntiä. Sama esine voi olla toisessa paikassa oikea ja toisessa väärä.
+- Hinnat kirpaisevat. Pieni maksaa noin puolen tunnin tulot ja iso puolen päivän poissaolotulot. Ensimmäinen pieni esine on halvempi, jotta alkuun pääsee.
+- Ennen kauppaa työntekijä sanoo mielipiteensä. Iso esine asennetaan puolessa tunnissa, ja sitten tulevat avajaiset: peite pois, väki katsomaan ja tulos näkyviin.
+- Huone kertoo, paljonko sisustus on maksanut takaisin. Jokaisessa huoneessa yksi kolmesta paikasta on lempikohta, joka tuottaa enemmän, ja kolme osumaa samassa huoneessa antaa vielä lisän.
+- Väärän esineen voi myydä, mutta rahasta saa vain osan. Mikään valinta ei jumita peliä.
+
+**Vihjeet**
+- Toiveen kuulee harvoin: sähköpostista (5–9 tunnin välein), kyläläiseltä kartalla, asiakkaalta huoneessa tai varkaalta, jolle antaa pullan. Kuultu toive jää paikan muistilistaan.
+- Vihje ei sano esineen nimeä. ”Varpaat jäätyivät siellä” tarkoittaa takkaa.
+
+**Kovat kelit (taso 8)**
+- Päivän sää vaihtuu kolmen tunnin välein ja näkyy kellon vieressä, kartalla ja huoneen ikkunassa. Se muuttaa tuloja vähän.
+- Joskus tulee kova keli: ukkonen, rakeet, helle, myrsky, rankkasade, lumimyrsky tai pakkanen vuodenajan mukaan. Radio varoittaa, ja pelaaja valitsee: riski, talkoot kahvilla tai ammattilaiset rahalla.
+- Huonokuntoinen paikka voi mennä hetkeksi kiinni. Pahimmassa tapauksessa se syttyy, ja palo sammutetaan napauttamalla.
+- Keli etenee vain, kun kartta on auki. Poissa ollessa ei tapahdu mitään.
+
+**Varkaat (taso 9)**
+- Varas juoksee tietä pitkin säkki selässä. Kolme napautusta, ja rahat palaavat. Sitten päätetään: Sakarille, pulla ja juttutuokio vai torin siivous.
+- Lisää-sivulla on Sää ja vartiointi: katot, lukot ja kamerat kylittäin, paikkojen kunto ja ennuste.
+
+**Luontevat kysymykset ja puhe**
+- Kyläläisillä on 32 uutta laskemiseen ja riskiin liittyvää kysymystä, jotka kuulostavat oikeilta ihmisiltä: ehtiikö kakku, riittääkö maali, kannattaako halpa auto.
+- Kauppiaat puhuvat omalla tavallaan. Luvut ovat erillisellä lapulla, ja välilehdet ovat pelaajan kysymyksiä: Kuka olet? Annas kun lasken.
+- Repliikit kuuluvat ääneen noin 40 eri äänellä, ja teksti kirjoittuu puheen tahdissa. Säätö on asetuksissa kohdassa Puhe.
+
+**Kylien kassat selviksi**
+- Yritykset-sivulla näkyy katsotun kylän oma kassa: kolikko, rahat ja tulot. Yläpalkissa on edelleen sen kylän raha, jossa pelaaja on.
+- Yrityksiä kehitetään paikan päällä. Toisen kylän napit ovat harmaita, ja painallus kertoo ”Mene ensin Kurejoelle”. Toinen painallus vie suoraan paikan kortille. Sama koskee hankkeita ja uutta alkua.
+- Mene tänne -nappi vie kylään ja avaa saman listan uudelleen.
+- Työntekijöitä voi palkata ja kouluttaa mistä vain. Väki-sivu on ryhmitelty kylittäin, ja otsikossa on kassa, josta palkka lähtee.
+
+**Korjauksia**
+- Minne matka -ikkunan kartta oli tyhjä, jos sen avasi puolen minuutin sisällä pelin alusta. Nyt kartta näkyy heti, ja kylien kohdalla on niiden omat kolikot.
+- Yritykset aukeaa aina siihen kylään, jossa ollaan, ja valittu välilehti vieritetään näkyviin.
+- Pyyhkäise sivusta -vihje ja työntekijän arvo näkyvät taas oikein.
 
 ## Ideat jonossa
 - Postikortin voi lähettää kyläläiselle, joka vastaa
@@ -268,9 +309,14 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Punaiset merkit ovat tiedostossa `js/merkit.js`. Uusi merkki lisätään tauluun `RY` ja sen sivu tauluun `PAGE`. Älä näytä merkkiä, jota pelaaja ei saa pois.
 - Piirtoalueen koko luetaan aina arvoista `clientWidth` ja `clientHeight`. `getBoundingClientRect` antaa väärän koon, jos ikkuna on vielä avautumassa.
 - Mitä uutta -ikkunan teksti on tiedostossa `js/talteen.js`. Nosta samalla lukua `UN`, niin rivi näkyy taas kaikille.
+- Sisätilat: säännöt ja tekstit `js/sisa.js`, piirrokset `js/sisakuva.js`, näkymä `js/sisanay.js`. Uusi esine tarvitsee rivin tauluun `G.SIT` ja kuvan `SISK.it`-tauluun. Oikea vastaus lasketaan paikan tunnuksesta, joten tunnusta ei saa muuttaa.
+- Sää ja varkaat: säännöt `js/saa.js` ja `js/varas.js`, näkymä `js/vahti.js`. Kokeilu konsolissa: `GAME.saaTesti('lumi',1)` ja `GAME.varTesti()`.
+- Puhe: `js/puhe.js` kerää repliikit, ja erillinen puheohjelma (ei tässä repossa) puhuu ne ja kokoaa paketit `audio/puhe/k*.mp3`. Jos repliikin tekstiä muuttaa, se pitää puhua uudestaan. Ilman ääntä teksti näkyy silti.
+- Kylän kassarivi ja ”Mene ensin” -napit ovat tiedostossa `js/paikalla.js`. `U.muuKy(r)` kertoo, onko kylä muu kuin se, jossa ollaan.
 - Ei rakennusvaihetta: `index.html` lataa tiedostot `js/`-kansiosta järjestyksessä.
 - Äänet: `audio/music` pelin kappaleet, `audio/radio` radion musiikki ja puhe, `audio/puhe` puhelut, `audio/soitto` soitto- ja ilmoitusäänet, `audio/ads` mainokset.
 - Oikeita uutisia ja faktoja on vain ALE Uutisissa, tietovisassa ja Lakeus-sovelluksessa, ja niissä näkyy lähde. Lisäksi mainoksissa ja vaatteissa on oikeita paikallisia yrityksiä. Kaikki muu on keksittyä.
+- Osa tiedostoista lisää toimintoja vasta tapahtumassa `load`. Jos niitä pitää täydentää, täydennyskin tehdään `load`-vaiheessa. `tools/nimet.py` huomaa, jos tämä unohtuu.
 - Tyyliluokan ja toiminnon nimi saa olla käytössä vain yhdessä asiassa. Aja ennen julkaisua `tools/luokat.py` (luokat) ja `tools/nimet.py` (`U.`, `A.`, `P.` ja `G.`-nimet).
 - Simulaatiot: `tools/sim2.js` koko peli, `tools/alkusim.js` ensimmäinen tunti, `tools/porsaat.js` porsaanreiät (tarvitsee tallennuksen), `tools/kellotesti.js` kello ja kauppiaat.
 - Uusi mainosyritys: rivi ja piirros `js/oikeat.js`, ääni `audio/ads/<tunnus>.mp3`.

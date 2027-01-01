@@ -53,6 +53,6 @@ const q0=A.qgo;A.qgo=async()=>{const q=G.quest();if(!q)return;if(G.questOk())ret
  const K=g.PHN&&g.PHN.K,sov={call:'ca',fol:'ig',post:g.PHN&&g.PHN.auki&&g.PHN.auki('ig')?'ig':'pb',review:'ar'}[q.m];if(sov&&K&&U.un('phone')){A.phone();return setTimeout(()=>$('#ph:not(.bye)')&&K.app(sov),260)}
  const r=await q0();U.naytaSormi();return r};
 // oman paikan suosittelu -tehtävässä juttelija kysyy aina paikkaa
-const m0=U.meet;U.meet=async e=>{const q=G.quest();if(q&&q.m==='suos'&&!G.questOk()&&!(e&&e.p&&e.p[5]&&e.p[5].q)){const s=G.suosArvo();if(s){if(e&&e.p&&e.p[4])s.ch=e.p[4];return U.suosittele(s)}}return m0(e)};
+addEventListener('load',()=>{const m0=U.meet;U.meet=async e=>{const q=G.quest();if(q&&q.m==='suos'&&!G.questOk()&&!(e&&e.p&&e.p[5]&&e.p[5].q)){const s=G.suosArvo(e&&e.p&&e.p[4]);if(s){return U.suosittele(s)}}return m0(e)};});
 const st=d.createElement('style');st.textContent=`#hand{z-index:3}#hand>b{position:absolute;left:34px;top:34px;white-space:nowrap;background:#1f2a33;color:#fff;font:400 16px/1 Kyltti;padding:7px 10px 6px;border-radius:12px;box-shadow:0 3px 10px #0f171d66}#hand.vas>b{left:auto;right:34px}#hand.vas .ic{transform:scaleX(-1)}#hand.vas{margin-left:-40px}`;d.head.append(st);
 })(globalThis);

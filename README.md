@@ -12,11 +12,11 @@
   <img src="docs/kuvat/kartta.webp" alt="Alajärven kartta pelissä" width="19%">
   <img src="docs/kuvat/henkilokunta.webp" alt="Kylän henkilökuntakuva pelissä" width="19%">
   <img src="docs/kuvat/radio.webp" alt="Radio" width="19%">
-  <img src="docs/kuvat/peoplebook.webp" alt="People Book" width="19%">
+  <img src="docs/kuvat/sisatilat.webp" alt="Munkkikärryn sisätilat, jotka pelaaja on sisustanut" width="19%">
   <img src="docs/kuvat/sininentie.webp" alt="Sininen tie ja isännän traktorimatka pelissä" width="19%">
 </p>
 
-<p align="center">Oikea kartta · Oikea kello · 17 radiokanavaa · Sininen tie traktorilla</p>
+<p align="center">Oikea kartta · Oikea kello · 17 radiokanavaa · Omat sisätilat · Kyläläiset puhuvat ääneen</p>
 
 ### Koko näytölle
 
