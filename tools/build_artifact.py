@@ -29,4 +29,12 @@ for uusi,osat in(('tiedot',('quiz','local','quiz2','quiz3','society','satire','b
     open(f'{R}/js/{uusi}.js','w').write(t)
 a='<script src="js/audio.js"></script>';assert h.count(a)==1
 open(f'{R}/index.html','w').write(h.replace(a,'<script src="js/pakit.js"></script>\n'+a));print(n,'pakettia',len(X),'ääntä')
+# versio saa olla enintään 256 Mt: pelin taustamusiikki 88 kbit/s vain tähän versioon. Luuppikohdat pysyvät, koska koodaajan viive merkitään tiedostoon samalla tavalla
+import subprocess
+from concurrent.futures import ThreadPoolExecutor
+M=f'{R}/audio/music/'
+def kevyt(f):
+    t=M+f+'.tmp.mp3';subprocess.run(['ffmpeg','-v','error','-y','-threads','1','-i',M+f,'-map','0:a','-map_metadata','-1','-c:a','libmp3lame','-b:a','88k',t],check=True);os.replace(t,M+f) if os.path.getsize(t)<os.path.getsize(M+f) else os.remove(t)
+with ThreadPoolExecutor(4) as e:list(e.map(kevyt,sorted(f for f in os.listdir(M) if f.endswith('.mp3'))))
+koko=sum(os.path.getsize(os.path.join(r,f)) for r,_,fs in os.walk(R) for f in fs);print(koko,'tavua');assert koko<256<<20
 maara=sum(len(f) for _,_,f in os.walk(R));print(maara,'tiedostoa');assert maara<=512
