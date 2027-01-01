@@ -1,6 +1,7 @@
 // Kysyy samat asiat tyhjässä keskustelussa ja eri aiheiden jälkeen. Uusi kysymys ei saa sekoittua edelliseen aiheeseen.
 // Erot, joissa on pronomini (se, hän, he) tai muistettu sääpaikka, ovat oikein. node tools/testaa_konteksti.js [osa] [osia]
-require('./lataa_kpt.js')(['sanat','kielioppi','paattely','tieto1','tieto2','tieto3','tieto4','tieto5','tieto6','en','taidot','arki','netti','tietopankki','tietaja','python','luova','aivot']);const B=globalThis.KPTB;globalThis.KPTV=1;
+process.env.TZ='Europe/Helsinki'; // kellokysymykset olettavat Suomen ajan
+require('./lataa_kpt.js')(['sanat','kielioppi','paattely','keskustelut','tieto1','tieto2','tieto3','tieto4','tieto5','tieto6','en','taidot','arki','netti','tietopankki','tietaja','python','luova','aivot']);const B=globalThis.KPTB;globalThis.KPTV=1;
 // pelin tilalla on tekaistu ympäristö, kello seisoo 1.1.2027 klo 12.30
 let M={};const nollaa=()=>{M={l:[],n:0,op:{},loy:{},j:{}};B.nollaa()};nollaa();const Y={kp:()=>M,pvm:()=>new Date(2027,0,1,12),now:()=>+new Date(2027,0,1,12,30),HYV:Array.from({length:9},(_,i)=>['h'+i,()=>['(vinkki '+i+')','go:x']]),aani(){},loysi(){},auki:()=>true,dayInfo:()=>[['Uudenvuodenpäivä','l']],isLippu:()=>false,aurinko:()=>({a:+new Date(2027,0,1,10,5),l:+new Date(2027,0,1,14,45)}),saa:e=>e?'snowing':'lumisadetta',oikea:()=>0,nimi:()=>'',peli:x=>'(peli '+x+')',arvoitus(){}};
 const t00=Date.now();let pisin=0,ed=t00;for(const _ of B.lataa(Y)){const n=Date.now();pisin=Math.max(pisin,n-ed);ed=n}console.log('lataus',Date.now()-t00,'ms, pisin pala',pisin,'ms',JSON.stringify(B.n()));

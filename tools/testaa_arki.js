@@ -1,4 +1,5 @@
 // Arjen laskujen suuri testi: kone keksii kysymyksen suomeksi, englanniksi tai sekaisin, laskee vastauksen itse ja vertaa. node tools/testaa_arki.js [määrä]
+process.env.TZ='Europe/Helsinki'; // kellokysymykset olettavat Suomen ajan
 require('./lataa_kpt.js')(['sanat','kielioppi','paattely','taidot','arki']);const A=globalThis.KPTA,Q=globalThis.KPTQ,NYT=new Date(2027,0,1,12,30);A.nyt=()=>+NYT;
 let sie=+(process.env.S||7);const R=()=>{sie=(sie*1103515245+12345)%2147483648;return sie/2147483648},ri=(a,b)=>a+Math.floor(R()*(b-a+1)),pick=a=>a[Math.floor(R()*a.length)];
 // luku sanoina

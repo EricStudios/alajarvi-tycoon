@@ -251,7 +251,7 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Lisää-sivun huutomerkki jää ruutuun, kunnes palkinto on nostettu, mutta alapalkin numero lähtee heti.
 - Tarrakorttien tuplat näkyvät muodossa ×3 eivätkä näytä ilmoituksilta.
 
-## PR 11 – sisätilat, kovat kelit, varkaat, ChatKPT ja puhelinpelien maailmat
+## PR 11 – sisätilat, kovat kelit, varkaat, ChatKPT ja puhelinpelien maailmat (yhdistetty)
 
 **ChatKPT: oma pieni tekoäly puhelimeen**
 - Kaikki lasketaan pelaajan puhelimessa. Sovellus ladataan vasta, kun se avataan (latausruutu, alle kaksi sekuntia), ja suljettuna se ei tee mitään eikä varaa muistia.
@@ -314,7 +314,7 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Yritykset aukeaa aina siihen kylään, jossa ollaan, ja valittu välilehti vieritetään näkyviin.
 - Pyyhkäise sivusta -vihje ja työntekijän arvo näkyvät taas oikein.
 
-## PR 12 – ChatKPT, joka tietää, ja oikean Alajärven sää
+## PR 12 – ChatKPT, joka tietää, ja oikean Alajärven sää (yhdistetty)
 
 **Vastaa suoraan**
 - Kun kysymys on selvä, vastaus tulee heti. Lupakysymykset ovat poissa. Jos jokin jää auki, sovellus kysyy luontevasti: ”Alajärven sää vai jonkin muun paikan?”, ”Haluatko, että selvitän?”
@@ -345,6 +345,32 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Yli 10 000 sekoitettua ja väärin kirjoitettua viestiä: mikään ei kaadu. 940 kysymystä kuuden eri aiheen jälkeen: uusi kysymys ei sekoitu vanhaan.
 - Valuutat, junat ja revontulet kokeiltiin oikeilla palveluilla selaimessa. Sää ja Wikipedia kokeiltiin mallivastauksilla, koska ne rajoittivat testikonetta.
 
+## PR 13 – etusivu puhelimelle, ChatKPT:n keskustelut, Klaude ja oma kotinäyttö
+
+**GitHubin etusivu**
+- Tehty puhelimelle: iso Pelaa-nappi heti alussa, oikeat kuvat pelin alusta ja vähän tekstiä. Ei paljasta pelin loppupuolta.
+
+**ChatKPT**
+- Sivupalkissa on kymmenen viimeisintä keskustelua. Niitä voi avata ja poistaa, ja poiston voi kumota. Yli kolmen tunnin tauon jälkeen alkaa itsestään uusi, ja vanhaa voi jatkaa napista.
+- Ymmärtää keskustelun hallinnan omin sanoin: ”aloita uusi”, ”unohda tämä”, ”avaa se missä puhuttiin Kekkosesta”, ”nimeä tämä”, ”mitä viimeksi kysyin”, ”miten tätä käytetään”. Myös englanniksi ja väärin kirjoitettuna.
+- Näkymä uusiksi: vastaukset ilman laatikkoa, kopioi-, kuuntele- ja uudestaan-napit, pysäytysnappi vastauksen aikana ja yksi selvä kirjoituskenttä.
+- Kuvista tunnistetaan ihminen, kasvot, käsi, pystyssä olevat sormet, peukku ja voitonmerkki sekä kymmeniä tavallisia asioita. Löydöt merkitään kuvaan. Kuvat eivät lähde puhelimesta, eikä sovellus sano, kuka ihminen on.
+
+**Klaude (taso 15)**
+- Toinen tekoäly samoilla aivoilla ja omalla muistilla. Myöntää olevansa Klaude, mutta valehtelee noin 60 prosentissa tietokysymyksistä. Pelaaja arvaa napeilla ”Uskon” ja ”En usko”. Viisi oikein putkeen tuo 10 kahvia.
+- Ei valehtele koskaan hädästä, terveydestä, turvallisuudesta, huijauksista, laista, sodista eikä uskonnoista. Oikeista ihmisistä se ei muuta tietoja, kehuu vain itseään.
+- Viisi kysymystä, sitten viiden tunnin tauko oikean kellon mukaan. Uuden keskustelun aloittaminen ja muu hallinta ei kuluta kysymyksiä.
+- Tekee kymmentä peliä neljällätoista eri teemalla ja väittää jokaista ainutlaatuiseksi: ristinolla, neljän suora, viimeinen häviää, muistipeli, kivi-paperi-sakset, ruudut, pong, ahneen noppa, laivanupotus ja reversi. Shakkia pyytävä saa reversin. Kolme ensimmäistä voittoa päivässä tuo kolme kahvia.
+
+**Puhelimen kotinäyttö**
+- Jokaisella sovelluksella on oma paikka, joka ei muutu itsestään. Pohjaan painaminen aloittaa järjestelyn. Tyhjään voi siirtää, varatussa vain ne kaksi vaihtavat paikkaa, ja reunalla sivu vaihtuu. Myös alarivin voi järjestää.
+- Poistettu sovellus jättää aukon. Uusi tulee ensimmäiseen tyhjään paikkaan toisesta sivusta alkaen.
+
+**Muut**
+- Tarrapussit voi näpytellä auki napauttamalla mihin vain tai pitämällä pohjassa. Kun kaikki on avattu, ikkuna sulkeutuu kahdessa sekunnissa ja kertoo siitä.
+- EricStudios-alku: logo kootaan paloista ja väistyy pyyhkäisten.
+- Noin kolmannes radion puheesta ja videomainoksista on oikeasti hyödyllistä. Kaksitoista tietoiskua, joiden lähde lukee lisätiedoissa. Niistä ei osteta mitään.
+
 ## Ideat jonossa
 - Pörssisähkön hinta ChatKPT:lle. Kokeiltiin, mutta porssisahko.net ei salli hakuja selaimesta (CORS), joten se jätettiin pois.
 - Postikortin voi lähettää kyläläiselle, joka vastaa
@@ -371,6 +397,11 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - ChatKPT:n päättely on tiedostossa `paattely.js`, keskustelu `aivot.js`, faktat ja väitteet `tietaja.js`, laskut ja kellonajat lauseina `arki.js`, erikoislaskut `taidot.js`, nettihaut `netti.js`, kirjoittaminen `luova.js` ja Python `python.js`. Koneella tehdyt tiedostot: `tietopankki.js` (`tools/make_tietopankki.py`), `sanat.js` (`tools/make_sanat.py`), `en.js` (`tools/make_en.js`) ja `kalevala.js` (`tools/make_kalevala.py`).
 - Kun muutat ChatKPT:tä, aja `node tools/testaa_kpt.js`. Keskustelutestit ovat tiedostoissa `tools/tieto/testit.txt` ja `tools/tieto/arki.txt`, muoto `viesti > odotettu`. `node tools/testaa_arki.js 9000` keksii satunnaisia laskuja ja aikakysymyksiä kahdella kielellä ja laskee oikean vastauksen itse, joten se löytää virheitä, joita kukaan ei ole osannut kirjoittaa listaan. `node tools/testaa_sumea.js` sekoittaa sanoja ja kirjoitusvirheitä ja tarkistaa, ettei mikään kaadu. `node tools/testaa_konteksti.js` kysyy samat asiat eri aiheiden jälkeen ja näyttää, jos uusi kysymys sekoittuu edelliseen. `tools/kalibroi.js` laskee todennäköisyyden kertoimet uudestaan.
 - Julkaistavassa versiossa `tools/niputa_kpt.py` yhdistää kansion `js/kpt/` neljäksi nipuksi. Ne tallentuvat netittä käyttöä varten vasta ensimmäisen avauksen jälkeen. Tässä repossa `js/kpt/` sisältää siis niput, ja käsin kirjoitetut osat ovat luettavina kansiossa `tools/kpt/`.
+- Keskustelujen varasto ja hallintapyynnöt ovat tiedostossa `keskustelut.js`, testi `node tools/testaa_keskustelut.js`. ChatKPT ja Klaude käyttävät samaa näkymää (`sovellus.js`) ja samoja aivoja: `PHN.kpt.nyk` kertoo, kumpi on auki, ja muistit ovat `ph.kpt` ja `ph.klaude`.
+- Klaude: luonne, valheet ja raja `klaude.js`, säännöt ja vastustaja `klaudepelit.js`. Lista `TOSI` kertoo aiheet, joista se ei valehtele. Jos lisäät tietoa herkästä aiheesta, tarkista, että sana on listalla. Testi: `node tools/testaa_klaudepelit.js`.
+- Kuvantunnistus: `silma.js` laskee neljä pientä verkkoa itse ilman kirjastoja, ja painot ovat tiedostossa `silma.bin` (7,7 Mt, haetaan vasta ensimmäisestä kuvasta). `tools/make_silma.py` tekee ne Googlen malleista (Apache 2.0).
+- Kotinäytön paikat ovat tallennuksessa `ph.koti`: `p` on sovellus ja sen `[sivu, kohta]`, `d` alarivi. Koodi on tiedostossa `js/puhelin.js`.
+- Tietoiskut ovat tiedostossa `js/asiaa.js`. Jos lauseita muuttaa, ne pitää puhua uudestaan erillisellä puheohjelmalla. Päivän mainosten jako on funktiossa `U.adSet` (`js/stage.js`).
 - Nettihaut ovat tiedostossa `js/kpt/netti.js`: `KPTN.tunnista` päättää, mistä haetaan, ja jokaisella lähteellä on oma funktio. Uusi lähde tarvitsee luvan selaimelta (CORS) ja lisenssin, joka sallii käytön. Testivastaukset eivät hae oikeaa nettiä.
 - Oikean Alajärven sää on tiedostossa `js/oikeasaa.js`. `GAME.oikeaSaa()` palauttaa sään ja `GAME.revo()` revontulien voimakkuuden 0–1.
 - Puhelinpelit ovat tiedostossa `js/puhpelit.js`. Yhteinen runko antaa pelille olion `o`: pisteet `add`, hiukkaset `fx`, teksti `fl`, tärinä `sh` ja loppu `end`. Kappaleet tekee `tools/make_pelimusa.py`. Maailmat (taivas, maasto, ilma, hatut) piirtää `js/maailmat.js`: `o.w` on maailman numero 0–5, ja `o.taso()` siirtyy seuraavaan.
