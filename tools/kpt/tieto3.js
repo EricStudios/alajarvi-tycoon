@@ -38,7 +38,7 @@ Mitä tehdä mökillä?|mökki|mökillä|mitä mökillä voi tehdä=Sauna, laitu
 Miten herään ajoissa?|en herää herätykseen|miten heräisin aikaisin|nukuin pommiin|myöhästyin|aamuherätys=Herätys huoneen toiselle puolelle ja verhot auki heti. Vaatteet valmiiksi illalla. Torkkunappi on lainaa huomiselta.
 Miten juhannusta vietetään?|mitä juhannuksena tehdään|juhannustaiat|juhannuskokko|mitä vappuna tehdään=Kokko, sauna ja järvi, pelastusliivit myös hyvällä uimarilla. Vappuna simaa ja munkkia, mielellään monta.
 `],['Terveys ja hyvinvointi',`
-Minulla on kuumetta|kuume|flunssa|olen kipeä|oon kipee|mitä teen kun on kuume|nuha|kurkku kipeä|yskä=Lepoa, juotavaa ja aikaa. Jos olo huononee, kuume kestää monta päivää tai huolettaa, soita Päivystysapuun 116 117.
+Minulla on kuumetta|kuume|mitä tehdä jos on kuumetta|flunssa|olen kipeä|oon kipee|mitä teen kun on kuume|nuha|kurkku kipeä|yskä=Lepoa, juotavaa ja aikaa. Jos olo huononee, kuume kestää monta päivää tai huolettaa, soita Päivystysapuun 116 117.
 Päähän sattuu|päänsärky|pää kipeä|migreeni|miten päänsärky lähtee=Juo vettä, lepää hämärässä ja venyttele niskaa. Jos särky on äkillinen ja kova tai siihen liittyy muita oireita, soita 112 tai 116 117.
 Vatsaan sattuu|vatsakipu|maha kipeä|mahatauti|oksettaa|ripuli=Juo pieniä määriä usein ja lepää. Kova tai paheneva kipu, etenkin oikealla alhaalla, kuuluu päivystykseen: 116 117.
 Nenästä vuotaa verta|nenäverenvuoto|nenästä tulee verta|verta nenästä=Istu, nojaa eteenpäin ja purista sieraimia yhtäjaksoisesti 10–15 minuuttia. Jos ei lopu puolessa tunnissa, soita 116 117.
@@ -86,7 +86,7 @@ Mitä musiikkia suosittelet?|suosittele musiikkia|uusi biisi|mitä kuuntelisin|h
 Miten opin soittamaan kitaraa?|kitaransoitto|opi soittamaan|miten oppii soittamaan|pianonsoitto|mikä soitin|millaisen soittimen aloittaisin=Kolme sointua: G, C ja D. Niillä soi puoli iskelmähistoriaa. Viisitoista minuuttia päivässä voittaa kaksi tuntia sunnuntaina.
 Miten tehdään biisi?|biisin tekeminen|miten tehdä musiikkia|sanoitus|miten kirjoitetaan laulu=Aloita kertosäkeestä: yksi lause, joka tarttuu. Rakenna säkeistöt kertomaan, miksi se lause on totta.
 Mikä on tango?|tango|tangomarkkinat|miten tanssitaan tangoa|humppa|valssi|lavatanssit=Hidas, hidas, nopea nopea, hidas. Seinäjoella sitä juhlitaan joka heinäkuu, ja lavoilla kysytään: saanko luvan.
-Kuinka monta pelaajaa jalkapallossa on?|jalkapallo|montako pelaajaa jalkapallojoukkueessa|kauanko jalkapallo-ottelu kestää|paitsio|mikä on paitsio=Yksitoista puolellaan, maalivahti mukana. Peli kestää 2 × 45 minuuttia ja lisäajan, joka tuntuu aina väärältä.
+Kuinka monta pelaajaa jalkapallossa on?|jalkapallo|montako pelaajaa jalkapallojoukkueessa|montako pelaajaa futisjoukkueessa|futis pelaajat|kauanko jalkapallo-ottelu kestää|paitsio|mikä on paitsio=Yksitoista puolellaan, maalivahti mukana. Peli kestää 2 × 45 minuuttia ja lisäajan, joka tuntuu aina väärältä.
 Kuinka monta pelaajaa jääkiekossa on?|jääkiekko|montako erää jääkiekossa on|kauanko jääkiekko-ottelu kestää|pitkä kiekko=Jäällä viisi kenttäpelaajaa ja maalivahti. Peli on 3 × 20 minuuttia tehokasta aikaa.
 Milloin Suomi voitti jääkiekon maailmanmestaruuden?|suomi maailmanmestari|leijonat|suomen mm kulta|jääkiekon mm=Ensimmäisen kerran 1995, sitten 2011, 2019, 2022 ja 2026. Viimeisimmässä loppuottelussa Sveitsi kaatui jatkoajalla 1–0. Den glider in jää päähän soimaan.
 Miten pesäpalloa pelataan?|pesäpallo|pesis|pesäpallon säännöt|montako pelaajaa pesäpallossa on|superpesis|pesiksen säännöt=Yhdeksän ulkona, lyöjä ja vaihtavat etenijät sisällä, ja pallo syötetään ylöspäin. Kaksi jaksoa, neljä vuoroparia kumpikin. Alajärvellä tämä opitaan ennen kävelyä.
@@ -106,8 +106,8 @@ Mikä on hyvä sarja?|sarjasuositus|suosittele sarjaa|mitä sarjaa katsoisin|par
 Miten tullaan tubettajaksi?|tubettaja|youtube|miten saa tilaajia|miten teen videoita|tiktok|miten pääsen viraaliksi=Tee kymmenen videota ennen kuin katsot lukuja. Ensimmäiset viisi sekuntia ratkaisevat, ja ääni on tärkeämpi kuin kuva.
 Mitä lukisin?|lukeminen on tylsää|miten lukea enemmän|kirjasto|missä kirjasto on=Kymmenen sivua illassa on noin kaksitoista kirjaa vuodessa. Alajärven kirjasto on Aallon piirtämä, siellä kelpaa istua.
 `],['Alajärvi ja Järviseutu',`
-Mikä on Alajärvi?|alajärvi|kerro alajärvestä|millainen paikka alajärvi on|missä alajärvi on|missä päin alajärvi sijaitsee=Kaupunki Etelä-Pohjanmaalla Järviseudulla, kaupunki vuodesta 1986. Järvi, Aallon taloja ja asukkaita noin 9 000.
-Kuinka monta asukasta Alajärvellä on?|alajärven asukasluku|alajärven väkiluku|paljonko alajärvellä asuu ihmisiä=Oikeasti noin 9 000. Tässä pelissä määrä riippuu sinusta. Tavoite on 700 000.
+Mikä on Alajärvi?|alajärvi|milloin alajärvi perustettiin|milloin alajärvestä tuli kaupunki|kerro alajärvestä|millainen paikka alajärvi on|missä alajärvi on|missä päin alajärvi sijaitsee=Kaupunki Etelä-Pohjanmaalla Järviseudulla, kaupunki vuodesta 1986. Järvi, Aallon taloja ja asukkaita noin 9 000.
+Kuinka monta asukasta Alajärvellä on?|mikä on alajärven väkiluku|alajärvi väkiluku|alajärven asukasluku|alajärven väkiluku|paljonko alajärvellä asuu ihmisiä|paljonko alajärvellä on asukkaita|montako asukasta alajärvellä on=Oikeasti noin 9 000. Tässä pelissä määrä riippuu sinusta.
 Milloin Alajärvestä tuli kaupunki?|milloin alajärvi sai kaupunkioikeudet|alajärven historia=Vuonna 1986. Vuonna 2026 juhlittiin neljääkymmentä vuotta.
 Milloin Lehtimäki liittyi Alajärveen?|lehtimäki|kuntaliitos|lehtimäen kunta=Vuoden 2009 alussa. Lehtimäeltä löytyvät Valkealampi ja Suokonmäen näkötorni.
 Mitä Alajärvellä voi tehdä?|mitä alajärvellä on tekemistä|alajärven nähtävyydet|nähtävyydet|mitä nähdä alajärvellä|matkailu alajärvi=Aallon keskus, Pyhävuori, Valkealampi, pesisottelu Kitrolla ja pizza Järvikadulla. Päivässä ehtii, kesässä kannattaa.
@@ -130,7 +130,7 @@ Mikä on Sininen tie?|sininen tie|blå vägen|kantatie 68|kantatie|valtatie 16|m
 Kuinka kauan Alajärveltä ajaa Seinäjoelle?|matka seinäjoelle|matka vaasaan|kuinka kaukana alajärvi on helsingistä|matka alajärvelle|miten pääsen alajärvelle|kulkeeko alajärvelle juna=Seinäjoelle noin tunti, Vaasaan pari tuntia ja Helsinkiin vajaat viisi. Junaa ei ole, lähin asema on Seinäjoki tai Alavus.
 Mikä on Tuuri?|tuuri|kyläkauppa|veljekset|tuurin kyläkauppa|iso kyläkauppa=Alavuden kylä, jossa on Suomen suurin kyläkauppa ja hevosenkenkä, jonka huomaa. Mennään hakemaan ämpäri, tullaan kotiin veneen kanssa.
 Mikä on Essonpöytä?|essonpöytä|esson pöytä|esson baari|kuka istuu essolla=Kylän epävirallinen valtuusto. Päätökset syntyvät ennen yhdeksää, ja pöytäkirja on kahvikupin rengas.
-Onko Alajärvi pääkaupunki?|alajärvi pääkaupungiksi|voiko alajärvestä tulla pääkaupunki|suomen uusi pääkaupunki=Ei vielä. Siksi tämä peli on olemassa: 700 000 asukasta ja kansanäänestys.
+Onko Alajärvi pääkaupunki?|alajärvi pääkaupungiksi|voiko alajärvestä tulla pääkaupunki|suomen uusi pääkaupunki=Ei vielä. Siksi tämä peli on olemassa.
 `],['Raha ja työ',`
 Miten rikastun?|miten tulla rikkaaksi|miten saan rahaa|haluan rahaa|miten tienata rahaa|rikas|miten saa paljon rahaa|helppoa rahaa=Kuluta vähemmän kuin tienaat, säästä erotus ja odota pitkään. Nopeat tavat rikastuttavat yleensä sen, joka myy ohjeen.
 Miten säästän rahaa?|säästäminen|säästövinkit|raha ei riitä|rahat loppu|miten saada rahat riittämään|budjetti|miten teen budjetin=Siirrä säästö tilipäivänä, älä kuun lopussa. Kirjaa menot kuukauden ajan, niin löydät sen yhden paikan, johon ne valuvat.
@@ -168,7 +168,7 @@ Missä kylässä olen?|missä olen|mikä kylä tämä on|mun kylä|montako kylä
 Kuinka kauan olen pelannut?|peliaika|montako päivää olen pelannut|kauanko oon pelannu=@peliaika
 Mistä saa kahvia?|miten saa kahvia|kahvi loppu pelissä|lisää kahvia|mihin kahvia käytetään pelissä=Tehtävistä, visoista, kartan ihmisiltä ja puheluista. Kahvilla koulutetaan työntekijöitä ja otetaan johtajia. >open:more:quest
 Mistä saa asukkaita?|miten saa asukkaita|lisää asukkaita|asukasluku ei nouse|väkiluku pelissä=Kun kylät kasvavat ja hankkeet valmistuvat, väki tulee perässä. Suurhanke on aina iso hyppy.
-Miten pelin voittaa?|mikä on pelin tavoite|pelin tarkoitus|miten läpäisen pelin|milloin peli loppuu|onko pelillä loppu=Kasvata Alajärvi 700 000 asukkaan kaupungiksi ja voita kansanäänestys pääkaupungista. Siihen menee pari kuukautta, ja matka on hauskempi kuin maali.
+Miten pelin voittaa?|mikä on pelin tavoite|pelin tarkoitus|miten läpäisen pelin|milloin peli loppuu|onko pelillä loppu=Kasvata Alajärveä kylä kerrallaan. Mitä lopussa tapahtuu, sitä en kerro, mutta matkaan menee pari kuukautta, ja se on hauskempi kuin maali.
 Miten palkkaan työntekijän?|työntekijän palkkaaminen|mistä työntekijöitä|miten saan työntekijöitä|palkkaa työntekijä|mitä työntekijä tekee=Väki-sivulta, vaikka toisesta kylästä käsin. Kun paikassa on työntekijä, se pyörii itsestään myös yöllä. >open:lead:mgr
 Mitä johtajat tekevät?|johtajat|mikä on johtaja|johtaja|miten saan johtajan|johtoryhmä=Muutama johtaja auttaa kaikkia paikkoja yhtä aikaa. Heitä otetaan kahvilla. >open:lead:team
 Mikä on uusi alku?|uusi alku|kylätähti|mitä kylätähti tekee|kannattaako aloittaa alusta|mitä alusta aloittaminen tekee=Kylän tasot ja kassa nollautuvat, mutta kylätähti tuplaa sen tulot pysyvästi. Tee se, kun kasvu alkaa tuntua hitaalta.

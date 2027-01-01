@@ -109,6 +109,7 @@ m.draw=(t,low)=>{if(!img||!W)return;let dt=Math.min(.1,t-lastT);const calm=g.GAM
  // yö ja sää
  if(na>0){x.fillStyle=`rgba(26,30,84,${na*.36})`;x.fillRect(0,0,W,H)}
  const dw=m.day();const ev=Math.max(0,1-Math.abs(dw-.76)/.1);if(ev>0){x.fillStyle=`rgba(255,140,70,${ev*.13})`;x.fillRect(0,0,W,H)}
+ if(m.yotaivas&&na>.3)m.yotaivas(env,pad.t);
  if(!calm&&wx.t==='rain'){x.strokeStyle='#dff1ff99';x.lineWidth=1.6;x.beginPath();for(let i=0;i<46;i++){const a=(i*83.7+t*140)%(W+60)-30,b=(i*131.3+t*620)%(H+40)-20;x.moveTo(a,b);x.lineTo(a+4,b+15)}x.stroke();x.fillStyle='#38507022';x.fillRect(0,0,W,H)}
  if(!calm&&wx.t==='snow'){x.fillStyle='#ffffffdd';for(let i=0;i<44;i++){const a=(i*97.3+Math.sin(t*.7+i)*26+t*14)%(W+20)-10,b=(i*71.9+t*(34+i%5*9))%(H+20)-10;x.beginPath();x.arc(a,b,1.5+i%3,0,7);x.fill()}}
 };

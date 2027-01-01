@@ -80,7 +80,7 @@ for c in wc:
     la=[KI3.get(x,'') for x in list(c['languages'])[:3]]
     f=terr.get(k,c['name']['common'])
     pk=PK.get(k) or (c['capital'][0] if c['capital'] else '')
-    C.append('|'.join([k,f,c['name']['common'],pk,(c['capital'] or [''])[0] if pk!=(c['capital'] or [''])[0] else '',str(round(v/1e3)),str(round(c['area'])),cn,mo,','.join(filter(None,la)),','.join(next((z['cca2'] for z in wc if z['cca3']==b),'') for b in c['borders']),f"{c['latlng'][0]:.0f},{c['latlng'][1]:.0f}"]))
+    C.append('|'.join([k,f,c['name']['common'],pk,(c['capital'] or [''])[0] if pk!=(c['capital'] or [''])[0] else '','1' if k=='VA' else str(round(v/1e3)),'0.49' if k=='VA' else str(round(c['area'])),cn,mo,','.join(filter(None,la)),','.join(next((z['cca2'] for z in wc if z['cca3']==b),'') for b in c['borders']),f"{c['latlng'][0]:.0f},{c['latlng'][1]:.0f}"]))
 C.sort();print('maita',len(C),max(p[0] for p in pop.values()),C[50])
 # ---------- alkuaineet ----------
 al=json.load(open(f'{M}/alku.json',encoding='utf8'))['elements'];FN=open(f'{T}/tieto/alkuaineet.txt',encoding='utf8').read().split();assert len(FN)==118,len(FN)

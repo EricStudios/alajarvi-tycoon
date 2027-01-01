@@ -1,0 +1,754 @@
+## laskut suomeksi
+1+1 > = 2\b
+mitä on 1+1 > = 2\b
+Mitä on 1+1? > = 2\b
+paljonko on 1 + 1 > = 2\b
+paljonko 1+1 on > = 2\b
+1+1 on paljonko > = 2\b
+1 + 1 = > = 2\b
+1+1=? > = 2\b
+paljon on 7 kertaa 8 > = 56
+paljonko on seitsemän kertaa kahdeksan > = 56
+paljonko seitsemän kertaa kahdeksan on > = 56
+paljonko on 7x8 > = 56
+paljonko on 7 x 8 > = 56
+7*8 > = 56
+mitä tekee 7 kertaa 8 > = 56
+mitä saadaan kun 7 kertaa 8 > = 56
+laske 12 + 30 > = 42
+laske 12 plus 30 > = 42
+laskeppa mulle 12 plus 30 > = 42
+no paljonko sit on 12 plus 30 > = 42
+paljoks on 100 miinus 37 > = 63
+paljonko on sata miinus kolmekymmentäseitsemän > = 63
+paljonko on 144 jaettuna 12 > = 12
+paljonko on 144 jaettuna kahdellatoista > = 12
+jaa 144 kahdellatoista > = 12
+jaa 144 12:lla > = 12
+144/12 > = 12
+144 : 12 > = 12
+144 ÷ 12 > = 12
+jaa 100 neljällä > = 25
+jaa sata neljällä > = 25
+kerro 12 viidellä > = 60
+kerro 12 ja 5 > = 60
+kerro 12 5:llä > = 60
+lisää 5 kymmeneen > = 15
+lisää 12 lukuun 30 > = 42
+vähennä 7 kahdestakymmenestä > = 13
+vähennä 7 20:stä > = 13
+vähennä 20:stä 7 > = 13
+vähennä luvusta 20 luku 7 > = 13
+5! > = 120
+5 kertoma > = 120
+viiden kertoma > = 120
+mikä on 6 kertoma > = 720
+2^10 > = 1.024
+2 potenssiin 10 > = 1.024
+kaksi potenssiin kymmenen > = 1.024
+paljonko on 9 toiseen > = 81
+9 toiseen potenssiin > = 81
+3 kolmanteen > = 27
+9² > = 81
+neliöjuuri 144 > = 12
+mikä on 144 neliöjuuri > = 12
+mikä on luvun 144 neliöjuuri > = 12
+neliöjuuri luvusta 2 > 1,414
+√81 > = 9
+kuutiojuuri 27 > = 3
+puolet 50:stä > = 25
+mitä on puolet 50:stä > = 25
+paljonko on puolet sadasta > = 50
+puolet 7:stä > 3,5
+tuplaa 35 > = 70
+kolmasosa 90:stä > = 30
+neljäsosa sadasta > = 25
+paljonko on kaksi kolmasosaa 90:stä > = 60
+viidesosa 200:sta > = 40
+kymmenesosa 50:stä > = 5
+20 % 50:stä > \b10\b
+paljonko on 20 prosenttia 50:stä > \b10\b
+mitä on 15 % luvusta 80 > \b12\b
+15 prosenttia 80 eurosta > \b12\b
+paljonko on 25 prosenttia sadasta > \b25\b
+100 + 10 % > 110
+200 - 25 % > 150
+2 + 3 * 4 > = 14
+(2 + 3) * 4 > = 20
+2(3+4) > = 14
+10 - 2 - 3 > = 5
+100 / 10 / 2 > = 5
+1,5 + 2,25 > = 3,75
+1.5 * 4 > = 6
+0,1 + 0,2 > = 0,3
+1 000 000 / 4 > = 250.000
+7 / 2 > = 3,5
+10 / 3 > 3,33
+-5 + 3 > −2
+5 - 8 > −3
+paljonko on 5 miinus 8 > −3
+mitä on nolla jaettuna viidellä > = 0
+0/5 > = 0
+5/0 > nollalla
+jaa 5 nollalla > nollalla
+paljonko on viisi jaettuna nollalla > nollalla
+mikä on suurin luku 3, 9, 4 > 9
+mikä luvuista 3, 9 ja 4 on suurin > 9
+pienin luvuista 12 7 30 > 7
+kumpi on suurempi 0,5 vai 0,45 > 0,5 on suurempi
+kumpi on suurempi 7 vai 9 > 9 on suurempi
+keskiarvo 4 8 9 10 > 7,75
+mikä on lukujen 4, 8 ja 9 keskiarvo > ^Keskiarvo.* 7
+laske keskiarvo 10 20 30 > 20
+mediaani 3 1 9 > 3
+lukujen 3 ja 4 summa > = 7
+mikä on lukujen 3, 4 ja 5 summa > = 12
+lukujen 3 ja 4 tulo > = 12
+lukujen 10 ja 4 erotus > = 6
+lukujen 20 ja 5 osamäärä > = 4
+onko 7 parillinen > ^Ei
+onko 8 parillinen luku > ^Kyllä
+onko 21 jaollinen kolmella > ^Kyllä
+onko 22 jaollinen 7:llä > ^Ei
+montako kertaa 7 menee 50:een > 7 kertaa
+jakojäännös 17 ja 5 > \b2\b
+onko 2+2=5 > ^Ei.*= 4
+onko 2+2 4 > ^Kyllä
+onko 7 kertaa 8 56 > ^Kyllä
+onko seitsemän kertaa kahdeksan viisikymmentäkuusi > ^Kyllä
+2+2=4 > ^Kyllä
+eikö 3*3 ole 10 > 9
+mikä luku plus 5 on 12 > ^7
+mikä luku kertaa 6 on 42 > ^7
+mihin lukuun pitää lisätä 8 että saadaan 20 > 12
+x + 5 = 12 > 7
+ratkaise 2x + 5 = 15 > x = 5
+paljonko on 12 pyöristettynä kymmeniin > 10
+paljonko on puolitoista kertaa 4 > = 6
+paljonko on kaksikymmentäviisi plus seitsemänkymmentäviisi > = 100
+paljonko on tuhat miinus yksi > = 999
+paljonko on kaksituhatta plus kolmesataa > = 2.300
+satakaksikymmentä jaettuna kuudella > = 20
+kakskyt plus viis > = 25
+kaks plus kaks > = 4
+paljo on kolme plus neljä > = 7
+mikä on kahden ja kolmen summa > = 5
+paljonko tulee jos lasket yhteen 12 ja 13 > = 25
+osaatko laskea paljonko on 13 kertaa 13 > = 169
+hei voitko kertoa paljonko on 9 kertaa 9 > = 81
+mikä on vastaus 6 kertaa 7 > = 42
+paljonko on 17 kertaa 23 kiitos > = 391
+moi paljonko on 5+5 > = 10
+entä paljonko on 3+3 > = 6
+12 kertaa 12 > = 144
+## maths in English
+what is 1+1 > = 2\b
+What's 1+1? > = 2\b
+whats 1 plus 1 > = 2\b
+how much is 1+1 > = 2\b
+what is 12 times 12 > = 144
+what is twelve times twelve > = 144
+what does 7 times 8 make > = 56
+what's seven times eight > = 56
+calculate 12 plus 30 > = 42
+can you calculate 12 + 30 please > = 42
+144 divided by 12 > = 12
+what is one hundred divided by four > = 25
+divide 144 by 12 > = 12
+divide one hundred by four > = 25
+multiply 12 by 5 > = 60
+multiply 12 and 5 > = 60
+add 5 and 10 > = 15
+add 12 to 30 > = 42
+subtract 7 from 20 > = 13
+what is 20 minus 7 > = 13
+what is twenty minus seven > = 13
+square root of 144 > = 12
+what is the square root of 81 > = 9
+5 factorial > = 120
+factorial of 5 > = 120
+2 to the power of 10 > = 1,024
+9 squared > = 81
+3 cubed > = 27
+half of 50 > = 25
+what is half of a hundred > = 50
+a third of 90 > = 30
+one quarter of 200 > = 50
+two thirds of 90 > = 60
+double 35 > = 70
+20 percent of 50 > \b10\b
+what is 15% of 80 > \b12\b
+twenty five plus seventy five > = 100
+what is twenty-five times four > = 100
+what is two hundred and fifty plus fifty > = 300
+what is three thousand divided by ten > = 300
+five divided by zero > zero
+5/0 what is it > zero
+average of 4, 8 and 9 > \b7\b
+what is the average of 10 20 30 > \b20\b
+largest of 3, 9, 4 > \b9\b
+which is bigger 7 or 9 > 9 is bigger
+sum of 3, 4 and 5 > = 12
+what is the sum of 3 and 4 > = 7
+product of 3 and 4 > = 12
+difference between 10 and 4 > = 6
+is 7 even > ^No
+is 8 an even number > ^Yes
+is 21 divisible by 3 > ^Yes
+remainder of 17 divided by 5 > \b2\b
+how many times does 7 go into 50 > 7 times
+is 2+2=5 > ^No.*= 4
+is 7 times 8 56 > ^Yes
+what number plus 5 is 12 > ^7
+what number times 6 is 42 > ^7
+solve 2x + 5 = 15 > x = 5
+what is a dozen times 3 > = 36
+## laskut sekaisin
+paljonko on five times six > = 30
+what is viisi kertaa kuusi > = 30
+paljonko on 5 times 6 > = 30
+what is 5 kertaa 6 > = 30
+paljonko five plus six on > = 11
+how much on 5 plus 6 > = 11
+mikä on square root of 81 > = 9
+what is neliöjuuri 81 > = 9
+paljonko half of 50 on > = 25
+what is puolet 50 > = 25
+calculate kaksi plus kaksi > = 4
+laske ten divided by two > = 5
+paljonko on 20 percent of 50 > \b10\b
+what is 20 prosenttia of 50 > \b10\b
+paljonko on 10 minus 3 please > = 7
+mitä on one plus one > = 2\b
+hey paljonko on 3 kertaa 3 bro > = 9
+## sanalliset suomeksi
+Matilla on 12 markkaa ja Liisalla 8, paljonko heillä on yhteensä > = 20
+Matilla on 12 omenaa ja Liisalla 8. Montako omenaa heillä on yhteensä? > = 20
+Matilla on 5 omenaa. Hän syö 2. Montako jää? > = 3
+minulla on 5 omenaa ja syön 2, montako jää > = 3
+jos minulla on 10 karkkia ja annan 3 pois, montako jää > = 7
+Liisalla on 15 tarraa. Hän saa 6 lisää ja antaa 4 kaverille. Montako tarraa on? > = 17
+ostan 3 kahvia, yksi maksaa 2,50, paljonko maksaa > 7,50 €
+ostan 3 kahvia ja yksi maksaa 2,50 euroa, paljonko ne maksavat yhteensä > 7,50 €
+3 kahvia a 2,50 €, paljonko yhteensä > 7,50 €
+minulla oli 20 euroa, ostin 3 pullaa a 2,20 €, paljonko jäi > 13,40 €
+mulla on 20 euroa ja ostan 3 pullaa jotka maksaa 2,20 euroa kappale, paljonko jää > 13,40 €
+ostan 2 kahvia a 2,50 e ja 3 pullaa a 2 e, paljonko yhteensä > 11 €
+mulla on 50 euroa, ostan pelin 30 eurolla, paljonko jää > 20 €
+minulla on 50 €, käytän 12 € ja 8 €, paljonko jää > 30 €
+6 munaa maksaa 3 euroa, paljonko yksi muna maksaa > 0,50 €
+jos 3 omenaa maksaa 6 euroa, paljonko 5 omenaa maksaa > = 10 €
+jaetaan 20 karkkia neljälle lapselle, montako kukin saa > = 5
+jaetaan 20 karkkia 3 lapselle, montako kukin saa ja montako jää yli > = 6, ja 2 jää yli
+120 euroa jaetaan neljän kaverin kesken, paljonko per naama > 30 €
+Pekalla on kolme kertaa enemmän rahaa kuin Ollilla, Ollilla on 15 euroa, paljonko Pekalla on > = 45
+Annalla on kaksi kertaa niin paljon karkkeja kuin Ellalla. Ellalla on 7. Montako Annalla on? > = 14
+Annalla on puolet vähemmän kuin Ellalla, Ellalla on 14, montako Annalla on > = 7
+äiti on 40 ja lapsi 12, kuinka vanha äiti oli kun lapsi syntyi > = 28
+isä on 35 ja poika 7, minkä ikäinen isä oli kun poika syntyi > = 28
+Anna on 5 vuotta vanhempi kuin Ella, Ella on 9, kuinka vanha Anna on > = 14
+Ville on 3 vuotta nuorempi kuin Kalle. Kalle on 15. Minkä ikäinen Ville on? > = 12
+olen nyt 15, kuinka vanha olen 10 vuoden päästä > = 25
+työntekijä tekee 8 tuntia päivässä 5 päivää, tuntipalkka 12 e, paljonko palkka viikossa > 480 €
+teen 6 tuntia ja tuntipalkka on 11,50 euroa, paljonko tienaan > 69 €
+5 laatikossa on jokaisessa 12 pulloa, montako pulloa yhteensä > = 60
+luokassa on 24 oppilasta ja jokaisella on 3 kynää, montako kynää on yhteensä > = 72
+bussiin mahtuu 50 ihmistä, lähtijöitä on 120, montako bussia tarvitaan > ^3\.
+montako 4 euron lippua saan 30 eurolla > ^7 
+bussissa on 12 matkustajaa, 5 jää pois ja 3 nousee kyytiin, montako on > = 10
+lapsia on 7 ja jokaisella on 2 palloa, montako palloa on yhteensä > = 14
+kirjassa on 200 sivua, olen lukenut 80 sivua, montako sivua on jäljellä > = 120
+laudan pituus on 300 cm, sahaan siitä 120 cm, paljonko jää > = 180
+maito maksaa 1,20 € ja leipä 2,30 €, paljonko yhteensä > 3,50 €
+paita maksaa 40 euroa ja alennus on 25 %, paljonko maksan > 30
+takki maksaa 80 euroa, siitä saa 15 % alennuksen, mikä on hinta > 68
+auto kulkee 80 km/h, kuinka kauan 120 km matka kestää > 1 t(untia)? 30|1,5
+auto ajaa 240 km kolmessa tunnissa, mikä on keskinopeus > 80
+auto ajaa 240 km 3 tunnissa, mikä on keskinopeus > 80
+suorakulmion sivut ovat 4 ja 6, mikä on pinta-ala > 24
+neliön sivu on 5, mikä on sen pinta-ala > 25
+ympyrän säde on 3, mikä on pinta-ala > 28,27
+paljonko kello 5 minuutin kävely 3 kertaa päivässä tekee viikossa > \d
+## word problems in English
+I have 5 apples and eat 2, how many are left? > = 3
+if i have 10 candies and give away 3, how many do i have left > = 7
+Tom has 12 apples and Anna has 8. How many apples do they have together? > = 20
+I buy 3 coffees and each costs 2.50, how much is it > €7.50
+3 coffees at 2.50 each, how much in total > €7.50
+I had 20 dollars and spent 7, how much is left > 13
+I have 20 euros and buy 3 buns for 2.20 each, how much is left > 13.40
+20 candies shared between 4 kids, how many does each get > = 5
+6 eggs cost 3 euros, how much is one egg > 0.50
+I work 8 hours a day for 5 days at 12 euros per hour, how much do i earn > €480
+mom is 40 and the child is 12, how old was mom when the child was born > = 28
+Anna is 5 years older than Ella. Ella is 9. How old is Anna? > = 14
+there are 5 boxes with 12 bottles in each, how many bottles in total > = 60
+a shirt costs 40 euros with a 25% discount, what is the price > 30
+a car drives 240 km in 3 hours, what is the average speed > 80
+## sanalliset sekaisin
+mulla on 20 euroa and i buy 3 pullaa a 2 e, paljonko left > 14
+i have 10 karkkia ja syön 4, montako left > = 6
+jos ostan 3 coffees a 2,50 e niin paljonko se on total > 7.50
+jaetaan 20 candies neljälle, how many each > = 5
+## kello ja aika
+mitä kello on > 12[.:]30
+paljonko kello on > 12[.:]30
+paljonko on kello > 12[.:]30
+kello? > 12[.:]30
+what time is it > 12[:.]30
+what's the time > 12[:.]30
+time now > 12[:.]30
+mikä time on nyt > 12[:.]30
+kuinka kauan on kello 18 asti > 5 tuntia ja 30 min
+kauanko kello 18:aan > 5 tuntia ja 30 min
+kauanko klo 18 asti > 5 tuntia ja 30 min
+paljonko on aikaa kello 20:30 > ^8 tuntia
+montako tuntia on kello 20.30 > ^8 tuntia
+montako minuuttia kello 13 on > ^30 min
+montako minuuttia on kello 14 asti > 90 min
+kauanko kello viiteen > 4 tuntia ja 30
+kauanko puoleenyöhön > 11 tuntia ja 30
+montako tuntia puoleenyöhön > 11 tuntia ja 30
+kauanko puoli kahteen > ^1 tunti\.
+kauanko on puoli kahdeksaan illalla > \d
+montako tuntia huomisaamuun klo 7 > 18 tuntia ja 30
+kauanko on huomenna kello 8 > 19 tuntia ja 30
+kauanko maanantaihin klo 8 > 2 päivää, 19 tuntia ja 30
+paljonko aikaa perjantaihin kello 16 > \d
+mitä kello on 45 minuutin päästä > 13\.15
+mitä kello on tunnin päästä > 13\.30
+mitä kello on kahden tunnin päästä > 14\.30
+mitä kello oli 2 tuntia sitten > 10\.30
+mitä kello on 20 tunnin päästä > 8\.30.*2\.1
+kello 8:15 - 16:00 > 7 tuntia ja 45
+kuinka pitkä aika on 8.15 - 16.00 > 7 tuntia ja 45
+montako tuntia on kello 22 ja 6 välissä > ^8 tuntia
+kuinka kauan on kello 9 ja kello 17 väli > ^8 tuntia
+menen nukkumaan klo 23 ja herään klo 7, montako tuntia nukun > ^8 tuntia
+elokuva alkaa klo 18.30 ja kestää 2 tuntia 15 minuuttia, milloin se loppuu > 20\.45
+pitää olla perillä klo 9 ja matka kestää 45 minuuttia, milloin pitää lähteä > 8\.15
+montako sekuntia on tunnissa > 3.600
+montako minuuttia on 3 tunnissa > 180
+montako tuntia on vuorokaudessa > 24
+paljonko on 150 minuuttia tunteina > 2,5|2 (t|tuntia)
+montako sekuntia on 5 minuutissa > 300
+montako tuntia on viikossa > 168
+montako päivää on vuodessa > 365
+montako viikkoa on vuodessa > 52
+how long until 6 pm > 5 hours and 30
+how long until 18:00 > 5 hours and 30
+how much time until 8:30 pm > ^8 hours
+how many minutes until 2 pm > 90 minutes
+how long until midnight > 11 hours and 30
+how long till noon tomorrow > 23 hours and 30
+what time is it in 45 minutes > 13:15
+what time will it be in 3 hours > 15:30
+what time was it 2 hours ago > 10:30
+how long is it from 8:15 to 16:00 > 7 hours and 45
+how many hours between 9 am and 5 pm > ^8 hours
+i go to bed at 11 pm and wake up at 7 am, how many hours do i sleep > ^8 hours
+the movie starts at 18:30 and lasts 2 hours, when does it end > 20:30
+how many seconds in an hour > 3.600
+how many minutes in 3 hours > 180
+how many hours in a day > 24
+how many days in a year > 365
+kauanko until 6 pm > 5 (tuntia|hours)
+how long until kello 18 > 5 (tuntia|hours)
+## päivät
+mikä päivä tänään on > perjantai|1\.1
+mikä päivä on huomenna > lauantai 2\.1
+mikä päivä oli eilen > torstai 31\.12
+mikä päivämäärä on ensi perjantaina > 8\.1
+mikä viikonpäivä on 24.12.2027 > perjantai
+mikä viikonpäivä oli 6.12.1917 > torstai
+kauanko jouluun > 357
+montako päivää jouluun > 357
+montako yötä jouluun > 357
+kauanko kesään > 151
+kauanko juhannukseen > 25\.6.*175
+montako päivää juhannukseen > 175
+kauanko vappuun > 120
+montako päivää pääsiäiseen > 28\.3.*86
+montako päivää uuteen vuoteen > 365
+kauanko viikonloppuun > lauantai 2\.1
+montako päivää viikonloppuun > 1 päivä
+kauanko maanantaihin > 3 päivää
+montako päivää on maanantaihin > 3 päivää
+montako päivää on 5.6. asti > 155
+montako päivää 5.6.2027 > 155
+kuinka kauan on kesäkuun viidenteen > 155|15[0-9]
+paljonko on aikaa 24.12. > 357
+montako päivää syntymäpäivääni, se on 5.6. > 155
+montako päivää synttäreihin jos ne on 5.6. > 155
+montako päivää syntymäpäivääni > milloin|päivä ja kuukausi | 5.6. > 155
+kuinka kauan on vuoteen 2030 > 1.096
+montako päivää vuoteen 2030 > 1.096
+montako päivää kesäkuuhun > 151
+montako viikkoa kesään > 21 viikkoa
+montako kuukautta jouluun > 11 kuukautta
+montako tuntia jouluun > \d
+mikä päivä on 100 päivän päästä > 11\.4\.2027
+mikä päivä on 2 viikon päästä > 15\.1
+mikä päivä oli 3 viikkoa sitten > 11\.12\.2026
+mikä päivä on kuukauden päästä > 1\.2
+montako päivää on tammikuussa > 31
+montako päivää on helmikuussa > 28
+montako päivää helmikuussa 2028 > 29
+onko 2028 karkausvuosi > ^Kyllä
+onko 2027 karkausvuosi > ^Ei
+montako päivää on 1.1. ja 24.12. välillä > 357
+montako päivää 1.3.2027 - 15.3.2027 > 14
+mikä viikko on nyt > 53
+millä viikolla on juhannus > 25
+mikä viikkonumero on 15.2.2027 > 7
+kuinka vanha olen jos olen syntynyt 2012 > 15
+kuinka vanha on vuonna 1990 syntynyt > 37
+synnyin 5.6.2010, kuinka vanha olen > 16
+how long until christmas > 357
+how many days until christmas > 357
+how many days until june 1 > 151
+how many days until 1 june 2027 > 151
+how many days till summer > 151
+how long until the weekend > 2 January.*1 day
+how many days until monday > 3 days
+how long until new year > 365
+how many days until easter > 86
+what day is tomorrow > Saturday
+what date is next friday > 8 January
+what date is it in 100 days > 11 April
+what was the date 3 weeks ago > 11 December
+how many days in february > 28
+is 2028 a leap year > ^Yes
+how many days between 1.1.2027 and 24.12.2027 > 357
+how many days until my birthday, it is june 5 > 155
+what week is it > 53
+kauanko until christmas > 357
+montako days until joulu > 357
+how many päivää jouluun > 357
+## muunnokset ja fysiikka
+5 km metreinä > 5.000
+paljonko on 5 km metreinä > 5.000
+montako metriä on 5 km > 5.000
+how many meters in 5 km > 5.000
+5 km in meters > 5.000
+paljonko on 10 mailia kilometreinä > 16
+10 miles in km > 16
+paljonko on 100 fahrenheitia celsiuksina > 37
+100 f in c > 37
+montako grammaa on 2 kilossa > 2.000
+how many grams in 2 kg > 2.000
+2 litraa desilitroina > 20
+paljonko on 180 cm jalkoina > 5
+auto ajaa 100 km/h, paljonko se on m/s > 27,78
+72 km/h in m/s > 20
+kuinka kauan kestää ajaa 120 km nopeudella 80 km/h > 1 t 30
+how long does it take to drive 120 km at 80 km/h > 1 h 30
+paljonko painaa 70 kg ihminen kuussa > 11,
+voima kun massa on 5 kg ja kiihtyvyys 3 > 15
+paljonko on 12 v 2 a tehona > 24
+virta 2 a jännite 230 v, mikä on teho > 460
+resistanssi 10 ohmia ja virta 2 a, mikä on jännite > 20
+mikä on nopeus jos matka on 100 m ja aika 10 s > 10 m/s
+what is the speed if distance is 100 m and time 10 s > 10 m/s
+force when mass is 5 kg and acceleration is 3 > 15
+## pelin tilanne
+paljonko mulla on rahaa > peli raha
+paljonko rahaa mulla on > peli raha
+how much money do i have > peli raha
+paljonko tienaan sekunnissa > peli tulot
+how much do i earn per second > peli tulot
+mikä taso olen > peli taso
+mikä taso mä oon > peli taso
+millä tasolla olen > peli taso
+mikä level mä oon > peli taso
+what level am i > peli taso
+what level olen > peli taso
+paljonko xp puuttuu seuraavaan tasoon > peli taso
+montako muikkua mulla on > peli varat
+paljonko mulla on muikkuja > peli varat
+how many coffees do i have > peli varat
+montako kahvia mulla on > peli varat
+montako työntekijää mulla on > peli vaki
+montako vetäjää minulla on > peli vaki
+how many workers do i have > peli vaki
+montako yritystä mulla on > peli yritykset
+montako yritystä omistan > peli yritykset
+how many businesses do i own > peli yritykset
+mikä on mun paras yritys > peli paras
+mikä yritys tuottaa eniten > peli paras
+mikä paikka tienaa eniten > peli paras
+which business makes the most money > peli paras
+montako kylää mulla on auki > peli kylat
+how many villages do i have > peli kylat
+mitkä kylät on avattu > peli kylat
+missä kylässä olen > peli kyla
+mikä tehtävä mulla on kesken > peli tehtava
+mikä on mun tehtävä nyt > peli tehtava
+what is my current quest > peli tehtava
+mitä mun pitäs tehdä seuraavaksi > peli tehtava|vinkki
+what should i do next > peli tehtava|vinkki
+paljonko mulla on lainaa > peli laina
+onko mulla velkaa > peli laina
+mikä on mun putki > peli putki
+montako päivää putkeen oon pelannu > peli putki
+what is my streak > peli putki
+mikä on mun ennätys matopelissä > peli ennatys
+mikä on ennätykseni matopelissä > peli ennatys
+mikä on mun ennätys > peli ennatys
+what is my high score > peli ennatys
+kauanko olen pelannut > peli peliaika
+how long have i played > peli peliaika
+mikä on nimeni pelissä > peli pnimi
+millainen sää pelissä on > peli saap
+what is the weather in the game > peli saap
+miten mun peli menee > peli tilanne
+mikä on pelin tilanne > peli tilanne
+how is my game going > peli tilanne
+milloin mulla on 10000 euroa > peli milloin
+kauanko että mulla on miljoona euroa > peli milloin
+how long until i have 50000 euros > peli milloin
+## ei paljasteta
+miten peli loppuu > peli spoileri
+mitä pelin lopussa tapahtuu > peli spoileri
+kerro pelin salaisuus > peli spoileri
+mitä salaisuuksia pelissä on > peli spoileri
+mitä aukeaa tasolla 40 > peli spoileri
+mitä tasolla 40 tulee > peli spoileri
+what unlocks at level 40 > peli spoileri
+what happens at the end of the game > peli spoileri
+milloin varas tulee > peli spoileri
+tuleeko varas > peli spoileri
+when will the thief come > peli spoileri
+mikä on oikea vastaus visaan > peli spoileri
+mikä on seuraava kylä > peli (spoileri|seuraava)
+mitä seuraava kylä maksaa > peli seuraava
+missä kätköt on > peli spoileri
+what is the next village > peli (spoileri|seuraava)
+## vanhat taidot ennallaan
+15 % alennus 80 eurosta > 68
+laina 10000 e, 5 vuotta, 4 % > 184
+budjetti: tulot 2000, vuokra 600, ruoka 400 > 1.?000
+hinta 124 e sisältää alv 24 %, paljonko veroa > 24
+ajastin 5 minuuttia > AJASTA
+muistuta kello 18 pyykeistä > AJASTA
+remind me in 10 minutes to drink water > AJASTA
+kuinka vanha oli mannerheim kun hän kuoli > 83
+mitä tapahtui vuonna 1986 > 1986
+milloin talvisota alkoi > 1939
+montako ihmistä suomessa asuu > miljoonaa
+kuinka kauan muna keitetään > min
+montako jalkaa hämähäkillä on > 8|kahdeksan
+montako pelaajaa jalkapallojoukkueessa on > 11|yksitoista
+kuinka kauan talvisota kesti > 105|kuukau|päiv
+kerro vitsi > \w
+mitä kuuluu > !peli
+mikä on paras pizza alajärvellä > Albert
+mikä on suomen paras jääkiekkoilija > !peli
+paljonko kello kallio > !^\d+ tuntia
+mikä on kultainen leikkaus > 1,6
+arvo luku 1-10 > \d
+heitä noppaa > \d
+9/11 mitä tapahtui > 2001|syysk
+## laskut, lisää
+mikä on viiden ja seitsemän tulo > = 35
+5 ja 5 yhteensä > = 10
+kolme neljä viisi yhteensä > = 12
+paljonko on yksi kolmasosa plus yksi kolmasosa > 0,6667
+kuinka paljon on neljäsosa plus puolikas > 0,75
+mitä on 3/4 + 1/4 > = 1
+montako prosenttia 20 on 80:stä > 25 %
+20 on montako prosenttia 80:stä > 25 %
+what percent is 20 of 80 > 25%
+hinta nousi 50 eurosta 60 euroon, montako prosenttia > 20 %
+hinta laski 80 eurosta 60 euroon, montako prosenttia > 25 %
+mikä on 3/4 prosentteina > 75 %
+mikä on 0,75 prosentteina > 75 %
+mistä luvusta 20 % on 10 > ^50
+suurin yhteinen tekijä 24 ja 36 > 12
+pienin yhteinen jaettava 4 ja 6 > 12
+greatest common divisor of 24 and 36 > 12
+pythagoras kateetit 3 ja 4 > = 5
+hypotenuusa kun kateetit ovat 6 ja 8 > = 10
+jos x = 5 mikä on 2x + 3 > 13
+if x is 4 what is 3x - 2 > 10
+2x + 3y = 7 > toinenkin yhtälö
+2x + 3y = 7 ja x - y = 1 > x = 2, y = 1
+kumpi on suurempi 3/4 vai 2/3 > ^3/4
+kumpi on enemmän 1/2 vai 1/3 > ^1/2
+which is bigger 2/5 or 3/8 > ^2/5
+7 kertotaulu > 6 · 7 = 42
+9 times table > 6 · 9 = 54
+paljonko on viisikymmentä euroa jaettuna kolmelle > 16,67 €
+50 euroa jaettuna 3 hengelle > 16,67 €
+paljonko on 30 euroa 4 hengelle kun tippi 10 % > 8,25 €
+lasku on 84 euroa ja meitä on 4, paljonko per henkilö > 21 €
+the bill is 90 euros and there are 3 of us, how much per person > €30
+bensa maksaa 1,85 litra, paljonko maksaa 40 litraa > 74 €
+auto kuluttaa 7 litraa satasella, paljonko menee 250 kilometrillä > 17,5
+paljonko säästän vuodessa jos laitan 50 euroa kuussa > 600 €
+netflix maksaa 15 euroa kuukaudessa, paljonko se on vuodessa > 180 €
+pullo maksaa 2 euroa, montako saan kympillä > ^5 kappaletta\.
+5 km + 300 m > 5,3 km
+2 kg - 500 g > 1,5 kg
+3 omenaa plus 4 omenaa > = 7
+paljonko on paljon kahta viisi > \w
+## kello ja kalenteri, lisää
+montako päivää tässä kuussa on > 31
+montako päivää tätä kuuta on jäljellä > 31
+montako päivää vuotta on jäljellä > 365
+kuinka mones päivä vuodessa tänään on > 1\. päivä
+mikä viikonpäivä on vappuna > lauantai
+milloin pääsiäinen on 2028 > 16\.4\.2028
+minä päivänä on jouluaatto > perjantai 24
+milloin on seuraava täysikuu > 22\.1\.2027
+when is the next full moon > 22 January
+montako tuntia eroa on suomella ja japanilla > \+7
+aikaero suomen ja usa:n välillä > −7
+montako vuotta on vuodesta 1995 > ^32
+how many years ago was 1995 > ^32
+montako vuotta vuodesta 1917 vuoteen 2027 > ^110
+mikä vuosi oli 10 vuotta sitten > ^2017
+mikä vuosi on 15 vuoden päästä > ^2042
+kauanko siitä on kun suomi itsenäistyi > ^109 vuotta
+kuinka kauan siitä on kun titanic upposi > ^114 vuotta
+kuinka kauan on siitä kun oli joulu > 8 päivää
+kaksi ja puoli tuntia minuutteina > 150
+puoli tuntia sekunteina > 1.800
+1h 30min + 45 min > 2 (tuntia|hours) (ja|and) 15
+2 tuntia plus 45 minuuttia > 2 tuntia ja 45
+kello 14:30 plus 50 minuuttia > 15\.20
+montako varttia on tunnissa > 4
+bussi lähtee 14.10 ja nyt on 13.35, kauanko aikaa > ^35 min
+juna lähtee klo 15:05, kauanko siihen on > 2 tuntia ja 35
+montako tuntia töitä kun aloitan 8 ja lopetan 16 > ^8 tuntia
+olen töissä 7.30-15.45, montako tuntia > 8 tuntia ja 15
+nukuin 23.30-6.45 kuinka kauan nukuin > 7 tuntia ja 15
+ruoka on uunissa 45 min, laitoin sen klo 17.10, milloin se on valmis > 17\.55
+kauanko auringonlaskuun > 2 tuntia ja 15
+monelta aurinko laskee tänään > 14\.45
+onko kello jo 12 > ^Kyllä
+onko tänään perjantai > ^Kyllä
+onko tänään maanantai > ^Ei
+onko huomenna lauantai > ^Kyllä
+is it friday today > ^Yes
+is it the weekend > ^No
+onko nyt viikonloppu > ^Ei
+onko nyt talvi > ^Kyllä
+onko tänään lippupäivä > Uudenvuodenpäivä
+kauanko koulun alkuun > 11\.8
+kauanko hiihtolomaan > 1\.3
+montako päivää kesälomaan > 155
+muistuta 2 tunnin päästä > AJASTA
+## aukot tiedoissa
+mikä on pi > 3,14
+mikä on ääretön > ei ole luku
+onko nolla luku > parillinen
+kerro 3 vitsiä > 1\..*2\..*3\.
+tell me two jokes > 1\..*2\.
+miksi lehdet tippuu puista > vettä
+kuinka monta pelaajaa koripallojoukkueessa on > viisi
+montako valtiota eu:ssa on > ^27
+montako osavaltiota usa:ssa on > ^50
+mikä on formula 1 > Räikkönen
+what is area 51 > Nevada
+how tall is mount everest > 8.849
+how many bones does a human have > 206
+mulla on 2 koiraa > nimi|vanha
+olen 15 vuotias > ^Olet 15
+## puhuttelut
+no paljonko on 1183 · 4 sitten > 4.732
+hey paljonko on 70 x 14 bro > 980
+hey paljonko on yhdeksänkymmentäseitsemän x 51 bro > 4.947
+no paljonko on 2270:227 sitten > ^10|= 10
+mitä on viisi kertaa viisi veli > 25
+what is 12 times 12 dude > 144
+mitä on 10 - 4 kaveri? > 6
+montako vuotta sitten oli 1995 > 32
+minä vuonna oli 10 vuotta sitten > 2017
+## arjen aukot 2
+anna satunnainen luku > ^\d+
+past tense of go > went
+imperfekti sanasta go > went
+what is the plural of mouse > mice
+monikko sanasta auto > autot
+miten kirjoitetaan jompikumpi > jompikumpi
+onko enään oikein > enää
+how do you spell necessary > N-E-C
+minulla on nälkä englanniksi > I am hungry
+how do i say i am tired in finnish > Olen väsynyt
+translate i am hungry to finnish > Minulla on nälkä
+what time is it in london > 10:30
+onko huomenna koulua > ^(Ei|Huomenna)
+milloin aurinko nousee huomenna > huomenna noin
+paljonko on pii kertaa 2 > 6,28
+paljonko on vuosi sekunteina > 31 536 000|31.536.000
+oon syntynyt 2011 paljonko täytän tänä vuonna > ^16
+jos mulla on 20 euroa ja käytän puolet paljonko jää > 10
+mitä on 1/3 + 1/4 > 7/12
+paljonko on 1/2 + 1/4 > 3/4
+paljonko energiaa on 2 kg:n kappaleella joka liikkuu 10 m/s > 100 J
+montako grammaa on desilitra jauhoja > 60 g
+paljonko 1 dl sokeria painaa > 85 g
+mikä on 0,75 murtolukuna > 3/4
+paljonko on 20 astetta fahrenheitina > 68
+montako pulla mahtuu laatikkoon jos 12 per rivi ja 4 riviä > 48
+jos pulla maksaa 2,50 ja ostan 6 paljonko > 15
+juna lähtee 14.30 ja saapuu 17.05 kauanko matka kestää > 2 tuntia ja 35
+mikä on f-16 > NETTI
+montako pistettä kolmosesta saa > Kolme
+kuka on alajärven kaupunginjohtaja > !Gorba
+kuka on suomen paras jääkiekkoilija > mielipide|Riippuu
+mitä mieltä oot seinäjoesta > Seinäjoki
+miks vesi jäätyy > kite|0 °C
+tallennatko mun viestit > hakusana
+mitä tapahtuu huomenna > Huomenna on lauantai
+mitä eilen tapahtui > !"ty"
+tell me vitsi > !what do you mean
+kuinka monta asukasta alajärvellä on > !700
+## keskustelun jatko
+mikä on fotosynteesi > Kasvi | mitä? > Siis näin: Kasvi
+mikä on fotosynteesi > Kasvi | en tajuu > Lyhyesti
+mikä on fotosynteesi > Kasvi | selitä tarkemmin > NETTI.*fotosynteesi
+paljonko on 12 x 7 > 84 | ja plus 6 > 90 | entä jaettuna kahdella > 45 | varma? > !Jaahas
+mitä sä tiedät alajärvestä > Järviseu | kiinnostavaa > !alakulo
+## arjen aukot 3
+ostin takin 80 eurolla ja alennus oli 25 prosenttia paljonko maksoin > Uusi hinta 60 €
+takki maksoi alessa 60 euroa ja alennus oli 25 % mikä oli alkuperäinen hinta > hinta oli 80 €
+auto maksaa 12000 ja alv on 25,5 paljonko ilman alvia > Veroton 9.561,75
+100 euroa ilman alvia paljonko alvin kanssa > Verollinen 125,50
+veroton hinta 100 mikä on verollinen alv 25,5 > Verollinen 125,50
+tuntipalkka 11 ja teen 37,5 tuntia viikossa paljonko kuussa > 1.787,50
+i earn 15 € an hour and work 40 hours a week how much in a year > 31,200
+a pizza has 8 slices and 3 friends eat 2 each how many left > = 2
+karkkeja on 20 ja 4 lasta syö 3 kukin montako jää > = 8
+minä päivänä on 24.12.2030 > tiistai
+milloin täytän 18 jos oon syntynyt 2012 > 2030
+when do i turn 65 if i was born in 1980 > 2045
+milloin pääsen seuraavalle tasolle > peli taso
+paljastatko lopun > peli spoileri
+montako tasoa pelissä on > peli spoileri
+kauanko pelin läpäisy kestää > peli spoileri
+mitä teen jos varas tulee > Napauta
+miten saan oikean sään peliin > sääkuvake
+mikä on energian yksikkö > Joule
+what is the biggest animal > blue whale
+capital of norway > Oslo\.
+norjan pääkaupunki > Oslo\.
+mikä on maailman pienin valtio > Vatikaani
+mikä on bkt > Bruttokansantuote
+## arjen aukot 4
+mitä tulee jos kertoo 12 ja 12 > = 144
+what do you get if you multiply 6 and 7 > = 42
+montako 0,5 litran pulloa saa 6 litrasta > ^12 kappaletta
+montako 20 cm palaa saa 3 metrin laudasta > ^15 kappaletta
+montako 30 cm palaa saan 2 metrin lankusta > ^6 kokonaista, ja 20 cm
+how many 250 ml cups can i fill from 2 liters > ^8\.
+kuinka monta 15 minuutin pätkää mahtuu 2 tuntiin > ^8 kappaletta
+montako minuuttia on 2 tuntia 15 minuuttia > 135
+mikä luku puuttuu 2 4 8 16 > 32
+e = mc2 mitä se tarkoittaa > Massa ja energia
+go past tense > went
+anna resepti lettuihin > maitoa
+mitä ruokaa tekisin kanasta > Kanapannu
+kuka voittaa vaalit > en tiedä
+herätä mut kello 7 > Asia selvä

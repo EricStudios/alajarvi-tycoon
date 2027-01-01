@@ -3,8 +3,8 @@
 (function(g){
 const Q=g.PHN,U=g.UI,G=g.GAME,SND=g.SND,{APP,K,scr,bar}=Q,Z=Q.kpt,$=s=>document.querySelector(s),src=document.currentScript?document.currentScript.src:'js/kpt.js',JU=src.replace(/kpt\.js.*$/,'kpt/'),VE=(src.match(/\?.*$/)||[''])[0];
 // osat ja niiden koko kilotavuina. Julkaisussa osat on niputettu (tools/niputa_kpt.py)
-const OSAT=/*OSAT*/[['k1',1038],['k2',325],['k3',1125],['k4',347]]/*OSAT*/;
-const NIM=['PAATTELY','KTAI','KPTS','KPTT','KPTX','KPTE','KPTP','KPTA','KPTI','KPTY','KPTR','KPTC','KPTB'],OMA=['HYV','kp','osa','ajasta','pois0','tila'];
+const OSAT=/*OSAT*/[['k1',1038],['k2',357],['k3',1125],['k4',522]]/*OSAT*/;
+const NIM=['PAATTELY','KTAI','KPTS','KPTT','KPTX','KPTE','KPTP','KPTA','KPTI','KPTY','KPTR','KPTC','KPTB','KPTQ','KPTN'],OMA=['HYV','kp','osa','ajasta','pois0','tila'];
 const kp=Z.kp=()=>{const k=G.S.x.ph.kpt||={l:[],n:0};k.op||={};k.loy||={};k.j||={};return k};let tila=0,er=0,vah=0,poissa=0,el=[],K0=null,teht=0,mt=0;Object.defineProperty(Z,'tila',{get:()=>tila,enumerable:true,configurable:true});
 const tassa=()=>Q.app==='o_kpt'&&!!$('#ph')&&!document.hidden,lataaja=n=>new Promise((ok,ei)=>{const s=document.createElement('script');s.src=JU+n+'.js'+VE;s.async=false;s.onload=ok;s.onerror=()=>ei(n);el.push(s);document.head.append(s)});
 Z.osa=n=>g.KPTR?Promise.resolve():lataaja(n);

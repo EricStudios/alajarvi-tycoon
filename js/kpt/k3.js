@@ -28126,7 +28126,7 @@ FI|Suomi|Finland|Helsinki||5644|338424|euro|Eurooppa|suomi,ruotsi|NO,SE,RU|64,26
 FJ|Fidži|Fiji|Suva||933|18272|Fidžin dollari|Oseania|englanti,fidži,fidžinhindi||-18,175
 FM|Mikronesia|Micronesia|Palikir||114|702||Oseania|englanti||7,158
 FO|Färsaaret|Faroe Islands|Tórshavn||55|1393|Tanskan kruunu|Eurooppa|tanska,fääri||62,-7
-FR|Ranska|France|Paris||68997|551695|euro|Eurooppa|ranska|AD,BE,DE,IT,LU,MC,ES,CH|46,2
+FR|Ranska|France|Pariisi|Paris|68997|551695|euro|Eurooppa|ranska|AD,BE,DE,IT,LU,MC,ES,CH|46,2
 GA|Gabon|Gabon|Libreville||2593|267668|CFA-frangi BEAC|Afrikka|ranska|CM,CG,GQ|-1,12
 GB|Iso-Britannia|United Kingdom|Lontoo|London|69502|242900|Englannin punta|Eurooppa|englanti|IE|54,-2
 GD|Grenada|Grenada|St. George's||117|344|Itä-Karibian dollari|Pohjois-Amerikka|englanti||12,-62
@@ -28161,7 +28161,7 @@ KH|Kambodža|Cambodia|Phnom Penh||17848|181035|Kambodžan riel|Aasia|khmer|LA,TH
 KI|Kiribati|Kiribati|South Tarawa||136|811|Australian dollari|Oseania|englanti,kiribati||1,173
 KM|Komorit|Comoros|Moroni||883|1862|Komorien frangi|Afrikka|arabia,ranska,komori||-12,44
 KN|Saint Kitts ja Nevis|Saint Kitts and Nevis|Basseterre||47|261|Itä-Karibian dollari|Pohjois-Amerikka|englanti||17,-63
-KP|Pohjois-Korea|North Korea|Pyongyang||26571|120538|Pohjois-Korean won|Aasia|korea|CN,KR,RU|40,127
+KP|Pohjois-Korea|North Korea|Pjongjang|Pyongyang|26571|120538|Pohjois-Korean won|Aasia|korea|CN,KR,RU|40,127
 KR|Etelä-Korea|South Korea|Soul|Seoul|51685|100210|Etelä-Korean won|Aasia|korea|KP|37,128
 KW|Kuwait|Kuwait|Kuwait|Kuwait City|4865|17818|Kuwaitin dinaari|Aasia|arabia|IQ,SA|30,46
 KZ|Kazakstan|Kazakhstan|Astana||20844|2724900|Kazakstanin tenge|Aasia|kazakki,venäjä|CN,KG,RU,TM,UZ|48,68
@@ -28204,7 +28204,7 @@ NP|Nepal|Nepal|Katmandu|Kathmandu|29618|147181|Nepalin rupia|Aasia|nepali|CN,IN|
 NR|Nauru|Nauru|Yaren||12|21|Australian dollari|Oseania|englanti,nauru||-1,167
 NZ|Uusi-Seelanti|New Zealand|Wellington||5325|270467|Uuden-Seelannin dollari|Oseania|englanti,maori,viittomakieli||-41,174
 OM|Oman|Oman|Muscat||5495|309500|Omanin rial|Aasia|arabia|SA,AE,YE|21,57
-PA|Panama|Panama|Panamá|Panama City|4571|75417|Panaman balboa|Pohjois-Amerikka|espanja|CO,CR|9,-80
+PA|Panama|Panama|Panama|Panama City|4571|75417|Panaman balboa|Pohjois-Amerikka|espanja|CO,CR|9,-80
 PE|Peru|Peru|Lima||34577|1285216|Perun sol|Etelä-Amerikka|aimara,ketšua,espanja|BO,BR,CL,CO,EC|-10,-76
 PG|Papua-Uusi-Guinea|Papua New Guinea|Port Moresby||10763|462840|Papua-Uuden-Guinean kina|Oseania|englanti,hiri-motu,tok-pisin|ID|-6,147
 PH|Filippiinit|Philippines|Manila||116787|342353|Filippiinien peso|Aasia|englanti,filipino||13,122
@@ -28255,7 +28255,7 @@ UG|Uganda|Uganda|Kampala||51385|241550|Ugandan šillinki|Afrikka|englanti,swahil
 US|Yhdysvallat|United States|Washington, D.C.|Washington D.C.|341785|9372610|Yhdysvaltain dollari|Pohjois-Amerikka|englanti|CA,MX|38,-97
 UY|Uruguay|Uruguay|Montevideo||3385|181034|Uruguayn peso|Etelä-Amerikka|espanja|AR,BR|-33,-56
 UZ|Uzbekistan|Uzbekistan|Taškent|Tashkent|37053|447400|Uzbekistanin som|Aasia|venäjä,uzbekki|AF,KZ,KG,TJ,TM|41,64
-VA|Vatikaani|Vatican City|Vatikaani|Vatican City|0|0|euro|Eurooppa|italia,latina|IT|42,12
+VA|Vatikaani|Vatican City|Vatikaani|Vatican City|1|0.49|euro|Eurooppa|italia,latina|IT|42,12
 VC|Saint Vincent ja Grenadiinit|Saint Vincent and the Grenadines|Kingstown||100|389|Itä-Karibian dollari|Pohjois-Amerikka|englanti||13,-61
 VE|Venezuela|Venezuela|Caracas||28517|916445|Venezuelan suvereeni bolívar|Etelä-Amerikka|espanja|BR,CO,GY|8,-66
 VN|Vietnam|Vietnam|Hanoi||101599|331212|Vietnamin dong|Aasia|vietnam|KH,CN,LA|16,108

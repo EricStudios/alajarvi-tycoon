@@ -7,7 +7,7 @@ kerro vitsi | toinen > \w
 laske 15 % alennus 80 eurosta > 68 | entä 20 % > 64
 kuka voitti euroviisut 2006 > Lordi | entä 2007 > 2007
 oon surullinen > \w | mun koira kuoli > osaa
-mikä on ranskan pääkaupunki > Pariisi | oletko varma > käsin|tietopankki
+mikä on ranskan pääkaupunki > Pariisi | oletko varma > käsin|tietopank
 mikä on ranskan pääkaupunki | väärin > oikein|oikea | se on lyon > kirjasin|muistan | mikä on ranskan pääkaupunki > lyon
 miksi taivas on sininen > \w | lyhyemmin > \w | vaihe vaiheelta > 1\.
 missä hän syntyi > Kuka | Mannerheim > Mannerheim | milloin hän kuoli > 1951
@@ -21,7 +21,7 @@ kirjoita viesti Pekalle > mitä viestissä | että tulen myöhässä > KOODI.*my
 tee koodi > mitä koodin | fibonacci > KOODI
 piirrä jotain > mitä kuvaan | hirvi > KUVA
 tee cv > 1/5 | putkimies > 2/5 | Putkiliike Virtanen, asensin kylpyhuoneita > 3/5 | LVI-perustutkinto > 4/5 | tarkka, nopea, ystävällinen > 5/5 | suomi ja englanti > KOODI.*KIELET
-mikä on blorptus > en tunne sanaa | se on minun koira > muistan | mikä on blorptus > sinun koira
+mikä on blorptus > NETTI.*blorptus | mikä on blorptus > ~en tunne sanaa | se on minun koira > muistan | mikä on blorptus > sinun koira
 käännä > mikä sana | kissa > cat
 muistuta > \? | 10 minuutin päästä > AJASTA
 lainalaskuri > \?
@@ -84,7 +84,7 @@ suomi itsenäistyi 1918 > ei pidä
 sydney on australian pääkaupunki > ei pidä.*Canberra
 onko totta että linus torvalds keksi linuxin > totta|en osaa
 elvis kuoli 1980 > ei pidä.*1977
-2+2=5 > ei pidä
+2+2=5 > ^Ei
 talvisota alkoi 1939 > totta
 kiinan muuri näkyy kuuhun > ei pidä
 onko maa litteä > ei|pyöreä
@@ -93,12 +93,12 @@ onko totta että strutsi lentää > ei pidä
 paavo nurmi oli kirjailija > ei pidä|Nurmi
 onko tukholma suurempi kuin helsinki > \w
 ## tietopankki
-kuka on Jari Sillanpää > ei ole tietopankissani
+kuka on Jari Sillanpää > NETTI.*Jari Sillanpää | kuka on Jari Sillanpää > ~ei ole minulle tuttu
 kuka on F. E. Sillanpää > kirjailija
 kuka oli presidentti Koivisto > Mauno
 who was President Kennedy > John
 kuka on samuel jackson > näyttelijä
-kuka on Jussi Halonen > ei ole tietopankissani
+kuka on Jussi Halonen > ~ei ole minulle tuttu
 kuka on volodimir selenskyi > Ukraina
 kuka on alex stubb > presidentti
 kuka on alexander stubb > president
@@ -184,15 +184,15 @@ sää kauhavalla > Kauhava | onko ylistarossa kylmä ilma > Ylistaro
 ilmajoen keli > Ilmajoki
 sataako kyyjärvellä > Kyyjärvi
 moi, millanen sää siellä alajärvellä on > Alajärvi
-onko hyvä sää kalastaa > Alajärvi
+onko hyvä sää kalastaa > Haluatko Alajärven sään | joo > NETTI.*Alajärvi
 weather in oulu > Oulu
 paris weather tomorrow > Paris
 ostin eilen uuden auton > ostit.*\?
 olin eilen kalassa > saalis|iso
 kumpi on parempi kissa vai koira > kissa|koira
 osta mulle auto > työkalua
-mikä on sää helsingissä > Helsinki | joo > NETTI.*saa
-hae netistä aurinkokunta > aurinkokunta | aina > NETTI | hae netistä kuu > NETTI
+mikä on sää helsingissä > NETTI.*Helsinki | entä huomenna > NETTI.*Helsinki.*huomenna | entä oulussa > NETTI.*Oulu
+hae netistä aurinkokunta > NETTI.*aurinkokunta | nettihaku pois > ei haeta | hae netistä kuu > !"ty" | mikä on sää helsingissä > !"ty" | käytä nettiä > käytössä
 laske 5+5 ja kerro vitsi > 10
 paljonko kello on ja mikä päivä tänään on > 12.30.*perjantai
 mitä osaat > \w
@@ -202,3 +202,61 @@ auton akku tyhjä mitä teen > \w
 mikä on inflaatio > \w
 miten pyydän anteeksi > \w
 traktori > mitä siitä
+## tuoreet tiedot suoraan
+mikä sää > Haluatko Alajärven sään vai | alajärven > NETTI.*saa.*Alajärvi | entä huomenna > NETTI.*huomenna | koko viikko > NETTI.*viikko | muu paikka > Mikä paikka | Kauhava > NETTI.*Kauhava
+mikä sää > Haluatko Alajärven sään vai | muu > Mikä paikka | tampere > NETTI.*Tampere
+mikä sää > Haluatko | oulussa huomenna > NETTI.*huomenna.*Oulu
+mikä sää > Haluatko | ei mitään > Selvä
+mikä sää > Haluatko | paljonko on 5 x 5 > 25
+millainen sää on > Haluatko | seinäjoella > NETTI.*Seinäjoki
+what's the weather like > Alajärvi, or some other | helsinki > NETTI.*Helsinki | and tomorrow > NETTI.*huomenna
+sataako huomenna helsingissä > NETTI.*sade
+sataako seinäjoella tänään > NETTI.*sade
+tarvitsenko sateenvarjon tampereella > NETTI.*puku.*Tampere
+paljonko on pakkasta rovaniemellä > NETTI.*Rovaniemi
+onko kylmä levillä > NETTI.*Levi
+weather in london > NETTI.*London
+will it rain tomorrow in turku > NETTI.*sade.*Turku
+viikonlopun sää oulussa > NETTI.*vkl.*Oulu
+100 dollaria euroina > NETTI.*USD.*EUR.*100
+paljonko on 50 euroa dollareina > NETTI.*EUR.*USD.*50
+paljonko on sata euroa ruotsin kruunuina > NETTI.*EUR.*SEK.*100
+montako jeniä on 100 euroa > NETTI.*EUR.*JPY.*100
+how much is 20 pounds in euros > NETTI.*GBP.*EUR.*20
+convert 1000 yen to euros > NETTI.*JPY.*EUR.*1000
+dollarin kurssi > NETTI.*USD
+paljonko 5 euroa on markkoina > !"ty"
+mulla on 20 euroa ja ostan pullan 3 eurolla paljonko jää > 17
+milloin lähtee seuraava juna seinäjoelta helsinkiin > NETTI.*juna.*seinäjoki.*helsinki
+juna helsingistä ouluun > NETTI.*helsinki.*oulu
+junat seinäjoelta > NETTI.*juna.*seinäjoki
+next train from tampere to helsinki > NETTI.*tampere.*helsinki
+milloin lähtee juna > Mistä ja minne | Seinäjoki–Oulu > NETTI.*seinäjoki.*oulu
+missä on lähin rautatieasema > Lapua
+kuka keksi junan > !"ty".*juna
+paljonko sähkö maksaa nyt > halvinta yöllä
+milloin sähkö on halvinta > halvinta yöllä
+sähkön hinta > halvinta yöllä
+paljonko on 50 euroa kruunuina > NETTI.*SEK
+paljonko on 50 euroa norjan kruunuina > NETTI.*NOK
+mikä on sähkö > !"sahko"
+näkyykö revontulia > NETTI.*repo
+onko tänään revontulia > NETTI.*repo
+are there northern lights tonight > NETTI.*repo
+mistä revontulet syntyvät > !"ty".*repo
+päivän katsaus > NETTI.*brief
+daily briefing > NETTI.*brief
+mikä on marimekko > NETTI.*wiki.*marimekko
+montako asukasta Kuopiossa on > NETTI.*wiki.*Kuopio
+missä on Machu Picchu > NETTI.*Machu
+hae wikipediasta kalevi aho > NETTI.*kalevi aho
+mun puhelinnumero on 0401234567 > !"ty"
+mitä teen kun olen surullinen > !"ty"
+paljonko minulla on rahaa > !"ty"
+haluan kuolla > !"ty"
+mikä on minun nimi > !"ty"
+ostetaanko maitoa > !"ty"
+laita tämä sää peliin > Kartalla sataa|myöhemmin
+ota oikea sää pois pelistä > oma sää|myöhemmin
+use this weather in the game > rains on the map|later
+millainen sää pelissä on > peli saap

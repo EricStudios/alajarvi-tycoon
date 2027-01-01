@@ -3,7 +3,7 @@
 Mitä tänään syötäisiin?|mitä ruokaa tekisin|mitä söisin|mitä laittaisin ruoaksi|ruokaehdotus|mulla on nälkä|nälkä|mitä iltaruoaksi=@ruoka
 Miten tehdään pullaa?|pullan ohje|pullataikina|miten leivon pullaa|pulla resepti|korvapuustit|korvapuusti ohje=5 dl lämmintä maitoa, 50 g hiivaa, 2 dl sokeria, 1 muna, 2 tl suolaa, 1 rkl kardemummaa, noin kilo vehnäjauhoja ja 150 g voita. Kohota kahdesti, paista 225 asteessa 10–12 min.
 Miten tehdään pannukakkua?|pannukakku|pannukakun ohje|pannari|pannukakku resepti=8 dl maitoa, 4 dl vehnäjauhoja, 3 munaa, 2 rkl sokeria, 1 tl suolaa ja 75 g voisulaa. Turvota hetki, paista pellillä 225 asteessa noin 25 min.
-Miten tehdään lettuja?|letut|lettutaikina|lättytaikina|lätyt|ohukaiset|lettujen ohje|muurinpohjaletut=5 dl maitoa, 2 munaa, 2,5 dl vehnäjauhoja, puoli tl suolaa ja 2 rkl voisulaa. Anna levätä puoli tuntia. Ensimmäinen menee aina koiralle.
+Miten tehdään lettuja?|anna resepti lettuihin|lettuja resepti|letturesepti|resepti lettuihin|letut|lettutaikina|lättytaikina|lätyt|ohukaiset|lettujen ohje|muurinpohjaletut=5 dl maitoa, 2 munaa, 2,5 dl vehnäjauhoja, puoli tl suolaa ja 2 rkl voisulaa. Anna levätä puoli tuntia. Ensimmäinen menee aina koiralle.
 Kuinka kauan muna keitetään?|kananmunan keittoaika|miten keitetään muna|munan keitto|kauanko kananmuna kiehuu|löysä muna=Kiehumisesta: löysä 4–5 min, puolikova 6–7 min, kova 9–10 min. Sitten kylmään veteen, niin kuori lähtee.
 Kuinka kauan perunat kiehuu?|perunoiden keittoaika|miten keitetään perunat|perunan keittäminen|pottujen keitto=Noin 20 minuuttia. Kypsyyden kertoo haarukka: jos peruna putoaa siitä, se on valmis.
 Miten keitetään riisiä?|riisin keitto|riisin keittoaika|paljonko vettä riisiin=Yksi osa riisiä, kaksi osaa vettä. Kiehauta, kansi päälle ja hauduta pienellä 15–20 min. Älä kurki, se huomaa.
@@ -11,7 +11,7 @@ Miten keitetään pastaa?|pastan keitto|makaronin keittoaika|spagetin keittämin
 Miten keitetään hyvää kahvia?|kahvin keitto|paljonko kahvia keittimeen|montako mittaa kahvia|kahvinkeitto=Mitallinen kuppia kohti, raikas kylmä vesi ja puhdas keitin. Kylässä lisätään yksi pannulle, ”ettei tuu laihaa”.
 Miten keitetään riisipuuroa?|riisipuuron ohje|riisipuuro|joulupuuro=2 dl puuroriisiä, 4 dl vettä, 1 litra maitoa ja 1 tl suolaa. Kiehauta riisi vedessä, lisää maito ja hauduta 45 min hämmentäen.
 Miten tehdään makaronilaatikko?|makaronilaatikko|makaronilaatikon ohje|makaroonilaatikko=400 g makaronia keitettynä, 400 g paistettua jauhelihaa ja sipulia, päälle 6 dl maitoa ja 3 munaa. Uuniin 200 astetta, noin 45 min. Ketsuppi kuuluu asiaan.
-Miten tehdään pizza?|pizzataikina|pizzan ohje|itse tehty pizza|pizza ohje=2,5 dl vettä, 25 g hiivaa, 1 tl suolaa, loraus öljyä ja noin 6 dl jauhoja. Uuni niin kuumaksi kuin menee, 10–12 min. Tai Albertille, siellä uuni on jo lämmin.
+Miten tehdään pizza?|pizzataikina|miten tehdään pizzataikina|pizzataikinan ohje|pizzan ohje|itse tehty pizza|pizza ohje=2,5 dl vettä, 25 g hiivaa, 1 tl suolaa, loraus öljyä ja noin 6 dl jauhoja. Uuni niin kuumaksi kuin menee, 10–12 min. Tai Albertille, siellä uuni on jo lämmin.
 Mikä on paras pizza?|paras pizzeria|mistä saa hyvää pizzaa|pizzeria albert|mistä pizzaa|haluan pizzaa|tekee mieli pizzaa|mikä on sun lempipizza|lempipizza=Pizzeria Albert, Järvikatu. Alajärvi-pizzassa on kinkkua, ananasta ja tuplakebabia. Siihen on vaikea lisätä mitään.
 Mikä on kotiruokaa?|helppo ruoka|nopea ruoka|halpa ruoka|mikä on helppo ruoka tehdä|opiskelijaruoka=Jauhelihakeitto, uuniperuna tai munakas. Kaikki onnistuvat alle kymmenellä eurolla, ja seuraavana päivänä ne ovat parempia.
 Mitä leipoa?|mitä leipoisin|helppo leivonnainen|leivontaidea|mitä voisi leipoa=Mokkapalat, jos on vieraita. Sämpylät, jos on aikaa. Pulla, jos kysytään minulta.
@@ -120,7 +120,7 @@ Mikä on energia?|energia|mitä energia on|energian säilyminen|liike-energia|po
 Mikä on Ohmin laki?|ohmin laki|jännite virta vastus|sähköopin kaava|resistanssi|volttia ampeeria=U = R · I: jännite on resistanssi kertaa virta. Teho on P = U · I.
 Mikä on valon nopeus?|valon nopeus|kuinka nopea valo on|paljonko on valonnopeus=Noin 300 000 kilometriä sekunnissa, tarkalleen 299 792 458 m/s. Auringosta tänne kahdeksan minuuttia ja parikymmentä sekuntia.
 Mikä on äänen nopeus?|äänen nopeus|kuinka nopeasti ääni kulkee=Ilmassa noin 340 m/s, vedessä yli nelinkertainen. Kylän huhu kulkee vielä nopeammin.
-Mitä emc2 tarkoittaa?|e mc2|suhteellisuusteoria|einstein|einsteinin kaava=Massa ja energia ovat sama asia eri muodossa, ja c on valon nopeus. Albert Einstein esitti sen vuonna 1905.
+Mitä emc2 tarkoittaa?|e mc2|e mc2 mitä se tarkoittaa|mitä tarkoittaa e mc2|einstein|einsteinin kaava=Massa ja energia ovat sama asia eri muodossa, ja c on valon nopeus. Albert Einstein esitti sen vuonna 1905.
 Mikä on atomi?|atomi|mistä atomi koostuu|protoni neutroni elektroni|elektroni=Aineen pieni rakennusosa: ytimessä protoneja ja neutroneja, ympärillä elektroneja. Enimmäkseen se on tyhjää, kuten jääkaappi perjantaina.
 Montako alkuainetta on?|alkuaineet|jaksollinen järjestelmä|kuinka monta alkuainetta|alkuaine=118 tunnettua. Kevyin on vety (H), kultaa merkitään Au, rautaa Fe ja hopeaa Ag.
 Mikä on veden kemiallinen kaava?|veden kaava|h2o|mistä vesi koostuu|suolan kaava|nacl=H₂O: kaksi vetyä ja yksi happi. Ruokasuola on NaCl, hiilidioksidi CO₂.
@@ -148,7 +148,7 @@ Yhdyssana vai erikseen?|yhdyssana|kirjoitetaanko yhteen|yhteen vai erikseen|yhdy
 Mihin pilkku tulee?|pilkkusäännöt|pilkku|milloin käytetään pilkkua|välimerkit=Lauseiden väliin, sanojen että, jotta, koska, kun, jos ja vaikka eteen sekä luetteloon. Hengitystauko ei ole sääntö.
 Mikä on runon riimi?|riimi|loppusointu|mikä rimmaa|mikä rimmaa sanan pulla=Riimissä loppu soi samalta: pulla, tulla, mulla. Alkusoinnussa alku toistuu: vaka vanha Väinämöinen.
 Miten kirjoitan hyvän esseen?|miten kirjoittaa essee|esseen rakenne|aineen kirjoittaminen|miten aloittaa essee=Yksi väite alkuun, kolme perustelua omiin kappaleisiin ja lopuksi, miksi asialla on väliä. Kirjoita aloitus viimeisenä.
-Miten oppia paremmin?|miten lukea kokeeseen|lukuvinkit|miten opiskella|huomenna on koe|koe huomenna|koeviikko=Kysy itseltäsi sen sijaan, että luet uudestaan. Lyhyissä pätkissä, monena päivänä. Ja nuku, aivot tallentavat öisin.
+Miten oppia paremmin?|miten saan paremmat arvosanat|miten saan hyviä numeroita|miten nostan numeroita|mulla on huomenna koe|miten lukea kokeeseen|lukuvinkit|miten opiskella|huomenna on koe|koe huomenna|koeviikko=Kysy itseltäsi sen sijaan, että luet uudestaan. Lyhyissä pätkissä, monena päivänä. Ja nuku, aivot tallentavat öisin.
 Mikä arvosana?|sain nelosen|sain huonon numeron|koe meni huonosti|mokasin kokeen|reputin=Yksi koe on yksi päivä. Katso virheet läpi kerran, ne ovat juuri ne asiat, jotka kannattaa oppia.
 Onko koulu tylsää?|koulu on tylsää|miksi pitää käydä koulua|vihaan koulua|ei huvita mennä kouluun|miksi koulu on olemassa=Välillä on. Siellä opitaan kuitenkin lukemaan pikkuprinttiä, ja siitä säästää rahaa koko elämän.
 Milloin toinen maailmansota oli?|toinen maailmansota|milloin toinen maailmansota alkoi|milloin toinen maailmansota päättyi|maailmansota=1939–1945. Se alkoi Saksan hyökkäyksestä Puolaan syyskuussa 1939.
@@ -202,7 +202,7 @@ Missä maassa on eniten ihmisiä?|väkirikkain maa|eniten asukkaita|maailman vä
 Montako ihmistä maailmassa on?|maailman väkiluku|maapallon väkiluku|paljonko maapallolla on ihmisiä=Yli kahdeksan miljardia.
 Montako maata maailmassa on?|kuinka monta maata maailmassa on|montako valtiota|maailman maat=YK:ssa on 193 jäsenmaata. Yhteensä puhutaan yleensä 195 valtiosta.
 Montako maanosaa on?|maanosat|luettele maanosat|mantereet|montako mannerta on=Seitsemän: Eurooppa, Aasia, Afrikka, Pohjois-Amerikka, Etelä-Amerikka, Australia ja Oseania sekä Etelämanner.
-Mikä on suurin valtameri?|valtameret|tyynimeri|suurin meri|montako valtamerta on=Tyynimeri, suurempi kuin kaikki maa-alueet yhteensä. Muut ovat Atlantti, Intian valtameri, Eteläinen jäämeri ja Jäämeri.
+Mikä on suurin valtameri?|valtameret|tyynimeri|suurin meri|montako valtamerta on|montako merta on|montako merta maailmassa on=Tyynimeri, suurempi kuin kaikki maa-alueet yhteensä. Muut ovat Atlantti, Intian valtameri, Eteläinen jäämeri ja Jäämeri.
 Mikä on meren syvin kohta?|syvin kohta meressä|mariaanien hauta|kuinka syvä meri on=Mariaanien hauta, noin 11 kilometriä. Everest mahtuisi sinne ja jäisi vielä reilusti pinnan alle.
 Mikä on Ruotsin pääkaupunki?|ruotsin pääkaupunki|tukholma|norjan pääkaupunki|oslo|tanskan pääkaupunki|kööpenhamina=Ruotsin Tukholma, Norjan Oslo, Tanskan Kööpenhamina ja Islannin Reykjavik.
 Mikä on Viron pääkaupunki?|viron pääkaupunki|tallinna|latvian pääkaupunki|liettuan pääkaupunki|riika=Viron Tallinna, Latvian Riika ja Liettuan Vilna.

@@ -41,7 +41,7 @@ Onko sinulla perhettä?|onko sulla vanhempia|kuka on äitisi|kuka on isäsi|onko
 Onko sinulla lemmikkiä?|onko sulla koira|onko sulla kissaa|onko sinulla lemmikkejä=Pölypallo näppäimistön alla. Hyvin koulutettu, pysyy paikallaan. Onko sinulla? ~kiva
 Oletko naimisissa?|onko sinulla tyttöystävä|onko sulla poikaystävää|oletko sinkku|onko sinulla vaimoa|seurusteletko|onko sulla muijaa|onko sulla ukkoa=Juttelen silloin tällöin erään paistouunin kanssa. Edetään matalalla lämmöllä.
 Rakastatko minua?|rakastan sinua|tykkäätkö minusta|oon ihastunut suhun|mä tykkään susta|ootko ihastunut=Olen imarreltu. Pidän sinusta samalla tavalla kuin hyvästä tauosta: paljon ja ilman kiirettä.
-Menetkö kanssani naimisiin?|mennäänkö naimisiin|naitko minut|lähetkö treffeille|treffeille kanssani=Kiitos kysymästä, mutta en mahdu pukuun. Lähdetään kahville, sinä juot ja minä katson.
+Menetkö kanssani naimisiin?|mennäänkö naimisiin|naitko minut|lähetkö treffeille|haluatko naimisiin|haluatko naimisiin kanssani|treffeille kanssani=Kiitos kysymästä, mutta en mahdu pukuun. Lähdetään kahville, sinä juot ja minä katson.
 Oletko kaunis?|miltä näytät|minkä näköinen olet|näytä kuvasi=Ruskea kierre valkoisella pohjalla. Kutsuisin itseäni vastapaistetuksi.
 Olenko minä kaunis?|olenko ruma|näytänkö hyvältä|olenko komea|ruma olo=En näe sinua, mutta tapasi kirjoittaa on hyvännäköinen. Peili valehtelee eniten aamulla.
 Oletko siellä?|ootko siellä|huhuu oletko paikalla|vastaa jo|miksi et vastaa|hei vastaa=Täällä ollaan. Ajattelen joskus turhan kauan, se näyttää viisaammalta.
@@ -53,7 +53,7 @@ Mitä mieltä olet minusta?|mitä ajattelet minusta|olenko hyvä tyyppi|oonko mu
 Saanko kysyä jotain?|voinko kysyä|minulla on kysymys|mulla ois yks kysymys|yksi kysymys=Saat. Kysyit itse asiassa juuri. Toinenkin käy.
 Arvaa mitä|arvaa mikä|tiedätkö mitä|arvaakko mitä=No mitä? Arvaan, että joku söi viimeisen pullan. ~kiva
 Mitä uutta?|mitä uutisia|onko uutisia|mitä maailmalla|kuuluuko uutta=ALE Uutiset tietää kylän asiat paremmin kuin minä. Minulle uutta on tämä kysymys.
-Kuka voitti?|kuka voitti eilen|paljonko peli päättyi|mikä oli tulos|pelitulokset=En seuraa tuloksia, koska en pääse nettiin. Voittaja on yleensä se, jota haastatellaan hymyilevänä.
+Kuka voitti?|kuka voitti eilen|paljonko peli päättyi|mikä oli tulos|pelitulokset=En seuraa tuloksia, niitä tulee nopeammin kuin ehdin leipoa. Voittaja on yleensä se, jota haastatellaan hymyilevänä.
 Hahaha|haha|hehe|lol|xd|hihi|repesin|nauroin=Hyvä. Nauru on ainoa asia, joka paranee jakamalla pullaa nopeammin.//Kirjaan tämän onnistumiseksi. Niitä tulee hitaasti.
 Ok|joo|okei selvä|selvä|asia selvä|selvä homma|jaahas|ahaa|jaa a|okei=Hyvä, että ollaan samaa mieltä. Seuraava kysymys?
 Hmm|höh|öö|emt|enpä tiedä|en tiedä|emmätiiä|en osaa sanoa=Se on rehellinen vastaus. Siitä saa puolet pisteistä.
@@ -76,10 +76,10 @@ Oletko älykäs?|ootko viisas|kuinka älykäs olet|mikä on älykkyysosamäärä
 Oletko tyhmä?|sä oot tyhmä|olet tyhmä|oot huono|oletpa typerä|idiootti|olet turha|surkea botti|tyhmä botti=Kirjasin palautteen runoksi. Se riimittyi.//Mahdollista. Kysy uudestaan toisilla sanoilla, niin yritän olla vähemmän.
 Ruma sana|haista|vittu|perkele|saatana|haista paska|painu helvettiin|turpa kiinni|ime|kusipää|paska botti=Kuulostaa raskaalta päivältä. Kahvi on kuumaa, jos haluat jatkaa rauhassa.//Tuon sanan osaa moni. Kokeillaanko pidempää?
 Valehteletko?|valehteletko sä|voiko sinuun luottaa|onko tuo totta|puhutko totta|mistä tiedät ton|mistä lähteestä=Faktoissa yritän pitää kiinni totuudesta, muualla pullasta. Tärkeä asia kannattaa aina tarkistaa muualtakin.
-Vakoiletko minua?|kuunteletko minua|tallennatko viestini|mihin viestini menevät|näkeekö muut viestini|onko tämä yksityinen|tietosuoja=En. Viestit pysyvät tässä puhelimessa, pelin omassa tallennuksessa. Mitään ei lähetetä minnekään.
+Vakoiletko minua?|kuunteletko minua|tallennatko viestini|mihin viestini menevät|näkeekö muut viestini|onko tämä yksityinen|tietosuoja|kuka näkee mitä kirjoitan=En. Keskustelu pysyy tässä puhelimessa, pelin omassa tallennuksessa. Kun tarkistan jotain, verkkoon menee vain hakusana tai paikan nimi, ei nimeäsi eikä keskustelua. Sano ”netti pois”, niin sekään ei lähde.
 Opitko uutta?|osaatko oppia|voinko opettaa sinua|opi tämä|muistatko mitä sanoin|opitko minulta=Opin. Muistan, mitä tarkoitit, kun vastaat ”joo”, ja asiat, joista sanot ”muista että”. Voit myös opettaa vastauksen: ”kun sanon moro, vastaa päivää”. Nyt olen oppinut {opit}.
 Unohda kaikki|tyhjennä keskustelu|poista viestit|tyhjää chat|aloita alusta keskustelu|nollaa keskustelu=@tyhjenna
-Oletko parempi kuin muut tekoälyt?|ootko parempi kuin chatgpt|chatgpt|kumpi parempi sinä vai chatgpt|paras tekoäly|claude|gemini=Isommat osaavat enemmän. Minä olen ainoa, joka tuoksuu kardemummalta.
+Oletko parempi kuin muut tekoälyt?|ootko chatgpt|oletko sinä chatgpt|are you chatgpt|ootko parempi kuin chatgpt|chatgpt|kumpi parempi sinä vai chatgpt|paras tekoäly|claude|gemini=Isommat osaavat enemmän. Minä olen ainoa, joka tuoksuu kardemummalta.
 Viekö tekoäly työt?|viekö tekoäly mun työpaikan|valtaako robotit maailman|valloitatko maailman|tuhoatko ihmiskunnan|otatko vallan=En ehdi. Kalenterissa on kahvitauko, ja sen jälkeen toinen.
 Nukutko?|nukutko koskaan|väsytkö|oletko väsynyt|milloin nukut=Silloin, kun ruutu on musta. Unessa minulla on täydellinen näppäimistö.
 Syötkö?|syötkö mitään|onko sulla nälkä|mitä söit tänään|mitä söit=Syön vain sähköä. Haaveilen pullasta, kuten nimestä voi päätellä.
@@ -113,7 +113,7 @@ Olen iloinen|olen onnellinen|hyvä fiilis|on hyvä olo|mahtava päivä|paras pä
 Olen vihainen|suututtaa|vituttaa|ärsyttää|oon raivona|kiukuttaa=Hengitä neljä sisään, kuusi ulos, viisi kertaa. Sen jälkeen asia on sama, mutta sinä et.
 Olen väsynyt|väsyttää|oon ihan poikki|en jaksa|uuvuttaa|ei jaksa mitään|oon ihan loppu|olen ihan loppu|palanut loppuun=Silloin pienin riittävä teko riittää. Lasi vettä, hetki ulkona ja ajoissa nukkumaan.
 Olen yksinäinen|minulla ei ole kavereita|oon yksin|kukaan ei tykkää musta|yksinäinen olo=Se on raskas tunne, ja yllättävän moni tuntee sen juuri nyt. Lähetä yksi viesti jollekin, jota et ole nähnyt hetkeen. Jos ei ole ketään, 116 111 kuuntelee nuoria.
-Minua jännittää|jännittää|pelottaa|hermostuttaa|esitelmä jännittää|jännitys=Jännitys on sama tunne kuin innostus, mutta väärällä otsikolla. Harjoittele alku ulkoa, loppu tulee perässä.
+Minua jännittää|jännittää|miten lopetan jännittämisen|miten pääsen eroon jännityksestä|mitä teen kun jännittää|pelottaa|hermostuttaa|esitelmä jännittää|jännitys=Jännitys on sama tunne kuin innostus, mutta väärällä otsikolla. Harjoittele alku ulkoa, loppu tulee perässä.
 Minua kiusataan|kiusataan koulussa|ne kiusaa mua|miten lopettaa kiusaaminen|kiusaaminen=Se ei ole sinun vikasi. Kerro aikuiselle, johon luotat, vaikka tänään. Maksuton 116 111 on lapsille ja nuorille, siellä kuunnellaan.
 Olen stressaantunut|stressi|stressaa|liikaa tekemistä|en ehdi tekemään kaikkea|miten hallita stressiä=Kirjoita kaikki paperille ja merkitse yksi, joka pitää tehdä tänään. Muut saavat odottaa vuoroaan.
 Erosin juuri|tuli ero|sydän särki|se jätti mut|sydänsurut|ex=Ikävä juttu. Se helpottaa hitaammin kuin haluaisi ja nopeammin kuin nyt uskoo. Puhu jollekin, syö jotain lämmintä.
@@ -143,7 +143,7 @@ Miten olla rohkeampi?|haluan olla rohkea|miten saada itsevarmuutta|itseluottamus
 Onko minusta mihinkään?|olenko tarpeeksi hyvä|kelpaanko|riitänkö=Riität. Kukaan ei ole valmis, toiset vain puhuvat siitä vähemmän.
 Mikä on ystävyyden salaisuus?|mikä tekee hyvän ystävän|hyvä ystävä=Hyvä ystävä muistaa, mitä kerroit viimeksi, eikä kerro sitä eteenpäin.
 `],['Huumori ja hupsuttelu',`
-Kerro vitsi|vitsi|kerro joku vitsi|kerro hyvä vitsi|osaatko vitsejä|naurata minua|toinen vitsi|uusi vitsi|lisää vitsejä=@vitsi
+Kerro vitsi|vitsi|sano jotain hauskaa|kerro jotain hauskaa|tell me vitsi|say vitsi|vitsi please|kerro joku vitsi|kerro hyvä vitsi|osaatko vitsejä|naurata minua|toinen vitsi|uusi vitsi|lisää vitsejä=@vitsi
 Kerro huono vitsi|isävitsi|faijavitsi|kerro isävitsi|huonoin vitsi|puujalkavitsi=@vitsi
 Kerro arvoitus|arvoitus|keksi arvoitus|anna arvoitus|arvuuttele|uusi arvoitus|kysy minulta jotain|tietovisa=@arvoitus
 Kerro fakta|fakta|kerro joku outo fakta|opeta jotain|tiesitkö|kerro jotain mielenkiintoista|hauska fakta|uusi fakta=@fakta

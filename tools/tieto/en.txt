@@ -289,7 +289,7 @@
 288|What is Ohm's law?=U = R · I: voltage is resistance times current. Power is P = U · I.
 289|What is the speed of light?|how fast is light=About 300,000 km per second, exactly 299,792,458 m/s. From the Sun to here it takes about eight minutes.
 290|What is the speed of sound?|how fast is sound=About 340 m/s in air, more than four times that in water. Village gossip is faster still.
-291|What does E = mc2 mean?|theory of relativity=Mass and energy are the same thing in different forms, and c is the speed of light. Albert Einstein presented it in 1905.
+291|What does Einstein's formula mean?|what does e mc2 mean|einsteins formula|theory of relativity=Mass and energy are the same thing in different forms, and c is the speed of light. Albert Einstein presented it in 1905.
 292|What is an atom?=A tiny building block of matter: protons and neutrons in the nucleus, electrons around. Mostly empty space.
 293|How many elements are there?|periodic table=118 known ones. The lightest is hydrogen (H), gold is Au, iron Fe and silver Ag.
 294|What is the chemical formula of water?|h2o=H₂O: two hydrogens and one oxygen. Table salt is NaCl, carbon dioxide CO₂.
