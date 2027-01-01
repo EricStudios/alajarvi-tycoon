@@ -1,8 +1,10 @@
 # Kokoaa pelistä oman nettisivun (GitHub Pages): python3 tools/build_web.py <kohdekansio>
 import re,shutil,sys,os,json,hashlib
+from niputa_kpt import niputa
 S=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));R=sys.argv[1];os.makedirs(R,exist_ok=True)
 for d in('audio','css','fonts','img','js'):shutil.rmtree(f'{R}/{d}',ignore_errors=True);shutil.copytree(f'{S}/{d}',f'{R}/{d}',ignore=shutil.ignore_patterns('__pycache__',*sys.argv[2:]))
-V=hashlib.md5(b''.join(open(f'{S}/{d}/{f}','rb').read() for d in('js','css') for f in sorted(os.listdir(f'{S}/{d}')))+open(f'{S}/index.html','rb').read()+open(f'{S}/tools/sw.js','rb').read()).hexdigest()[:8]
+niputa(R)
+V=hashlib.md5(b''.join(open(p,'rb').read() for d in('js','css') for p in sorted(f'{a}/{x}' for a,_,F in os.walk(f'{S}/{d}') for x in F if x.endswith(('.js','.css'))))+open(f'{S}/index.html','rb').read()+open(f'{S}/tools/sw.js','rb').read()).hexdigest()[:8]
 open(f'{R}/.nojekyll','w').close()
 h=open(f'{S}/index.html').read()
 head='''<meta name="description" content="Suomenkielinen idle tycoon -puhelinpeli Alajärven seudusta. Munkkikärrystä pääkaupungiksi.">
@@ -26,7 +28,7 @@ tun=lambda p:hashlib.sha256(open(f'{R}/{p}','rb').read()).hexdigest()[:8]
 kaikki=[os.path.relpath(f'{a}/{x}',R) for d in('audio','css','fonts','img','js') for a,_,F in os.walk(f'{R}/{d}') for x in F]
 ydin=[['',hashlib.sha256(h.encode()).hexdigest()[:8]]]+[[m,tun(m),'?v='+V] for m in re.findall(r'(?:src|href)="((?:js|css)/[^"?]+)\?v=',h)]
 yks=[p for p in sorted(kaikki) if p.startswith(('fonts/','audio/sfx/')) or p.startswith('img/') and p.count('/')==1 or p.endswith('.json')]
-ydin+=[[p,tun(p)] for p in yks];muut={p:tun(p) for p in sorted(kaikki) if p not in yks and p.startswith(('img/','audio/music/','audio/puhe/','audio/soitto/'))}
+ydin+=[[p,tun(p)] for p in yks];muut={p:tun(p) for p in sorted(kaikki) if p not in yks and p.startswith(('img/','audio/music/','audio/puhe/','audio/soitto/','js/kpt/'))}
 sw=open(f'{S}/tools/sw.js').read()
 for k,v in(('__V__',V),('__YDIN__',json.dumps(ydin,separators=(',',':'))),('__MUUT__',json.dumps(muut,separators=(',',':')))):assert sw.count(k)==1,k;sw=sw.replace(k,v)
 open(f'{R}/sw.js','w').write(sw);print('versio',V,'ydin',len(ydin),round(sum(os.path.getsize(f'{R}/{q[0]}') for q in ydin if q[0])/1e6,1),'MB, muut',len(muut))

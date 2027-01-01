@@ -1,5 +1,6 @@
 # Kokoaa artifact-version: lyhyet äänet paketteihin, muut sellaisinaan. python3 tools/build_artifact.py <kohde>
 import os,sys,json,shutil
+from niputa_kpt import niputa
 S=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));R=sys.argv[1];shutil.rmtree(R,ignore_errors=True)
 PK=[];X={}
 for d in('audio','css','fonts','img','js'):
@@ -9,7 +10,7 @@ for d in('audio','css','fonts','img','js'):
             p=os.path.join(r,f);u=os.path.relpath(p,S)
             if u.startswith(('audio/radio/p/','audio/puhe/','audio/soitto/','audio/ads/')) and f.endswith('.mp3'):PK.append(u);continue
             os.makedirs(os.path.dirname(f'{R}/{u}'),exist_ok=True);shutil.copy(p,f'{R}/{u}')
-os.makedirs(f'{R}/audio/pak');n=0;b=b''
+niputa(R);os.makedirs(f'{R}/audio/pak');n=0;b=b''
 def ulos():
     global n,b
     if b:open(f'{R}/audio/pak/{n}.mp3','wb').write(b);n+=1;b=b''

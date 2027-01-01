@@ -1,0 +1,68 @@
+# Täydennykset Pantheon-aineistoon: nimi|syntyi|kuoli|ammatti|maa. Kuolinpäivät heinäkuun 2025 jälkeen tarkistettu uutislähteistä (Yle, MTV, NPR, ABC, PBS, Time, Wikipedian vuosiluettelot)
+Irwin Goodman|1943-09-14|1991-01-14|SINGER|FI
+Spede Pasanen|1930-04-10|2001-09-07|COMEDIAN|FI
+Simo Salminen|1932-11-11|2015-09-02|ACTOR|FI
+Kalle Päätalo|1919-11-11|2000-11-20|WRITER|FI
+Topi Sorsakoski|1952-10-27|2011-08-13|SINGER|FI
+Andy McCoy|1962-10-11||MUSICIAN|FI
+Veikko Huovinen|1927-05-07|2009-10-04|WRITER|FI
+Tapani Kansa|1949-03-09|2025-03-25|SINGER|FI
+Pate Mustajärvi|1956-08-03|2025-12-26|SINGER|FI
+Olga Temonen|1978|2025-11-17|ACTOR|FI
+Eila Roine|1931|2025-12-08|ACTOR|FI
+Esa Saario|1931|2025-09-26|ACTOR|FI
+Seela Sella|1936-12-30|2026-09-28|ACTOR|FI
+Arvi Lind|1940-12-21|2026-06-07|JOURNALIST|FI
+Lenita Airisto|1937-01-01|2026-11-09|JOURNALIST|FI
+Antti Niemi|1983-08-29|2026-12-19|HOCKEY PLAYER|FI
+Jani Wickholm|1977|2026-06-23|SINGER|FI
+Esa Pulliainen|1957|2026-05-30|MUSICIAN|FI
+Tom Lehrer|1928-04-09|2025-07-26|MUSICIAN|US
+Loni Anderson|1945-08-05|2025-08-03|ACTOR|US
+Jim Lovell|1928-03-25|2025-08-07|ASTRONAUT|US
+Terence Stamp|1938-07-22|2025-08-17|ACTOR|GB
+Giorgio Armani|1934-07-11|2025-09-04|FASHION DESIGNER|IT
+Charlie Kirk|1993-10-14|2025-09-10|SOCIAL ACTIVIST|US
+Robert Redford|1936-08-18|2025-09-16|ACTOR|US
+Claudia Cardinale|1938-04-15|2025-09-23|ACTOR|TN
+Jane Goodall|1934-04-03|2025-10-01|BIOLOGIST|GB
+Diane Keaton|1946-01-05|2025-10-11|ACTOR|US
+D'Angelo|1974-02-11|2025-10-14|SINGER|US
+Ace Frehley|1951-04-27|2025-10-16|MUSICIAN|US
+Chen-Ning Yang|1922-10-01|2025-10-18|PHYSICIST|CN
+June Lockhart|1925-06-25|2025-10-23|ACTOR|US
+Dick Cheney|1941-01-30|2025-11-03|POLITICIAN|US
+James Watson|1928-04-06|2025-11-06|BIOLOGIST|US
+Jimmy Cliff|1944-07-30|2025-11-24|SINGER|JM
+Tom Stoppard|1937-07-03|2025-11-29|WRITER|GB
+Frank Gehry|1929-02-28|2025-12-05|ARCHITECT|CA
+Rob Reiner|1947-03-06|2025-12-14|FILM DIRECTOR|US
+Brigitte Bardot|1934-09-28|2025-12-28|ACTOR|FR
+Bob Weir|1947-10-16|2026-01-10|MUSICIAN|US
+Valentino Garavani|1932-05-11|2026-01-19|FASHION DESIGNER|IT
+Catherine O'Hara|1954-03-04|2026-01-30|ACTOR|CA
+James Van Der Beek|1977-03-08|2026-02-11|ACTOR|US
+Robert Duvall|1931-01-05|2026-02-16|ACTOR|US
+Jesse Jackson|1941-10-08|2026-02-17|SOCIAL ACTIVIST|US
+Eric Dane|1972-11-09|2026-02-19|ACTOR|US
+Neil Sedaka|1939-03-13|2026-02-27|SINGER|US
+Ali Khamenei|1939-04-19|2026-02-28|POLITICIAN|IR
+Chuck Norris|1940-03-10|2026-03-19|ACTOR|US
+Lionel Jospin|1937-07-12|2026-03-22|POLITICIAN|FR
+Ted Turner|1938-11-19|2026-05-06|BUSINESSPERSON|US
+Alan Greenspan|1926-03-06|2026-06-22|ECONOMIST|US
+Clive Davis|1932-04-04|2026-06-22|PRODUCER|US
+Bonnie Tyler|1951-06-08|2026-07-08|SINGER|GB
+Dolly Parton|1946-01-19|2026-08-25|SINGER|US
+Tim Curry|1946-04-19|2026-08-25|ACTOR|GB
+Ratko Mladić|1942-03-12|2026-08-27|MILITARY PERSONNEL|BA
+Harald V of Norway|1937-02-21|2026-08-28|NOBLEMAN|NO
+Patrick Stewart|1940-07-13|2026-10-28|ACTOR|GB
+Michael Caine|1933-03-14|2026-12-01|ACTOR|GB
+Warren Buffett|1930-08-30|2026-12-01|BUSINESSPERSON|US
+Paul Martin|1938-08-28|2026-12-13|POLITICIAN|CA
+Clint Eastwood|1930-05-31|2026-12-22|ACTOR|US
+Bernadette Chirac|1933-05-18|2026-06-17|COMPANION|FR
+# Suomenkieliset nimet: englanniksi>suomeksi (+ muut nimet)
+@nimet
+Muhammad>Muhammed+profeetta muhammed;Gautama Buddha>Buddha+siddhartha gautama;Genghis Khan>Tšingis-kaani+tshingis khan+dzingis kaani;Cleopatra>Kleopatra;Mahatma Gandhi>Mahatma Gandhi+gandhi;Mary, mother of Jesus>Neitsyt Maria+jeesuksen aiti;Ludwig van Beethoven>Ludwig van Beethoven+beethoven;Leonardo da Vinci>Leonardo da Vinci+da vinci;Aristotle>Aristoteles;Plato>Platon;Alexander the Great>Aleksanteri Suuri;Saint Peter>Apostoli Pietari;Homer>Homeros;Napoleon>Napoleon Bonaparte+napoleon;Christopher Columbus>Kristoffer Kolumbus+kolumbus;Socrates>Sokrates;Jesus>Jeesus+jeesus nasaretilainen+jesus;Nicolaus Copernicus>Nikolaus Kopernikus;Julius Caesar>Julius Caesar+caesar;Confucius>Kungfutse+konfutse;Archimedes>Arkhimedes;Moses>Mooses;Fyodor Dostoevsky>Fjodor Dostojevski;Mother Teresa>Äiti Teresa;Martin Luther>Martti Luther+martin luther;Ferdinand Magellan>Fernão de Magalhães+magellan;Martin Luther King Jr.>Martin Luther King;Joseph Stalin>Josif Stalin+stalin;Charles, Prince of Wales>Charles III+kuningas charles+prinssi charles;Mustafa Kemal Atatürk>Kemal Atatürk+ataturk;Joan of Arc>Jeanne d'Arc+orleansin neitsyt;Raphael>Rafael;George VI>Yrjö VI;Franz Joseph I of Austria>Frans Joosef I;Vladimir Lenin>Vladimir Lenin+lenin;Carl Linnaeus>Carl von Linné+linne;Hans Christian Andersen>H. C. Andersen;Charlemagne>Kaarle Suuri;Leo Tolstoy>Leo Tolstoi+tolstoi;Elizabeth II>Elisabet II+kuningatar elisabet+queen elizabeth;Elizabeth I of England>Elisabet I;Henry VIII of England>Henrik VIII;Louis XIV of France>Ludvig XIV+aurinkokuningas;Louis XVI of France>Ludvig XVI;Empress Elisabeth of Austria>Keisarinna Elisabet+sisi;Pyotr Ilyich Tchaikovsky>Pjotr Tšaikovski+tsaikovski;Edward VIII>Edvard VIII;Constantine the Great>Konstantinus Suuri;Mao Zedong>Mao Zedong+mao;Wilhelm II, German Emperor>Vilhelm II;Nicholas II of Russia>Nikolai II;Mikhail Gorbachev>Mihail Gorbatšov+gorbatsov;Maria Theresa>Maria Teresia;Yuri Gagarin>Juri Gagarin+gagarin;Dmitri Mendeleev>Dmitri Mendelejev;Peter the Great>Pietari Suuri;Margrethe II of Denmark>Margareeta II;Anton Chekhov>Anton Tšehov;Catherine the Great>Katariina Suuri+katariina ii;Queen Victoria>Kuningatar Viktoria+viktoria;Chiang Kai-shek>Tšiang Kai-šek;Leon Trotsky>Lev Trotski+trotski;Frederick the Great>Fredrik Suuri;Boris Yeltsin>Boris Jeltsin+jeltsin;Ivan the Terrible>Iivana Julma;Nikita Khrushchev>Nikita Hruštšov+hrustsov;Leonid Brezhnev>Leonid Brežnev+breznev;Juan Carlos I of Spain>Juan Carlos I;Carl XVI Gustaf of Sweden>Kaarle XVI Kustaa+kuningas kaarle kustaa+ruotsin kuningas;Gustavus Adolphus of Sweden>Kustaa II Aadolf+kustaa aadolf;Christina, Queen of Sweden>Kuningatar Kristiina;Recep Tayyip Erdoğan>Recep Tayyip Erdoğan+erdogan;Harald V of Norway>Harald V+norjan kuningas harald;Alexander Pushkin>Aleksandr Puškin+puskin;Nikolai Gogol>Nikolai Gogol;Dmitri Shostakovich>Dmitri Šostakovitš;Igor Stravinsky>Igor Stravinski;Sergei Rachmaninoff>Sergei Rahmaninov;Vladimir Putin>Vladimir Putin+putin;Volodymyr Zelenskyy>Volodymyr Zelenskyi+zelenski+zelenskyi+selenskyi;14th Dalai Lama>Dalai-lama;Grigori Rasputin>Grigori Rasputin;Josip Broz Tito>Josip Broz Tito+tito;Anne Frank>Anne Frank;John Lennon>John Lennon;Saint Nicholas>Pyhä Nikolaus;Mary Magdalene>Maria Magdalena;Judas Iscariot>Juudas Iskariot;Pontius Pilate>Pontius Pilatus;John the Baptist>Johannes Kastaja;Paul the Apostle>Paavali;Abraham>Abraham;Adam>Aatami;Alexander II of Russia>Aleksanteri II;Alexander I of Russia>Aleksanteri I;Alexander III of Russia>Aleksanteri III;Gustav I of Sweden>Kustaa Vaasa;Gustav III of Sweden>Kustaa III;Charles XII of Sweden>Kaarle XII;Charles XIV John of Sweden>Kaarle XIV Juhana+bernadotte;Haakon VII of Norway>Haakon VII;Diana, Princess of Wales>Prinsessa Diana+diana;William, Prince of Wales>Prinssi William;Prince Philip, Duke of Edinburgh>Prinssi Philip;Carl Gustaf Emil Mannerheim>C. G. E. Mannerheim+mannerheim+marsalkka mannerheim;Kaarlo Juho Ståhlberg>K. J. Ståhlberg+stahlberg;Juho Kusti Paasikivi>J. K. Paasikivi+paasikivi;Pehr Evind Svinhufvud>P. E. Svinhufvud+svinhufvud+ukko-pekka;Johan Ludvig Runeberg>J. L. Runeberg+runeberg;Frans Eemil Sillanpää>F. E. Sillanpää+sillanpaa;Artturi Ilmari Virtanen>A. I. Virtanen;Johan Vilhelm Snellman>J. V. Snellman+snellman;Lauri Törni>Lauri Törni+larry thorne;Ivan Pavlov>Ivan Pavlov;Aleksandr Solzhenitsyn>Aleksandr Solženitsyn;Garry Kasparov>Garri Kasparov;Osama bin Laden>Osama bin Laden+bin laden;Muammar Gaddafi>Muammar Gaddafi+gaddafi;Kim Jong-un>Kim Jong-un;Ronaldo>Ronaldo;Cristiano Ronaldo>Cristiano Ronaldo+cr7+ronaldo;Lionel Messi>Lionel Messi+messi;The Notorious B.I.G.>The Notorious B.I.G.+biggie;Lady Gaga>Lady Gaga;PewDiePie>PewDiePie;MrBeast>MrBeast+mr beast;Markus Persson>Markus Persson+notch;Pope Francis>Paavi Franciscus+franciscus;Pope Benedict XVI>Paavi Benedictus XVI;Pope John Paul II>Paavi Johannes Paavali II;Pope John Paul I>Paavi Johannes Paavali I;Pope Leo XIV>Paavi Leo XIV+nykyinen paavi;Pope John XXIII>Paavi Johannes XXIII;Pope Paul VI>Paavi Paavali VI;Archduke Franz Ferdinand of Austria>Frans Ferdinand+franz ferdinand;Attila>Attila+attila hunni;Leif Erikson>Leif Eriksson;Erik the Red>Erik Punainen;Harald Bluetooth>Harald Sinihammas;William the Conqueror>Vilhelm Valloittaja;Richard I of England>Rikhard Leijonamieli;Tutankhamun>Tutankhamon;Ramesses II>Ramses II;Nefertiti>Nefertiti;Hippocrates>Hippokrates;Pythagoras>Pythagoras;Euclid>Eukleides;Herodotus>Herodotos;Sophocles>Sofokles;Nero>Nero;Jack the Ripper>Viiltäjä-Jack;Johannes Gutenberg>Johannes Gutenberg;Steve Jobs>Steve Jobs;Donald Trump>Donald Trump+trump;Barack Obama>Barack Obama+obama;Joe Biden>Joe Biden+biden;Adolf Hitler>Adolf Hitler+hitler;Albert Einstein>Albert Einstein+einstein;Michael Jackson>Michael Jackson;Elvis Presley>Elvis Presley+elvis;Marie Curie>Marie Curie+curie

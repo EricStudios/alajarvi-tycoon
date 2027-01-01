@@ -1,0 +1,7 @@
+// Taivutuksen poikkeukset: ne yleiset sanat, jotka js/kpt/kielioppi.js taivuttaa väärin. Vertailu UniMorphin suomen aineistoon (CC BY-SA 3.0).
+// node tools/make_kptpoik.js <nom.json> <verbit.json> <ulos.json>
+const fs=require('fs');require(__dirname+'/../js/kpt/kielioppi.js');const T=globalThis.KTAI,[, ,N,V,O]=process.argv;
+const yht=(w,z)=>{let i=0;while(i<w.length&&i<z.length&&w[i]===z[i])i++;return i},pak=(w,L)=>{const k=Math.min(...L.filter(Boolean).map(z=>yht(w,z)));return w+(w.length-k)+L.map(z=>z.slice(k)).join(',')};
+const n=[];for(const[w,,q]of JSON.parse(fs.readFileSync(N))){if(!q.gen||!q.part||!q.illat)continue;if(['gen','part','iness','illat'].every(c=>q[c].includes(T.sija(w,c))))continue;const h=q.gen[0].slice(0,-1),il=q.illat[0];const v=/seen$/.test(il)&&/(.)\1$/.test(h)?il.slice(0,-4):/[aeiouyäö]h[aeiouyäö]n$/.test(il)&&il.slice(0,-3)===h?il.slice(0,-3):il.slice(0,-2);n.push(pak(w,[h,v,q.part[0]]))}
+const v=[];for(const[w,,q]of JSON.parse(fs.readFileSync(V))){const r=T.verbi(w),g=[q[0][0].slice(0,-1),q[1][0],q[2][0].slice(0,-1),(q[3][0]||'en '+(r?r[3]:'')).replace(/^en /,'')];if(r&&[0,1,2].every(i=>q[i].map(z=>i===1?z:z.slice(0,-1)).includes(r[i]))&&(!q[3].length||q[3].includes('en '+r[3])))continue;if(g.some(z=>!z||/[^a-zåäö]/.test(z)))continue;v.push(pak(w,g))}
+fs.writeFileSync(O,JSON.stringify({px:n.join(' '),vx:v.join(' ')}));console.log('nominit',n.length,'verbit',v.length,n.slice(0,12).join(' '),v.slice(0,8).join(' '),n.join(' ').length+v.join(' ').length,'merkkiä');

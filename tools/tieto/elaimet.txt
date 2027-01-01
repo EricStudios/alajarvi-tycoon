@@ -1,0 +1,60 @@
+# eläin|englanniksi|paino kg|nopeus km/h|elinikä v|mitä syö|eats. Tavallisia enimmäis- tai keskilukuja
+hirvi|moose|500|55|20|pajua, mäntyä ja vesikasveja|willow, pine and water plants
+poro|reindeer|150|60|15|jäkälää ja ruohoa|lichen and grass
+karhu|bear|200|50|25|marjoja, muurahaisia ja raatoja|berries, ants and carcasses
+susi|wolf|45|60|10|hirviä ja peuroja|moose and deer
+ilves|lynx|25|70|15|jäniksiä ja peuroja|hares and deer
+ahma|wolverine|20|48|12|raatoja ja poroja|carcasses and reindeer
+kettu|fox|7|50|6|myyriä, marjoja ja lintuja|voles, berries and birds
+supikoira|raccoon dog|8|25|6|melkein mitä vain|almost anything
+jänis|hare|4|70|8|ruohoa ja oksia|grass and twigs
+orava|squirrel|0.3|25|7|siemeniä ja sieniä|seeds and mushrooms
+siili|hedgehog|1|6|6|matoja ja hyönteisiä|worms and insects
+majava|beaver|25|8|15|kuorta ja oksia|bark and branches
+saimaannorppa|Saimaa ringed seal|90|20|30|pikkukalaa|small fish
+norppa|ringed seal|90|20|30|kalaa|fish
+kyy|adder|0.15|5|15|myyriä ja sammakoita|voles and frogs
+kotka|eagle|5|120|25|kaloja ja lintuja|fish and birds
+merikotka|white-tailed eagle|6|120|25|kaloja ja vesilintuja|fish and water birds
+muuttohaukka|peregrine falcon|1|390|15|lintuja|birds
+huuhkaja|eagle owl|3|70|20|myyriä ja lintuja|voles and birds
+joutsen|swan|10|70|20|vesikasveja|water plants
+varis|crow|0.5|50|15|kaikkea|everything
+koira|dog|30|45|12|lihaa ja koiranruokaa|meat and dog food
+kissa|cat|4.5|48|15|lihaa|meat
+hevonen|horse|500|70|28|heinää ja kauraa|hay and oats
+lehmä|cow|650|40|20|heinää ja säilörehua|hay and silage
+sika|pig|200|17|17|viljaa ja melkein kaikkea|grain and almost everything
+lammas|sheep|80|40|12|ruohoa|grass
+kana|chicken|2.5|14|8|jyviä ja matoja|grain and worms
+kani|rabbit|2|45|9|heinää ja vihreää|hay and greens
+hamsteri|hamster|0.1|8|3|siemeniä|seeds
+norsu|elephant|6000|40|65|ruohoa, lehtiä ja hedelmiä|grass, leaves and fruit
+kirahvi|giraffe|1200|60|25|akaasian lehtiä|acacia leaves
+leijona|lion|190|80|14|seeproja ja antilooppeja|zebras and antelopes
+tiikeri|tiger|220|65|15|peuroja ja villisikoja|deer and wild boar
+gepardi|cheetah|55|110|12|gaselleja|gazelles
+virtahepo|hippopotamus|1500|30|45|ruohoa yöllä|grass at night
+sarvikuono|rhinoceros|2000|50|40|ruohoa ja lehtiä|grass and leaves
+krokotiili|crocodile|500|35|70|kaloja ja nisäkkäitä|fish and mammals
+gorilla|gorilla|160|40|40|lehtiä ja varsia|leaves and stems
+simpanssi|chimpanzee|50|40|45|hedelmiä ja termiittejä|fruit and termites
+kenguru|kangaroo|85|65|20|ruohoa|grass
+koala|koala|10|30|15|eukalyptusta|eucalyptus
+jättiläispanda|giant panda|110|32|20|bambua|bamboo
+jääkarhu|polar bear|450|40|25|hylkeitä|seals
+pingviini|penguin|30|36|20|kalaa ja krilliä|fish and krill
+strutsi|ostrich|120|70|45|kasveja ja hyönteisiä|plants and insects
+sinivalas|blue whale|150000|50|85|krilliä|krill
+miekkavalas|orca|5000|56|60|kalaa ja hylkeitä|fish and seals
+delfiini|dolphin|200|37|45|kalaa|fish
+valkohai|great white shark|1000|56|70|hylkeitä ja kalaa|seals and fish
+jättiläiskilpikonna|giant tortoise|250|0.3|150|ruohoa|grass
+kotihiiri|mouse|0.02|13|2|jyviä|grain
+rotta|rat|0.35|13|3|kaikkea|everything
+etana|snail|0.02|0.05|3|lehtiä|leaves
+hauki|pike|5|25|15|kalaa|fish
+ahven|perch|0.3|10|12|hyönteisiä ja kalaa|insects and fish
+muikku|vendace|0.03|5|6|planktonia|plankton
+lohi|salmon|10|40|8|kalaa ja äyriäisiä|fish and crustaceans
+ihminen|human|75|44|82|pullaa ja kahvia|buns and coffee

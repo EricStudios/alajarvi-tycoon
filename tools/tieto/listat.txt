@@ -1,0 +1,287 @@
+# Viranhaltijat: laji|nimi|alku|loppu
+@virat
+suomen presidentti|president of Finland|K. J. Ståhlberg,1919-07-25,1925-03-01;Lauri Kristian Relander,1925-03-01,1931-03-01;P. E. Svinhufvud,1931-03-01,1937-03-01;Kyösti Kallio,1937-03-01,1940-12-19;Risto Ryti,1940-12-19,1944-08-01;C. G. E. Mannerheim,1944-08-04,1946-03-04;J. K. Paasikivi,1946-03-11,1956-03-01;Urho Kekkonen,1956-03-01,1982-01-27;Mauno Koivisto,1982-01-27,1994-03-01;Martti Ahtisaari,1994-03-01,2000-03-01;Tarja Halonen,2000-03-01,2012-03-01;Sauli Niinistö,2012-03-01,2024-03-01;Alexander Stubb,2024-03-01,
+suomen pääministeri|prime minister of Finland|Kalevi Sorsa,1982-02-19,1987-04-30;Harri Holkeri,1987-04-30,1991-04-26;Esko Aho,1991-04-26,1995-04-13;Paavo Lipponen,1995-04-13,2003-04-17;Anneli Jäätteenmäki,2003-04-17,2003-06-24;Matti Vanhanen,2003-06-24,2010-06-22;Mari Kiviniemi,2010-06-22,2011-06-22;Jyrki Katainen,2011-06-22,2014-06-24;Alexander Stubb,2014-06-24,2015-05-29;Juha Sipilä,2015-05-29,2019-06-06;Antti Rinne,2019-06-06,2019-12-10;Sanna Marin,2019-12-10,2023-06-20;Petteri Orpo,2023-06-20,
+yhdysvaltain presidentti|president of the United States|George Washington,1789-04-30,1797-03-04;John Adams,1797-03-04,1801-03-04;Thomas Jefferson,1801-03-04,1809-03-04;James Madison,1809-03-04,1817-03-04;James Monroe,1817-03-04,1825-03-04;John Quincy Adams,1825-03-04,1829-03-04;Andrew Jackson,1829-03-04,1837-03-04;Martin Van Buren,1837-03-04,1841-03-04;William Henry Harrison,1841-03-04,1841-04-04;John Tyler,1841-04-04,1845-03-04;James K. Polk,1845-03-04,1849-03-04;Zachary Taylor,1849-03-04,1850-07-09;Millard Fillmore,1850-07-09,1853-03-04;Franklin Pierce,1853-03-04,1857-03-04;James Buchanan,1857-03-04,1861-03-04;Abraham Lincoln,1861-03-04,1865-04-15;Andrew Johnson,1865-04-15,1869-03-04;Ulysses S. Grant,1869-03-04,1877-03-04;Rutherford B. Hayes,1877-03-04,1881-03-04;James A. Garfield,1881-03-04,1881-09-19;Chester A. Arthur,1881-09-19,1885-03-04;Grover Cleveland,1885-03-04,1889-03-04;Benjamin Harrison,1889-03-04,1893-03-04;Grover Cleveland,1893-03-04,1897-03-04;William McKinley,1897-03-04,1901-09-14;Theodore Roosevelt,1901-09-14,1909-03-04;William Howard Taft,1909-03-04,1913-03-04;Woodrow Wilson,1913-03-04,1921-03-04;Warren G. Harding,1921-03-04,1923-08-02;Calvin Coolidge,1923-08-02,1929-03-04;Herbert Hoover,1929-03-04,1933-03-04;Franklin D. Roosevelt,1933-03-04,1945-04-12;Harry S. Truman,1945-04-12,1953-01-20;Dwight D. Eisenhower,1953-01-20,1961-01-20;John F. Kennedy,1961-01-20,1963-11-22;Lyndon B. Johnson,1963-11-22,1969-01-20;Richard Nixon,1969-01-20,1974-08-09;Gerald Ford,1974-08-09,1977-01-20;Jimmy Carter,1977-01-20,1981-01-20;Ronald Reagan,1981-01-20,1989-01-20;George H. W. Bush,1989-01-20,1993-01-20;Bill Clinton,1993-01-20,2001-01-20;George W. Bush,2001-01-20,2009-01-20;Barack Obama,2009-01-20,2017-01-20;Donald Trump,2017-01-20,2021-01-20;Joe Biden,2021-01-20,2025-01-20;Donald Trump,2025-01-20,
+ruotsin kuningas|king of Sweden|Kustaa Vaasa,1523-06-06,1560-09-29;Eerik XIV,1560-09-29,1568-09-30;Juhana III,1568-09-30,1592-11-17;Sigismund,1592-11-17,1599-07-24;Kaarle IX,1604-03-22,1611-10-30;Kustaa II Aadolf,1611-10-30,1632-11-06;Kristiina,1632-11-06,1654-06-06;Kaarle X Kustaa,1654-06-06,1660-02-13;Kaarle XI,1660-02-13,1697-04-05;Kaarle XII,1697-04-05,1718-11-30;Ulriika Eleonoora,1718-12-05,1720-02-29;Fredrik I,1720-03-24,1751-03-25;Aadolf Fredrik,1751-03-25,1771-02-12;Kustaa III,1771-02-12,1792-03-29;Kustaa IV Aadolf,1792-03-29,1809-03-29;Kaarle XIII,1809-06-06,1818-02-05;Kaarle XIV Juhana,1818-02-05,1844-03-08;Oskar I,1844-03-08,1859-07-08;Kaarle XV,1859-07-08,1872-09-18;Oskar II,1872-09-18,1907-12-08;Kustaa V,1907-12-08,1950-10-29;Kustaa VI Aadolf,1950-10-29,1973-09-15;Kaarle XVI Kustaa,1973-09-15,
+norjan kuningas|king of Norway|Haakon VII,1905-11-18,1957-09-21;Olavi V,1957-09-21,1991-01-17;Harald V,1991-01-17,2026-08-28;Haakon VIII,2026-08-28,
+britannian hallitsija|monarch of the United Kingdom|Yrjö III,1760-10-25,1820-01-29;Yrjö IV,1820-01-29,1830-06-26;Vilhelm IV,1830-06-26,1837-06-20;Viktoria,1837-06-20,1901-01-22;Edvard VII,1901-01-22,1910-05-06;Yrjö V,1910-05-06,1936-01-20;Edvard VIII,1936-01-20,1936-12-11;Yrjö VI,1936-12-11,1952-02-06;Elisabet II,1952-02-06,2022-09-08;Charles III,2022-09-08,
+britannian pääministeri|prime minister of the United Kingdom|Winston Churchill,1940-05-10,1945-07-26;Clement Attlee,1945-07-26,1951-10-26;Winston Churchill,1951-10-26,1955-04-05;Anthony Eden,1955-04-06,1957-01-09;Harold Macmillan,1957-01-10,1963-10-18;Alec Douglas-Home,1963-10-19,1964-10-16;Harold Wilson,1964-10-16,1970-06-19;Edward Heath,1970-06-19,1974-03-04;Harold Wilson,1974-03-04,1976-04-05;James Callaghan,1976-04-05,1979-05-04;Margaret Thatcher,1979-05-04,1990-11-28;John Major,1990-11-28,1997-05-02;Tony Blair,1997-05-02,2007-06-27;Gordon Brown,2007-06-27,2010-05-11;David Cameron,2010-05-11,2016-07-13;Theresa May,2016-07-13,2019-07-24;Boris Johnson,2019-07-24,2022-09-06;Liz Truss,2022-09-06,2022-10-25;Rishi Sunak,2022-10-25,2024-07-05;Keir Starmer,2024-07-05,2026-07-20;Andy Burnham,2026-07-20,
+saksan liittokansleri|chancellor of Germany|Konrad Adenauer,1949-09-15,1963-10-16;Ludwig Erhard,1963-10-16,1966-12-01;Kurt Georg Kiesinger,1966-12-01,1969-10-21;Willy Brandt,1969-10-21,1974-05-07;Helmut Schmidt,1974-05-16,1982-10-01;Helmut Kohl,1982-10-01,1998-10-27;Gerhard Schröder,1998-10-27,2005-11-22;Angela Merkel,2005-11-22,2021-12-08;Olaf Scholz,2021-12-08,2025-05-06;Friedrich Merz,2025-05-06,
+ranskan presidentti|president of France|Charles de Gaulle,1959-01-08,1969-04-28;Georges Pompidou,1969-06-20,1974-04-02;Valéry Giscard d'Estaing,1974-05-27,1981-05-21;François Mitterrand,1981-05-21,1995-05-17;Jacques Chirac,1995-05-17,2007-05-16;Nicolas Sarkozy,2007-05-16,2012-05-15;François Hollande,2012-05-15,2017-05-14;Emmanuel Macron,2017-05-14,
+neuvostoliiton johtaja|leader of the Soviet Union|Vladimir Lenin,1917-11-08,1924-01-21;Josif Stalin,1924-01-21,1953-03-05;Nikita Hruštšov,1953-09-14,1964-10-14;Leonid Brežnev,1964-10-14,1982-11-10;Juri Andropov,1982-11-12,1984-02-09;Konstantin Tšernenko,1984-02-13,1985-03-10;Mihail Gorbatšov,1985-03-11,1991-12-25
+venäjän presidentti|president of Russia|Boris Jeltsin,1991-07-10,1999-12-31;Vladimir Putin,2000-05-07,2008-05-07;Dmitri Medvedev,2008-05-07,2012-05-07;Vladimir Putin,2012-05-07,
+paavi|pope|Pius IX,1846-06-16,1878-02-07;Leo XIII,1878-02-20,1903-07-20;Pius X,1903-08-04,1914-08-20;Benedictus XV,1914-09-03,1922-01-22;Pius XI,1922-02-06,1939-02-10;Pius XII,1939-03-02,1958-10-09;Johannes XXIII,1958-10-28,1963-06-03;Paavali VI,1963-06-21,1978-08-06;Johannes Paavali I,1978-08-26,1978-09-28;Johannes Paavali II,1978-10-16,2005-04-02;Benedictus XVI,2005-04-19,2013-02-28;Franciscus,2013-03-13,2025-04-21;Leo XIV,2025-05-08,
+yk:n pääsihteeri|UN secretary-general|Trygve Lie,1946-02-02,1952-11-10;Dag Hammarskjöld,1953-04-10,1961-09-18;U Thant,1961-11-03,1971-12-31;Kurt Waldheim,1972-01-01,1981-12-31;Javier Pérez de Cuéllar,1982-01-01,1991-12-31;Boutros Boutros-Ghali,1992-01-01,1996-12-31;Kofi Annan,1997-01-01,2006-12-31;Ban Ki-moon,2007-01-01,2016-12-31;António Guterres,2017-01-01,2026-12-31;Catherine Pollard (vt.),2027-01-01,
+@voittajat
+jalkapallon maailmanmestari|football world champion|jalkapallon mm,jalkapallon maailmanmestaruus,futiksen mm,world cup|1930:Uruguay;1934:Italia;1938:Italia;1950:Uruguay;1954:Länsi-Saksa;1958:Brasilia;1962:Brasilia;1966:Englanti;1970:Brasilia;1974:Länsi-Saksa;1978:Argentiina;1982:Italia;1986:Argentiina;1990:Länsi-Saksa;1994:Brasilia;1998:Ranska;2002:Brasilia;2006:Italia;2010:Espanja;2014:Saksa;2018:Ranska;2022:Argentiina;2026:Espanja
+jalkapallon euroopanmestari|football European champion|jalkapallon em,futiksen em|1960:Neuvostoliitto;1964:Espanja;1968:Italia;1972:Länsi-Saksa;1976:Tšekkoslovakia;1980:Länsi-Saksa;1984:Ranska;1988:Alankomaat;1992:Tanska;1996:Saksa;2000:Ranska;2004:Kreikka;2008:Espanja;2012:Espanja;2016:Portugali;2021:Italia;2024:Espanja
+jääkiekon maailmanmestari|ice hockey world champion|jaakiekon mm,jaakiekon maailmanmestaruus,latkan mm,kiekon mm|1990:Neuvostoliitto;1991:Ruotsi;1992:Ruotsi;1993:Venäjä;1994:Kanada;1995:Suomi;1996:Tšekki;1997:Kanada;1998:Ruotsi;1999:Tšekki;2000:Tšekki;2001:Tšekki;2002:Slovakia;2003:Kanada;2004:Kanada;2005:Tšekki;2006:Ruotsi;2007:Kanada;2008:Venäjä;2009:Venäjä;2010:Tšekki;2011:Suomi;2012:Venäjä;2013:Ruotsi;2014:Venäjä;2015:Kanada;2016:Kanada;2017:Ruotsi;2018:Ruotsi;2019:Suomi;2021:Kanada;2022:Suomi;2023:Kanada;2024:Tšekki;2025:Yhdysvallat;2026:Suomi
+miesten olympiajääkiekon voittaja|Olympic men's ice hockey champion|olympiajaakiekko,jaakiekon olympiakulta|1980:Yhdysvallat;1984:Neuvostoliitto;1988:Neuvostoliitto;1992:IVY;1994:Ruotsi;1998:Tšekki;2002:Kanada;2006:Ruotsi;2010:Kanada;2014:Kanada;2018:OAR (venäläiset urheilijat);2022:Suomi;2026:Yhdysvallat
+formula 1 -maailmanmestari|Formula 1 world champion|f1 mestari,formula ykkosen mestari,formuloiden maailmanmestari,f1 maailmanmestari|1950:Giuseppe Farina;1951:Juan Manuel Fangio;1952:Alberto Ascari;1953:Alberto Ascari;1954:Juan Manuel Fangio;1955:Juan Manuel Fangio;1956:Juan Manuel Fangio;1957:Juan Manuel Fangio;1958:Mike Hawthorn;1959:Jack Brabham;1960:Jack Brabham;1961:Phil Hill;1962:Graham Hill;1963:Jim Clark;1964:John Surtees;1965:Jim Clark;1966:Jack Brabham;1967:Denny Hulme;1968:Graham Hill;1969:Jackie Stewart;1970:Jochen Rindt;1971:Jackie Stewart;1972:Emerson Fittipaldi;1973:Jackie Stewart;1974:Emerson Fittipaldi;1975:Niki Lauda;1976:James Hunt;1977:Niki Lauda;1978:Mario Andretti;1979:Jody Scheckter;1980:Alan Jones;1981:Nelson Piquet;1982:Keke Rosberg;1983:Nelson Piquet;1984:Niki Lauda;1985:Alain Prost;1986:Alain Prost;1987:Nelson Piquet;1988:Ayrton Senna;1989:Alain Prost;1990:Ayrton Senna;1991:Ayrton Senna;1992:Nigel Mansell;1993:Alain Prost;1994:Michael Schumacher;1995:Michael Schumacher;1996:Damon Hill;1997:Jacques Villeneuve;1998:Mika Häkkinen;1999:Mika Häkkinen;2000:Michael Schumacher;2001:Michael Schumacher;2002:Michael Schumacher;2003:Michael Schumacher;2004:Michael Schumacher;2005:Fernando Alonso;2006:Fernando Alonso;2007:Kimi Räikkönen;2008:Lewis Hamilton;2009:Jenson Button;2010:Sebastian Vettel;2011:Sebastian Vettel;2012:Sebastian Vettel;2013:Sebastian Vettel;2014:Lewis Hamilton;2015:Lewis Hamilton;2016:Nico Rosberg;2017:Lewis Hamilton;2018:Lewis Hamilton;2019:Lewis Hamilton;2020:Lewis Hamilton;2021:Max Verstappen;2022:Max Verstappen;2023:Max Verstappen;2024:Max Verstappen;2025:Lando Norris;2026:Kimi Antonelli
+euroviisujen voittaja|Eurovision winner|euroviisut,eurovision,euroviisuvoittaja,laulukilpailu|1956:Sveitsi, Lys Assia;1957:Alankomaat, Corry Brokken;1958:Ranska, André Claveau;1959:Alankomaat, Teddy Scholten;1960:Ranska, Jacqueline Boyer;1961:Luxemburg, Jean-Claude Pascal;1962:Ranska, Isabelle Aubret;1963:Tanska, Grethe ja Jørgen Ingmann;1964:Italia, Gigliola Cinquetti;1965:Luxemburg, France Gall;1966:Itävalta, Udo Jürgens;1967:Britannia, Sandie Shaw;1968:Espanja, Massiel;1969:Espanja, Britannia, Alankomaat ja Ranska tasapisteissä;1970:Irlanti, Dana;1971:Monaco, Séverine;1972:Luxemburg, Vicky Leandros;1973:Luxemburg, Anne-Marie David;1974:Ruotsi, ABBA, Waterloo;1975:Alankomaat, Teach-In;1976:Britannia, Brotherhood of Man;1977:Ranska, Marie Myriam;1978:Israel, Izhar Cohen;1979:Israel, Gali Atari ja Milk and Honey;1980:Irlanti, Johnny Logan;1981:Britannia, Bucks Fizz;1982:Länsi-Saksa, Nicole;1983:Luxemburg, Corinne Hermès;1984:Ruotsi, Herreys;1985:Norja, Bobbysocks;1986:Belgia, Sandra Kim;1987:Irlanti, Johnny Logan;1988:Sveitsi, Céline Dion;1989:Jugoslavia, Riva;1990:Italia, Toto Cutugno;1991:Ruotsi, Carola;1992:Irlanti, Linda Martin;1993:Irlanti, Niamh Kavanagh;1994:Irlanti, Paul Harrington ja Charlie McGettigan;1995:Norja, Secret Garden;1996:Irlanti, Eimear Quinn;1997:Britannia, Katrina and the Waves;1998:Israel, Dana International;1999:Ruotsi, Charlotte Nilsson;2000:Tanska, Olsen Brothers;2001:Viro, Tanel Padar ja Dave Benton;2002:Latvia, Marie N;2003:Turkki, Sertab Erener;2004:Ukraina, Ruslana;2005:Kreikka, Helena Paparizou;2006:Suomi, Lordi, Hard Rock Hallelujah;2007:Serbia, Marija Šerifović;2008:Venäjä, Dima Bilan;2009:Norja, Alexander Rybak, Fairytale;2010:Saksa, Lena, Satellite;2011:Azerbaidžan, Ell ja Nikki;2012:Ruotsi, Loreen, Euphoria;2013:Tanska, Emmelie de Forest;2014:Itävalta, Conchita Wurst;2015:Ruotsi, Måns Zelmerlöw, Heroes;2016:Ukraina, Jamala;2017:Portugali, Salvador Sobral;2018:Israel, Netta, Toy;2019:Alankomaat, Duncan Laurence, Arcade;2021:Italia, Måneskin;2022:Ukraina, Kalush Orchestra;2023:Ruotsi, Loreen, Tattoo;2024:Sveitsi, Nemo, The Code;2025:Itävalta, JJ, Wasted Love;2026:Bulgaria, Dara, Bangaranga
+kesäolympialaiset|Summer Olympics|kesaolympialaiset,olympialaiset,kesakisat|1896:Ateena;1900:Pariisi;1904:St. Louis;1908:Lontoo;1912:Tukholma;1920:Antwerpen;1924:Pariisi;1928:Amsterdam;1932:Los Angeles;1936:Berliini;1948:Lontoo;1952:Helsinki;1956:Melbourne;1960:Rooma;1964:Tokio;1968:México;1972:München;1976:Montreal;1980:Moskova;1984:Los Angeles;1988:Soul;1992:Barcelona;1996:Atlanta;2000:Sydney;2004:Ateena;2008:Peking;2012:Lontoo;2016:Rio de Janeiro;2021:Tokio;2024:Pariisi;2028:Los Angeles;2032:Brisbane
+talviolympialaiset|Winter Olympics|talvikisat|1924:Chamonix;1928:St. Moritz;1932:Lake Placid;1936:Garmisch-Partenkirchen;1948:St. Moritz;1952:Oslo;1956:Cortina d'Ampezzo;1960:Squaw Valley;1964:Innsbruck;1968:Grenoble;1972:Sapporo;1976:Innsbruck;1980:Lake Placid;1984:Sarajevo;1988:Calgary;1992:Albertville;1994:Lillehammer;1998:Nagano;2002:Salt Lake City;2006:Torino;2010:Vancouver;2014:Sotši;2018:Pyeongchang;2022:Peking;2026:Milano–Cortina;2030:Ranskan Alpit;2034:Utah
+nobelin rauhanpalkinnon saaja|Nobel Peace Prize laureate|nobelin rauhanpalkinto,rauhan nobel,rauhannobel|1964:Martin Luther King Jr.;1979:Äiti Teresa;1983:Lech Wałęsa;1989:Dalai-lama;1990:Mihail Gorbatšov;1991:Aung San Suu Kyi;1993:Nelson Mandela ja F. W. de Klerk;2000:Kim Dae-jung;2001:YK ja Kofi Annan;2002:Jimmy Carter;2004:Wangari Maathai;2007:IPCC ja Al Gore;2008:Martti Ahtisaari;2009:Barack Obama;2010:Liu Xiaobo;2012:Euroopan unioni;2014:Malala Yousafzai ja Kailash Satyarthi;2016:Juan Manuel Santos;2019:Abiy Ahmed;2020:Maailman ruokaohjelma;2021:Maria Ressa ja Dmitri Muratov;2023:Narges Mohammadi;2024:Nihon Hidankyo;2025:María Corina Machado;2026:Navi Pillay
+@teokset
+# nimi|englanniksi|tekijä|vuosi|laji: k kirja, e elokuva, l laulu tai sävellys, t taulu tai taideteos, p peli, s sarja, r rakennus
+Seitsemän veljestä|Seven Brothers|Aleksis Kivi|1870|k
+Kalevala|Kalevala|Elias Lönnrot|1835|k
+Tuntematon sotilas|The Unknown Soldier|Väinö Linna|1954|k
+Täällä Pohjantähden alla|Under the North Star|Väinö Linna|1959|k
+Sinuhe egyptiläinen|The Egyptian|Mika Waltari|1945|k
+Nummisuutarit|The Heath Cobblers|Aleksis Kivi|1864|k
+Rautatie|The Railway|Juhani Aho|1884|k
+Työmiehen vaimo|The Worker's Wife|Minna Canth|1885|k
+Anna Liisa|Anna Liisa|Minna Canth|1895|k
+Nuorena nukkunut|The Maid Silja|F. E. Sillanpää|1931|k
+Vänrikki Stoolin tarinat|The Tales of Ensign Stål|J. L. Runeberg|1848|k
+Maamme-kirja|The Book of Our Land|Zacharias Topelius|1875|k
+Muumipeikko ja pyrstötähti|Comet in Moominland|Tove Jansson|1946|k
+Taikurin hattu|Finn Family Moomintroll|Tove Jansson|1948|k
+Muumilaakson marraskuu|Moominvalley in November|Tove Jansson|1970|k
+Puhdistus|Purge|Sofi Oksanen|2008|k
+Tatu ja Patu|Tatu and Patu|Aino Havukainen ja Sami Toivonen|2003|k
+Risto Räppääjä|Ricky Rapper|Sinikka ja Tiina Nopola|1997|k
+Ella ja kaverit|Ella and Friends|Timo Parvela|1995|k
+Jäniksen vuosi|The Year of the Hare|Arto Paasilinna|1975|k
+Häräntappoase|The Bull Killer|Anna-Leena Härkönen|1984|k
+Pohjanmaa|Ostrobothnia|Antti Tuuri|1982|k
+Talvisota|The Winter War|Antti Tuuri|1984|k
+Romeo ja Julia|Romeo and Juliet|William Shakespeare|1597|k
+Hamlet|Hamlet|William Shakespeare|1603|k
+Macbeth|Macbeth|William Shakespeare|1606|k
+Don Quijote|Don Quixote|Miguel de Cervantes|1605|k
+Ylpeys ja ennakkoluulo|Pride and Prejudice|Jane Austen|1813|k
+Frankenstein|Frankenstein|Mary Shelley|1818|k
+Kolme muskettisoturia|The Three Musketeers|Alexandre Dumas|1844|k
+Kotiopettajattaren romaani|Jane Eyre|Charlotte Brontë|1847|k
+Humiseva harju|Wuthering Heights|Emily Brontë|1847|k
+Moby Dick|Moby-Dick|Herman Melville|1851|k
+Kurjat|Les Misérables|Victor Hugo|1862|k
+Liisan seikkailut ihmemaassa|Alice in Wonderland|Lewis Carroll|1865|k
+Rikos ja rangaistus|Crime and Punishment|Fjodor Dostojevski|1866|k
+Sota ja rauha|War and Peace|Leo Tolstoi|1869|k
+Anna Karenina|Anna Karenina|Leo Tolstoi|1877|k
+Maailman ympäri 80 päivässä|Around the World in Eighty Days|Jules Verne|1872|k
+Tom Sawyerin seikkailut|The Adventures of Tom Sawyer|Mark Twain|1876|k
+Aarresaari|Treasure Island|Robert Louis Stevenson|1883|k
+Pinokkio|Pinocchio|Carlo Collodi|1883|k
+Heidi|Heidi|Johanna Spyri|1881|k
+Sherlock Holmes|Sherlock Holmes|Arthur Conan Doyle|1887|k
+Dracula|Dracula|Bram Stoker|1897|k
+Viidakkokirja|The Jungle Book|Rudyard Kipling|1894|k
+Ihmemaa Oz|The Wizard of Oz|L. Frank Baum|1900|k
+Peter Pan|Peter Pan|J. M. Barrie|1904|k
+Nalle Puh|Winnie-the-Pooh|A. A. Milne|1926|k
+Kultahattu|The Great Gatsby|F. Scott Fitzgerald|1925|k
+Uljas uusi maailma|Brave New World|Aldous Huxley|1932|k
+Hobitti|The Hobbit|J. R. R. Tolkien|1937|k
+Taru sormusten herrasta|The Lord of the Rings|J. R. R. Tolkien|1954|k
+Pikku prinssi|The Little Prince|Antoine de Saint-Exupéry|1943|k
+Eläinten vallankumous|Animal Farm|George Orwell|1945|k
+Vuonna 1984|Nineteen Eighty-Four|George Orwell|1949|k
+Peppi Pitkätossu|Pippi Longstocking|Astrid Lindgren|1945|k
+Veljeni Leijonamieli|The Brothers Lionheart|Astrid Lindgren|1973|k
+Ronja ryövärintytär|Ronia, the Robber's Daughter|Astrid Lindgren|1981|k
+Katto-Kassinen|Karlsson-on-the-Roof|Astrid Lindgren|1955|k
+Eemeli|Emil of Lönneberga|Astrid Lindgren|1963|k
+Sieppari ruispellossa|The Catcher in the Rye|J. D. Salinger|1951|k
+Vanhus ja meri|The Old Man and the Sea|Ernest Hemingway|1952|k
+Narnian tarinat|The Chronicles of Narnia|C. S. Lewis|1950|k
+Kuin surmaisi satakielen|To Kill a Mockingbird|Harper Lee|1960|k
+Jali ja suklaatehdas|Charlie and the Chocolate Factory|Roald Dahl|1964|k
+Dyyni|Dune|Frank Herbert|1965|k
+Sadan vuoden yksinäisyys|One Hundred Years of Solitude|Gabriel García Márquez|1967|k
+Hohto|The Shining|Stephen King|1977|k
+Se|It|Stephen King|1986|k
+Linnunradan käsikirja liftareille|The Hitchhiker's Guide to the Galaxy|Douglas Adams|1979|k
+Ruusun nimi|The Name of the Rose|Umberto Eco|1980|k
+Alkemisti|The Alchemist|Paulo Coelho|1988|k
+Harry Potter|Harry Potter|J. K. Rowling|1997|k
+Da Vinci -koodi|The Da Vinci Code|Dan Brown|2003|k
+Nälkäpeli|The Hunger Games|Suzanne Collins|2008|k
+Neropatin päiväkirja|Diary of a Wimpy Kid|Jeff Kinney|2007|k
+Anne Frankin päiväkirja|The Diary of Anne Frank|Anne Frank|1947|k
+Kommunistinen manifesti|The Communist Manifesto|Karl Marx ja Friedrich Engels|1848|k
+Citizen Kane|Citizen Kane|Orson Welles|1941|e
+Casablanca|Casablanca|Michael Curtiz|1942|e
+Lumikki ja seitsemän kääpiötä|Snow White and the Seven Dwarfs|David Hand, Disney|1937|e
+Tuulen viemää|Gone with the Wind|Victor Fleming|1939|e
+Psyko|Psycho|Alfred Hitchcock|1960|e
+Valkoinen peura|The White Reindeer|Erik Blomberg|1952|e
+Kahdeksan surmanluotia|Eight Deadly Shots|Mikko Niskanen|1972|e
+Kummisetä|The Godfather|Francis Ford Coppola|1972|e
+Tappajahai|Jaws|Steven Spielberg|1975|e
+Tähtien sota|Star Wars|George Lucas|1977|e
+Alien|Alien|Ridley Scott|1979|e
+E.T.|E.T. the Extra-Terrestrial|Steven Spielberg|1982|e
+Uuno Turhapuro|Uuno Turhapuro|Ere Kokkonen|1973|e
+Terminator|The Terminator|James Cameron|1984|e
+Paluu tulevaisuuteen|Back to the Future|Robert Zemeckis|1985|e
+Top Gun|Top Gun|Tony Scott|1986|e
+Talvisota-elokuva|The Winter War film|Pekka Parikka|1989|e
+Tulitikkutehtaan tyttö|The Match Factory Girl|Aki Kaurismäki|1990|e
+Yksin kotona|Home Alone|Chris Columbus|1990|e
+Jurassic Park|Jurassic Park|Steven Spielberg|1993|e
+Schindlerin lista|Schindler's List|Steven Spielberg|1993|e
+Leijonakuningas|The Lion King|Roger Allers ja Rob Minkoff|1994|e
+Forrest Gump|Forrest Gump|Robert Zemeckis|1994|e
+Pulp Fiction|Pulp Fiction|Quentin Tarantino|1994|e
+Toy Story|Toy Story|John Lasseter|1995|e
+Titanic|Titanic film|James Cameron|1997|e
+Häjyt|The Tough Ones|Aleksi Mäkelä|1999|e
+Matrix|The Matrix|Lana ja Lilly Wachowski|1999|e
+Gladiaattori|Gladiator|Ridley Scott|2000|e
+Shrek|Shrek|Andrew Adamson ja Vicky Jenson|2001|e
+Mies vailla menneisyyttä|The Man Without a Past|Aki Kaurismäki|2002|e
+Nemoa etsimässä|Finding Nemo|Andrew Stanton|2003|e
+Paha maa|Frozen Land|Aku Louhimies|2005|e
+Napapiirin sankarit|Lapland Odyssey|Dome Karukoski|2010|e
+Yön ritari|The Dark Knight|Christopher Nolan|2008|e
+Inception|Inception|Christopher Nolan|2010|e
+Avatar|Avatar|James Cameron|2009|e
+Frozen|Frozen|Chris Buck ja Jennifer Lee|2013|e
+Luokkakokous|Reunion|Taneli Mustonen|2015|e
+Hytti nro 6|Compartment No. 6|Juho Kuosmanen|2021|e
+Kuolleet lehdet|Fallen Leaves|Aki Kaurismäki|2023|e
+Sisu|Sisu|Jalmari Helander|2022|e
+Parasite|Parasite|Bong Joon-ho|2019|e
+Oppenheimer|Oppenheimer|Christopher Nolan|2023|e
+Barbie|Barbie film|Greta Gerwig|2023|e
+Finlandia|Finlandia|Jean Sibelius|1899|l
+Maamme|Maamme|Fredrik Pacius|1848|l
+Satumaa|Satumaa|Unto Mononen|1955|l
+Oodi ilolle|Ode to Joy|Ludwig van Beethoven|1824|l
+Kohtalonsinfonia|Beethoven's Fifth Symphony|Ludwig van Beethoven|1808|l
+Kuutamosonaatti|Moonlight Sonata|Ludwig van Beethoven|1801|l
+Für Elise|Für Elise|Ludwig van Beethoven|1810|l
+Neljä vuodenaikaa|The Four Seasons|Antonio Vivaldi|1725|l
+Taikahuilu|The Magic Flute|Wolfgang Amadeus Mozart|1791|l
+Joutsenlampi|Swan Lake|Pjotr Tšaikovski|1877|l
+Pähkinänsärkijä|The Nutcracker|Pjotr Tšaikovski|1892|l
+Peer Gynt|Peer Gynt|Edvard Grieg|1875|l
+Carmen|Carmen|Georges Bizet|1875|l
+Bohemian Rhapsody|Bohemian Rhapsody|Queen|1975|l
+Imagine|Imagine|John Lennon|1971|l
+Yesterday|Yesterday|The Beatles|1965|l
+Hey Jude|Hey Jude|The Beatles|1968|l
+Thriller|Thriller|Michael Jackson|1982|l
+Billie Jean|Billie Jean|Michael Jackson|1982|l
+Dancing Queen|Dancing Queen|ABBA|1976|l
+Waterloo|Waterloo song|ABBA|1974|l
+Smells Like Teen Spirit|Smells Like Teen Spirit|Nirvana|1991|l
+Stairway to Heaven|Stairway to Heaven|Led Zeppelin|1971|l
+Hotel California|Hotel California|Eagles|1976|l
+Sandstorm|Sandstorm|Darude|1999|l
+The Final Countdown|The Final Countdown|Europe|1986|l
+Nothing Else Matters|Nothing Else Matters|Metallica|1991|l
+Hard Rock Hallelujah|Hard Rock Hallelujah|Lordi|2006|l
+Cha Cha Cha|Cha Cha Cha|Käärijä|2023|l
+Jolene|Jolene|Dolly Parton|1973|l
+Gangnam Style|Gangnam Style|PSY|2012|l
+Despacito|Despacito|Luis Fonsi ja Daddy Yankee|2017|l
+Shape of You|Shape of You|Ed Sheeran|2017|l
+Blinding Lights|Blinding Lights|The Weeknd|2019|l
+Mona Lisa|Mona Lisa|Leonardo da Vinci|1503|t
+Pyhä ehtoollinen|The Last Supper|Leonardo da Vinci|1498|t
+Tähtikirkas yö|The Starry Night|Vincent van Gogh|1889|t
+Auringonkukat|Sunflowers|Vincent van Gogh|1888|t
+Huuto|The Scream|Edvard Munch|1893|t
+Guernica|Guernica|Pablo Picasso|1937|t
+Yövartio|The Night Watch|Rembrandt|1642|t
+Tyttö ja helmikorvakoru|Girl with a Pearl Earring|Johannes Vermeer|1665|t
+Venuksen syntymä|The Birth of Venus|Sandro Botticelli|1485|t
+Aatamin luominen|The Creation of Adam|Michelangelo|1512|t
+Daavid|David statue|Michelangelo|1504|t
+Ajattelija|The Thinker|Auguste Rodin|1904|t
+Muiston pysyvyys|The Persistence of Memory|Salvador Dalí|1931|t
+Suudelma|The Kiss|Gustav Klimt|1908|t
+Vesililjat|Water Lilies|Claude Monet|1906|t
+Haavoittunut enkeli|The Wounded Angel|Hugo Simberg|1903|t
+Taistelevat metsot|Fighting Capercaillies|Ferdinand von Wright|1886|t
+Raatajat rahanalaiset|Under the Yoke|Eero Järnefelt|1893|t
+Aino-triptyykki|Aino triptych|Akseli Gallen-Kallela|1891|t
+Sammon puolustus|The Defence of the Sampo|Akseli Gallen-Kallela|1896|t
+Lemminkäisen äiti|Lemminkäinen's Mother|Akseli Gallen-Kallela|1897|t
+Toipilas|The Convalescent|Helene Schjerfbeck|1888|t
+Finlandia-talo|Finlandia Hall|Alvar Aalto|1971|r
+Savoy-maljakko|Savoy Vase|Alvar Aalto|1936|r
+Temppeliaukion kirkko|Rock Church in Helsinki|Timo ja Tuomo Suomalainen|1969|r
+Helsingin rautatieasema|Helsinki Central Station|Eliel Saarinen|1919|r
+Helsingin tuomiokirkko|Helsinki Cathedral|Carl Ludvig Engel|1852|r
+Sagrada Família|Sagrada Família|Antoni Gaudí|1882|r
+Minecraft|Minecraft|Markus Persson, Mojang|2009|p
+Tetris|Tetris|Aleksei Pažitnov|1984|p
+Super Mario|Super Mario|Shigeru Miyamoto, Nintendo|1985|p
+Pac-Man|Pac-Man|Toru Iwatani, Namco|1980|p
+Angry Birds|Angry Birds|Rovio|2009|p
+Clash of Clans|Clash of Clans|Supercell|2012|p
+Brawl Stars|Brawl Stars|Supercell|2018|p
+Max Payne|Max Payne|Remedy|2001|p
+Alan Wake|Alan Wake|Remedy|2010|p
+GTA V|GTA V|Rockstar|2013|p
+Hill Climb Racing|Hill Climb Racing|Fingersoft|2012|p
+Cities: Skylines|Cities: Skylines|Colossal Order|2015|p
+Fortnite|Fortnite|Epic Games|2017|p
+Roblox|Roblox|David Baszucki ja Erik Cassel|2006|p
+Simpsonit|The Simpsons|Matt Groening|1989|s
+Frendit|Friends|Marta Kauffman ja David Crane|1994|s
+Game of Thrones|Game of Thrones|David Benioff ja D. B. Weiss|2011|s
+Salatut elämät|Salatut elämät|MTV3|1999|s
+Kummeli|Kummeli|Kummeli-ryhmä|1991|s
+Squid Game|Squid Game|Hwang Dong-hyuk|2021|s
+Stranger Things|Stranger Things|Duffer-veljekset|2016|s
+Pasila|Pasila|Filmiteollisuus|2007|s
+@keksinnot
+# keksintö|englanniksi|keksijä|vuosi
+puhelin|telephone|Alexander Graham Bell|1876
+hehkulamppu|light bulb|Thomas Edison|1879
+dynamiitti|dynamite|Alfred Nobel|1867
+penisilliini|penicillin|Alexander Fleming|1928
+kirjapaino|printing press|Johannes Gutenberg|1440
+paristo|battery|Alessandro Volta|1800
+höyrykone|steam engine|Thomas Newcomen, parannetun James Watt|1712
+lentokone|airplane|Wrightin veljekset|1903
+auto|car|Carl Benz|1886
+dieselmoottori|diesel engine|Rudolf Diesel|1893
+radio|radio|Guglielmo Marconi|1896
+televisio|television|John Logie Baird ja Philo Farnsworth|1926
+internet|internet|ARPANET-hanke, Vint Cerf ja Bob Kahn|1969
+www|world wide web|Tim Berners-Lee|1989
+linux|linux|Linus Torvalds|1991
+tekstiviesti|text message|Matti Makkonen ja GSM-ryhmä|1984
+irc|irc|Jarkko Oikarinen|1988
+dna-rakenne|dna structure|James Watson, Francis Crick, Rosalind Franklin ja Maurice Wilkins|1953
+rokote|vaccine|Edward Jenner|1796
+röntgen|x-ray|Wilhelm Röntgen|1895
+mikroaaltouuni|microwave oven|Percy Spencer|1945
+jääkaappi|refrigerator|Carl von Linde ja muut|1876
+vetoketju|zipper|Gideon Sundback|1913
+kuulakärkikynä|ballpoint pen|László Bíró|1938
+polkupyörä|bicycle|Karl von Drais|1817
+termostaatti|thermostat|Cornelis Drebbel|1620
+lämpömittari|thermometer|Galileo Galilei ja Daniel Fahrenheit|1714
+hissin turvajarru|elevator safety brake|Elisha Otis|1852
+coca-cola|coca-cola|John Pemberton|1886
+lego-palikka|lego brick|Ole Kirk ja Godtfred Kirk Christiansen|1958
+rubikin kuutio|rubik's cube|Ernő Rubik|1974
+koripallo|basketball|James Naismith|1891
+pesäpallo|finnish baseball|Lauri Pihkala|1922
+sauvakävely|nordic walking|Suomen Latu ja Mauri Repo|1997
+ksylitolipurukumi|xylitol gum|Kauko K. Mäkinen ja Arje Scheinin|1975
+AIV-rehu|AIV fodder|A. I. Virtanen|1928
+sykemittari|wireless heart rate monitor|Seppo Säynäjäkangas, Polar|1977
+Molotovin cocktail -nimitys|the name Molotov cocktail|Suomalaiset talvisodassa|1939
+painovoimalaki|law of gravity|Isaac Newton|1687
+suhteellisuusteoria|theory of relativity|Albert Einstein|1905
+evoluutioteoria|theory of evolution|Charles Darwin|1859
+jaksollinen järjestelmä|periodic table|Dmitri Mendelejev|1869
+radium|radium|Marie ja Pierre Curie|1898
+pistekirjoitus|braille|Louis Braille|1824
+morseaakkoset|morse code|Samuel Morse ja Alfred Vail|1838
+emoji|emoji|Shigetaka Kurita|1999
+bitcoin|bitcoin|nimimerkki Satoshi Nakamoto|2008
+ChatGPT|ChatGPT|OpenAI|2022
+ChatKPT|ChatKPT|EricStudios|2026
+Linux|Linux|Linus Torvalds|1991

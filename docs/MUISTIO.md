@@ -251,24 +251,29 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Lisää-sivun huutomerkki jää ruutuun, kunnes palkinto on nostettu, mutta alapalkin numero lähtee heti.
 - Tarrakorttien tuplat näkyvät muodossa ×3 eivätkä näytä ilmoituksilta.
 
-## PR 11 – sisätilat, kovat kelit, varkaat, viisaampi ChatKPT ja uudet puhelinpelit
+## PR 11 – sisätilat, kovat kelit, varkaat, ChatKPT ja puhelinpelien maailmat
 
-**ChatKPT ymmärtää**
-- Sovellus tuntee 583 yleistä kysymystä ja yli 3 000 tapaa kysyä ne: jutustelua, tunteita, ruokaa, koulua, tiedettä, Suomea, arkea ja hupsuttelua.
-- Se korjaa itse kirjoitusvirheet, puhekielen, puuttuvat pisteet, oudot välit, hymiöt ja toistuvat kirjaimet.
-- Jokaiselle tulkinnalle lasketaan todennäköisyys. Yli 72 prosentin varmuudella se vastaa suoraan, 15–72 prosentilla se kysyy ”Tarkoititko tätä?” ja alle sen se myöntää, ettei ymmärtänyt.
-- Myös vastaus tulkitaan: joo, juu, emmä, ehkä, ”se toinen” ja monta muuta. Kun pelaaja vahvistaa arvauksen, sovellus muistaa sen ja vastaa ensi kerralla suoraan.
-- Se osaa laskut, prosentit, yksiköt, päivämäärät ja kysymykset omasta pelistä, esimerkiksi mihin rahat kannattaa laittaa.
-- Aiheet-sivulla näkyy, montako kysymystä on löytynyt. Rajoilta 10–500 saa kahvia ja muikkuja.
-- Ristinolla, kivi-paperi-sakset, luvun arvaus, 18 arvoitusta, vitsejä, tarinoita ja runoja.
-- Jos viesti kertoo hädästä, sovellus antaa oikean auttavan numeron eikä vitsaile. Mitään viestejä ei lähetetä puhelimesta.
+**ChatKPT: oma pieni tekoäly puhelimeen**
+- Kaikki lasketaan pelaajan puhelimessa. Sovellus ladataan vasta, kun se avataan (latausruutu, alle kaksi sekuntia), ja suljettuna se ei tee mitään eikä varaa muistia.
+- Ymmärtää suomea, puhekieltä, kirjoitusvirheitä, englantia ja niiden sekoitusta (finglish). Vastaa samalla kielellä.
+- Kysymyspankki: 877 kysymystä suomeksi ja englanniksi ja tuhansia tapoja kysyä ne. Sanojen merkitykset verrataan vektoreina, joten myös ennen näkemätön lause voi löytää vastauksen.
+- Tietopankki: 27 297 ihmistä syntymä- ja kuolinvuosineen, 599 tapahtumaa (sodat, onnettomuudet, keksinnöt, isot uutiset vuoden 2026 loppuun), 199 maata, alkuaineet, planeetat, eläimet ja 171 yleistä väitettä.
+- Tarkistaa väitteitä: ”onko totta, että…”, väärin muistettu vuosi, maa, virka tai ennätys. Kertoo oikean tiedon ja varmuutensa.
+- Kun sovellus on epävarma, se kysyy: ”Tarkoititko tätä?”, ”Kumpaa tarkoitit?” tai ehdottaa lähintä aihetta. Näppäimistön hakkaamiseen se vastaa ”Vai niin”, ”Jaahas” tai ”En osaa vastata tuohon”.
+- Muistaa keskustelun (”milloin hän kuoli?”, ”entä Ruotsi?”) ja asiat, jotka pyydetään muistamaan. ”Unohda kaikki” tyhjentää muistin.
+- Taidot: laskut, yhtälöt, lainat, yksiköt, päivät, tiivistäminen, oikoluku, sähköpostit, CV, kutsut, runot (oma runokone oppi Kalevalasta), tarinat, budjetti, treeniohjelma, kaaviot, piirrokset, sävellykset, Python-koodin kirjoitus ja ajo, tiedostojen ja kuvien pienennys.
+- Netti vain luvalla: Wikipedia-haku ja Open-Meteon sää. Lupaa kysytään joka kerta, ellei pelaaja valitse ”aina”. Ilman nettiä kaikki muu toimii.
+- Rehellisyys: sovellus kertoo, mitä se ei osaa (ostaa, lähettää, tunnistaa kuvia), eikä väitä olevansa varma. Terveys-, laki- ja raha-asioissa se ohjaa ammattilaiselle, ja hädän merkeistä se antaa auttavan numeron: kriisipuhelin 09 2525 0111, Nollalinja 080 005 005, hätänumero 112.
+- Ristinolla, kivi-paperi-sakset, luvun arvaus, arvoitukset, vitsit ja löydettyjen kysymysten palkinnot.
+- Tiedot ja lisenssit on lueteltu pelin sivulla Tietoa pelistä. Omat luettelot ovat kansiossa tools/tieto.
 
-**Puhelinpelit uusiksi**
-- Kaikissa kahdeksassa pelissä on nyt tauko, tähdet ja ennätys näkyvissä pelin aikana sekä lopussa tieto, paljonko seuraavaan tähteen puuttuu.
-- Muikkumato liukuu, kultamuikku antaa viisi pistettä ja kiviä ilmestyy. Kukkolennossa kerätään munkkeja, ja päivä vaihtuu yöksi. Munkkitorni nousee kylästä tähtiin. Hirvihypyssä on mustikoita ja kilometritauluja.
-- Pullapari on aikapeli, jossa pöydät suurenevat. Koiraspotissa on putki ja kultakoira. Angry Pigsissä on kolme erilaista possua ja räjähtävä laatikko. Pulla 2048:ssa saa perua yhden siirron.
-- Päivän peli vaihtuu joka päivä ja maksaa kerran tuplana.
-- Jokaisella pelillä on oma kappale, joka kiihtyy pisteiden mukana. Kolme tähteä tuo kappaleen soittoääneksi.
+**Puhelinpelit: kuusi maailmaa**
+- Kaikissa kahdeksassa pelissä on kuusi tasoa: kesä, ruska, talvi, juhannusyö, tivoli ja kuu. Taivas, maasto, esteet, hahmon päähine ja pelin sääntö vaihtuvat. Kuudennen jälkeen alkaa nopeampi kierros.
+- Muikkumato: herkut avaavat kolon, sitten puunrunkoja, jäätä, kaivoja ja karusellihevosia. Kukkolento: heiluvat rungot ja kuun kevyt painovoima. Munkkitorni: munkit, piirakat, lumi, täytekakku, paketit ja juusto, kaikki liikkuvat eri tavalla. Hirvihyppy: uudet esteet ja trampoliini.
+- Pullapari: kuusi korttipakkaa, jäisiä kortteja, kokkopari ja paikkaa vaihtavat kortit. Koiraspotti: uusi taso antaa lisää aikaa. Angry Pigs: tuuli, liukas jää, pallolla lentävä lintu. Pulla 2048: uusi pöytä ja uusi peruutus.
+- Saavutetun tason voi valita aloitukseksi, ja siitä saa puhelimeen maailman taustakuvan.
+- Kylän ennätykset: joka pelissä kuusi kyläläistä on edellä. Ohitettu kyläläinen voi ottaa paikkansa takaisin enintään kerran päivässä ja laittaa siitä viestin.
+- Tauko, tähdet, päivän peli tuplapalkinnolla ja jokaisella pelillä oma kappale, jonka kolme tähteä tuo soittoääneksi.
 
 **Sisätilat (taso 7, paikka tasolla 10)**
 - Rakennuksen kortissa on nappi Sisätilat. Huoneessa työntekijä seisoo tiskin takana, ja asiakkaat tulevat ovesta, jonottavat, ostavat ja käyttävät esineitä: istuvat sohvalla, laulavat lavalla, lämmittelevät uunilla.
@@ -330,8 +335,12 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Sää ja varkaat: säännöt `js/saa.js` ja `js/varas.js`, näkymä `js/vahti.js`. Kokeilu konsolissa: `GAME.saaTesti('lumi',1)` ja `GAME.varTesti()`.
 - Puhe: `js/puhe.js` kerää repliikit, ja erillinen puheohjelma (ei tässä repossa) puhuu ne ja kokoaa paketit `audio/puhe/k*.mp3`. Jos repliikin tekstiä muuttaa, se pitää puhua uudestaan. Ilman ääntä teksti näkyy silti.
 - Kylän kassarivi ja ”Mene ensin” -napit ovat tiedostossa `js/paikalla.js`. `U.muuKy(r)` kertoo, onko kylä muu kuin se, jossa ollaan.
-- ChatKPT: kysymykset ja vastaukset ovat tiedostoissa `js/kpttieto*.js`, muoto `Kysymys|muoto|muoto=vastaus//vastaus`. Päättely on tiedostossa `js/paattely.js` ja näkymä tiedostossa `js/kpt.js`. Kun lisäät kysymyksiä, aja `node tools/testaa_kpt.js` ja tarvittaessa `tools/kalibroi.js`, joka laskee todennäköisyyden kertoimet `P.KK` uudestaan.
-- Puhelinpelit ovat tiedostossa `js/puhpelit.js`. Yhteinen runko antaa pelille olion `o`: pisteet `add`, hiukkaset `fx`, teksti `fl`, tärinä `sh` ja loppu `end`. Kappaleet tekee `tools/make_pelimusa.py`.
+- ChatKPT: `js/kpt.js` on pieni käynnistin, ja kaikki muu on kansiossa `js/kpt/`. Kysymykset ovat tiedostoissa `tieto1–5.js`, muoto `Kysymys|muoto|muoto=vastaus//vastaus`. Uudet kysymykset lisätään loppuun tiedostoon `tieto5.js`, jossa samalla rivillä on myös englanti: `suomi=vastaus § english=answer`. Muihin lisääminen siirtää numeroita, joihin `tools/tieto/en.txt` viittaa.
+- ChatKPT:n päättely on tiedostossa `paattely.js`, keskustelu `aivot.js`, faktat ja väitteet `tietaja.js`, laskut `taidot.js`, kirjoittaminen `luova.js` ja Python `python.js`. Koneella tehdyt tiedostot: `tietopankki.js` (`tools/make_tietopankki.py`), `sanat.js` (`tools/make_sanat.py`), `en.js` (`tools/make_en.js`) ja `kalevala.js` (`tools/make_kalevala.py`).
+- Kun muutat ChatKPT:tä, aja `node tools/testaa_kpt.js`. Keskustelutestit ovat tiedostossa `tools/tieto/testit.txt`, muoto `viesti > odotettu`. `tools/kalibroi.js` laskee todennäköisyyden kertoimet uudestaan.
+- Julkaistavassa versiossa `tools/niputa_kpt.py` yhdistää kansion `js/kpt/` neljäksi nipuksi. Ne tallentuvat netittä käyttöä varten vasta ensimmäisen avauksen jälkeen. Tässä repossa `js/kpt/` sisältää siis niput, ja käsin kirjoitetut osat ovat luettavina kansiossa `tools/kpt/`.
+- Puhelinpelit ovat tiedostossa `js/puhpelit.js`. Yhteinen runko antaa pelille olion `o`: pisteet `add`, hiukkaset `fx`, teksti `fl`, tärinä `sh` ja loppu `end`. Kappaleet tekee `tools/make_pelimusa.py`. Maailmat (taivas, maasto, ilma, hatut) piirtää `js/maailmat.js`: `o.w` on maailman numero 0–5, ja `o.taso()` siirtyy seuraavaan.
+- Kylän ennätykset ja maailmojen taustakuvat ovat tiedostossa `js/ennatys.js`. Kilpailijoiden tulokset lasketaan tähtien rajoista, joten ne muuttuvat, jos rajat muuttuvat.
 - Ei rakennusvaihetta: `index.html` lataa tiedostot `js/`-kansiosta järjestyksessä.
 - Äänet: `audio/music` pelin kappaleet, `audio/radio` radion musiikki ja puhe, `audio/puhe` puhelut, `audio/soitto` soitto- ja ilmoitusäänet, `audio/ads` mainokset.
 - Oikeita uutisia ja faktoja on vain ALE Uutisissa, tietovisassa ja Lakeus-sovelluksessa, ja niissä näkyy lähde. Lisäksi mainoksissa ja vaatteissa on oikeita paikallisia yrityksiä. Kaikki muu on keksittyä.

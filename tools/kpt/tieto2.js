@@ -42,7 +42,7 @@ Mistä tietää että vesimeloni on kypsä?|kypsä avokado|miten valita vesimelo
 Kumpi on parempi, maito vai kerma?|maito vai kerma kahviin|musta kahvi vai maidolla|sokeria kahviin=Kylässä kahvi tarjotaan mustana ja kysytään sitten. Juo niin kuin maistuu, paitsi mikrossa lämmitettynä.
 `],['Eläimet ja luonto',`
 Mikä on maailman nopein eläin?|nopein eläin|kuinka nopea gepardi on|gepardi=Maalla gepardi, noin 100 km/h. Syöksyssä muuttohaukka, yli 300 km/h. Aamulla kissa, kun ruokapussi rapisee.
-Mikä on maailman suurin eläin?|suurin eläin|kuinka iso sinivalas on|sinivalas|isoin eläin=Sinivalas, noin 30 metriä ja yli sata tonnia. Se on suurin eläin, joka on koskaan elänyt.
+Mikä on maailman suurin eläin?|suurin eläin|kuinka iso sinivalas on|sinivalas|isoin eläin|mikä on maailman isoin eläin|isoin eläin=Sinivalas, noin 30 metriä ja yli sata tonnia. Se on suurin eläin, joka on koskaan elänyt.
 Mikä on maailman korkein eläin?|korkein eläin|kirahvi|kuinka korkea kirahvi on=Kirahvi, yli viisi metriä. Kaulassa on silti vain seitsemän nikamaa, yhtä monta kuin sinulla.
 Mikä on vaarallisin eläin?|vaarallisin eläin|tappavin eläin=Hyttynen, koska se levittää malariaa. Suomessa vaarallisin on hirvi, kun se on tiellä.
 Kuinka paljon hirvi painaa?|hirven paino|kuinka iso hirvi on|hirvi|kerro hirvestä=Aikuinen sonni voi painaa yli 500 kiloa. Se on autoa korkeammalla ja ajattelee hitaammin kuin jarrutat.
@@ -115,12 +115,12 @@ Mikä on jakokulma?|jakokulma|miten lasketaan jakokulmassa|jakolasku allekkain=J
 Mikä on nopeuden kaava?|miten lasketaan nopeus|nopeuden kaava|matka aika nopeus|keskinopeus|miten lasketaan matka=v = s / t, eli matka jaettuna ajalla. Matka s = v · t. Muista: m/s kertaa 3,6 on km/h.
 Mikä on tiheys?|tiheys|tiheyden kaava|miten lasketaan tiheys|veden tiheys=ρ = m / V, massa jaettuna tilavuudella. Veden tiheys on 1 000 kg/m³, jään vähän vähemmän, siksi jää kelluu.
 Mikä on painovoima?|painovoima|gravitaatio|paljonko on g|putoamiskiihtyvyys=Massat vetävät toisiaan puoleensa. Maan pinnalla putoamiskiihtyvyys on noin 9,81 m/s². Voileipä putoaa silti voi alaspäin.
-Mitkä ovat Newtonin lait?|newtonin lait|newtonin laki|f=ma|newton|newtonin toinen laki=1: kappale jatkaa liikettään, ellei siihen vaikuta voima. 2: F = m · a. 3: jokaisella voimalla on yhtä suuri vastavoima.
+Mitkä ovat Newtonin lait?|newtonin lait|newtonin laki|f on ma|newton|newtonin toinen laki=1: kappale jatkaa liikettään, ellei siihen vaikuta voima. 2: F = m · a. 3: jokaisella voimalla on yhtä suuri vastavoima.
 Mikä on energia?|energia|mitä energia on|energian säilyminen|liike-energia|potentiaalienergia=Kyky tehdä työtä. Liike-energia on ½ · m · v², potentiaalienergia m · g · h. Energia ei katoa, se vain siirtyy sohvalle.
 Mikä on Ohmin laki?|ohmin laki|jännite virta vastus|sähköopin kaava|resistanssi|volttia ampeeria=U = R · I: jännite on resistanssi kertaa virta. Teho on P = U · I.
 Mikä on valon nopeus?|valon nopeus|kuinka nopea valo on|paljonko on valonnopeus=Noin 300 000 kilometriä sekunnissa, tarkalleen 299 792 458 m/s. Auringosta tänne kahdeksan minuuttia ja parikymmentä sekuntia.
 Mikä on äänen nopeus?|äänen nopeus|kuinka nopeasti ääni kulkee=Ilmassa noin 340 m/s, vedessä yli nelinkertainen. Kylän huhu kulkee vielä nopeammin.
-Mitä e=mc2 tarkoittaa?|e=mc2|emc2|suhteellisuusteoria|einstein|einsteinin kaava=Massa ja energia ovat sama asia eri muodossa, ja c on valon nopeus. Albert Einstein esitti sen vuonna 1905.
+Mitä emc2 tarkoittaa?|e mc2|suhteellisuusteoria|einstein|einsteinin kaava=Massa ja energia ovat sama asia eri muodossa, ja c on valon nopeus. Albert Einstein esitti sen vuonna 1905.
 Mikä on atomi?|atomi|mistä atomi koostuu|protoni neutroni elektroni|elektroni=Aineen pieni rakennusosa: ytimessä protoneja ja neutroneja, ympärillä elektroneja. Enimmäkseen se on tyhjää, kuten jääkaappi perjantaina.
 Montako alkuainetta on?|alkuaineet|jaksollinen järjestelmä|kuinka monta alkuainetta|alkuaine=118 tunnettua. Kevyin on vety (H), kultaa merkitään Au, rautaa Fe ja hopeaa Ag.
 Mikä on veden kemiallinen kaava?|veden kaava|h2o|mistä vesi koostuu|suolan kaava|nacl=H₂O: kaksi vetyä ja yksi happi. Ruokasuola on NaCl, hiilidioksidi CO₂.

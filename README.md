@@ -16,7 +16,7 @@
   <img src="docs/kuvat/sininentie.webp" alt="Sininen tie ja isännän traktorimatka pelissä" width="19%">
 </p>
 
-<p align="center">Oikea kartta · Oikea kello · 17 radiokanavaa · Omat sisätilat · 8 puhelinpeliä · Kyläläiset puhuvat ääneen</p>
+<p align="center">Oikea kartta · Oikea kello · 17 radiokanavaa · Omat sisätilat · 8 puhelinpeliä kuudessa maailmassa · Oma pieni tekoäly · Kyläläiset puhuvat ääneen</p>
 
 ### Koko näytölle
 

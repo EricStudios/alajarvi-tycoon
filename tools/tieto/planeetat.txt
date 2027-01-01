@@ -1,0 +1,10 @@
+# nimi|englanniksi|halkaisija km|etäisyys auringosta milj. km|vuosi päivinä|vuorokausi tunteina|kuita|lämpötila °C
+Merkurius|Mercury|4879|58|88|1408|0|167
+Venus|Venus|12104|108|225|5832|0|464
+Maa|Earth|12756|150|365|24|1|15
+Mars|Mars|6792|228|687|25|2|-65
+Jupiter|Jupiter|142984|778|4331|10|97|-110
+Saturnus|Saturn|120536|1432|10747|11|274|-140
+Uranus|Uranus|51118|2867|30589|17|29|-195
+Neptunus|Neptune|49528|4515|59800|16|16|-200
+Pluto|Pluto|2376|5906|90560|153|5|-225

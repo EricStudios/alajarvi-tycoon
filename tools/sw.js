@@ -15,7 +15,8 @@ const talteen=async(p,h,r)=>{try{const m=await caches.open(RC);await m.put(avain
 const sivu=async u=>{const n=fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r}),v=await(await caches.open(YC)).match(JUURI);if(!v)return n;n.catch(()=>{});return Promise.race([n,new Promise((_,x)=>setTimeout(x,2500))]).catch(()=>v)};
 self.addEventListener('fetch',e=>{const q=e.request;if(q.method!=='GET'||!q.url.startsWith(JUURI)||q.headers.has('range'))return;const[p,o]=q.url.slice(JUURI.length).split('#')[0].split('?');
  if(q.mode==='navigate'&&(p===''||p==='index.html'))return e.respondWith(sivu(q.url));
- if(o&&/^(js|css)\//.test(p))return e.respondWith(caches.match(q.url).then(r=>r||fetch(q)));
+ // ChatKPT:n osat haetaan vasta, kun sovellus avataan, ja jäävät sitten talteen (sama polku kuin kuvilla)
+ if(o&&/^(js|css)\//.test(p)&&!HA[p])return e.respondWith(caches.match(q.url).then(r=>r||fetch(q)));
  const h=HA[p];if(h)e.respondWith(caches.open(RC).then(m=>m.match(avain(p,h))).then(r=>r||fetch(q).then(r=>{if(r.status===200){const k=r.clone();e.waitUntil(talteen(p,h,k))}return r})))});
 // peli pyytää avoimien kylien kartat talteen, kun se on ensin itse latautunut rauhassa
 self.addEventListener('message',e=>{const d=e.data;if(!d||d.t!=='kartat')return;e.waitUntil((async()=>{const m=await caches.open(RC);await erat(d.l.filter(p=>HA[p]),2,async p=>{try{if(!await m.match(avain(p,HA[p])))await talteen(p,HA[p],await hae(JUURI+p,HA[p]))}catch(e){}})})())});
