@@ -23,7 +23,7 @@ const st=()=>X().si||={n:0,u:0,t:null};G.si=st;
 G.siAuki=()=>G.auki('sini')&&S().reg>1;
 G.siAika=n=>Math.round((PY[n][3]==='l'?4:PY[n][2]/NOP)*3600);
 G.siHinta=n=>4+n;G.siPalk=n=>({k:12+n*2,m:3,mu:n===LN-1||n===PY.length-1?5:1,ark:n===LN-1?1:n===PY.length-1?2:-1});
-G.siHuom=()=>{const s=st();return G.siAuki()&&(s.u||!s.t&&s.n<PY.length&&S().kahvi>=G.siHinta(s.n))};G.siKm=()=>{const s=st();let k=0;for(let i=0;i<s.n+(s.u?1:0);i++)k+=PY[i][2];if(s.t&&s.n<PY.length)k+=Math.round(PY[s.n][2]*G.siOsa());return k};
+G.siMk=()=>{const s=st();return G.siAuki()&&(s.u||!s.t&&s.n<PY.length&&S().kahvi>=G.siHinta(s.n))?[(s.u?'perilla':'matka')+s.n]:[]};G.siKm=()=>{const s=st();let k=0;for(let i=0;i<s.n+(s.u?1:0);i++)k+=PY[i][2];if(s.t&&s.n<PY.length)k+=Math.round(PY[s.n][2]*G.siOsa());return k};
 G.siOsa=()=>{const t=st().t;return t?Math.max(0,Math.min(1,(now()-t.s)/(t.e-t.s))):0};
 G.siLahe=()=>{const s=st();if(!G.siAuki()||s.t||s.u||s.n>=PY.length||S().kahvi<G.siHinta(s.n))return null;S().kahvi-=G.siHinta(s.n);s.t={s:now(),e:now()+G.siAika(s.n)*1000};G.inc('siL');G.touch();return s.t};
 // kellon siirto taaksepäin ei nopeuta eikä jumita matkaa

@@ -80,5 +80,5 @@ const tark=()=>{const r=G.tuTark();if(!r)return 0;SND.play(r.ok?'saav':'hups');U
 let nx=0;const c0=U.calmTick;U.calmTick=()=>{if(U.quiet()&&G.tuOn()&&Date.now()>nx&&!$('#ilm')){const t=T();if(t.q){nx=Date.now()+45e3;return vah()}if(t.tkA&&t.tkA<=G.now()){nx=Date.now()+45e3;if(tark())return}}if(Date.now()>nx-15e3)c0&&c0()};
 // mittarin paikalle tulee kyltti, kun paikka on kiinni
 const m0=U.mit;U.mit=z=>kiin(z)?`<div class="btw mitt kii">${ic('construction',26)}<span class="g">Kiinni ${V(()=>G.clock(S().biz[z.id].kii||0))}</span>${btn('Avaa heti','tuAvaa:'+z.id,{c:'s'})}</div>`:m0(z);
-G.tuHuom=()=>{const t=T();return D.biz.some(kiin)||t.tkA&&G.tuAll()<.5||G.tuF(G.tuHeikko())<.3&&S().cash>G.tuCost(G.tuHeikko())*3};
+G.tuMk=()=>{const t=T(),h=G.tuHeikko();return[...D.biz.filter(kiin).map(z=>z.id),t.tkA&&G.tuAll()<.5&&'tarkastus',G.tuF(h)<.3&&S().cash>G.tuCost(h)*3&&'heikko'+h].filter(Boolean)};
 })(globalThis);
