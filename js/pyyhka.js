@@ -10,8 +10,8 @@ const kohde=U.pyyK=s=>{const p=U.pinta();
  if(p==='ikkuna')return U.ohiOk()?sulje($('#modal .mo'),U.ohi):null;
  if(p==='sisa')return s===1?sulje($('#sisa'),A.sisaX):null;
  if(p==='arkku')return $('#ark.loppu')?sulje($('#ark'),A.arkX):null;
- if(p==='puhelin'){const m=$('.phm');if(!m||m.classList.contains('gm')||$('.pal'))return null;
-  if(!m.classList.contains('hom')){const b=m.querySelector('.pbr button');return taka(m,()=>b&&b.isConnected?b.click():g.PHN.home())}
+ if(p==='puhelin'){const m=$('.phm');if(!m||m.classList.contains('gm')||m.classList.contains('muok')||$('.pal'))return null;
+  if(!m.classList.contains('hom')){const b=m.querySelector('[data-taka]')||m.querySelector('.pbr button');return taka(m,()=>b&&b.isConnected?b.click():g.PHN.home())}
   if(m.classList.contains('kan'))return taka(m,()=>g.PHN.home());const k=$('.ksv'),w=k?k.clientWidth:1,i=k?Math.round(k.scrollLeft/w):0,n=k?Math.round(k.scrollWidth/w):1;if(s===1&&!i)return sulje($('.phb'),U.phOff);if(s===-1&&i>=n-1)return null;return{n:s===1?'Edellinen sivu':'Seuraava sivu',i:'mobile-phone',f:()=>k.scrollTo({left:(i-s)*w,behavior:'smooth'})}}
  if(p==='lehti'){const t=U.tab,u=U.sub[t];if(s===1&&(t==='more'&&u!=='more'||t==='inv'))return taka($('#sheet'),()=>U.open('more','more'));const i=TAB.findIndex(q=>q[0]===(t==='inv'?'more':t)),q=taps(i,s);if(!q)return null;return{n:q[1],i:q[2],el:$('#sheet'),f:()=>q[0]==='map'?U.close():U.open(q[0]),veto:q[0]!=='map'&&q[0]!=='phone'}}
  if(p==='kartta'){if(U.sel)return sulje($('#dock'),()=>U.desel());if(s===1)return null;const q=taps(0,-1);return q?{n:q[1],i:q[2],f:()=>U.open(q[0])}:null}

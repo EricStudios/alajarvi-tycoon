@@ -20,7 +20,7 @@ O.paikat=[
 ['Lehtimäki','Mäkinen naapuri, joka liittyi Alajärveen 2009. Täällä on erityiskansanopisto, Valkealampi ja Suokonmäen torni.','torni'],
 ['Suokonmäki','Näkötornissa on 132 porrasta. Ylhäällä näkee kauas, alhaalla tuntee pohkeissa.','torni'],
 ['Valkealampi','Hiekka hohtaa vaaleana veden läpi. Talvella hiihdetään, kesällä uidaan ja syksyllä kävellään uutta luontopolkua.','jarvi'],
-['Lappajärvi','Euroopan suurin kraatterijärvi syntyi noin 76 miljoonaa vuotta sitten. Saaresta löytyy kärnäiittiä, iskussa sulanutta kiveä.','kivi'],
+['Lappajärvi','Euroopan suurin kraatterijärvi syntyi noin 78 miljoonaa vuotta sitten. Saaresta löytyy kärnäiittiä, iskussa sulanutta kiveä.','kivi'],
 ['Vimpeli','Suksia, pesäpalloa ja kalkkia. Kylä, josta Alajärvellä puhutaan hiljaa ja silmää iskien.','lumitie'],
 ['Kivijärvi','Noin tuhannen asukkaan kunta, jonka markkinoilla kiekuu kukko ja juhannuksena moottori.','kukko'],
 ['Kivijärven kellotapuli','Rakentaja Jaakko Kuorikoski oli tarinan mukaan alaikäinen, kun hän urakan sai. Tapuli seisoo yhä.','kirkko'],
