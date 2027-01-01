@@ -77,4 +77,4 @@ if __name__=='__main__':
     nm=sys.argv[1:]or list(T)
     with ThreadPoolExecutor(3) as ex:R=list(ex.map(go,[n for n in nm if n in T]))
     for r in R:print(*r)
-    p=C.OUT+'/pelit.json';d=json.load(open(p)) if os.path.exists(p) else {};d.update({n:L for n,L,_ in R if L!='VIRHE'});json.dump(d,open(p,'w'))
+    print(json.dumps({n:L for n,L,_ in R if L!='VIRHE'})) # silmukan pituudet tiedostoon js/puhpelit.js
