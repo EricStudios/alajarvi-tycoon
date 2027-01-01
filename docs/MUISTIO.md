@@ -215,7 +215,7 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Onnenpyörän osoitin ei peitä otsikkoa. Voimat-ikkuna kertoo, mitä voimat ovat.
 - Prosenttimerkki pysyy luvun kanssa samalla rivillä.
 
-## PR 9 – pienempi kyltti ja viisi arjen parannusta
+## PR 9 – pienempi kyltti ja viisi arjen parannusta (yhdistetty)
 
 **Kyltit kartalla**
 - Sinisen tien kyltti on noin kolmasosa entisestä, ja tienumerot pienenivät samassa suhteessa. Napautusalue on yhä sormen kokoinen.
@@ -233,6 +233,24 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Teksti "käy vain keskustassa" ei mene rahasumman päälle.
 - Pelin alusta aloittaminen jättää vanhan pelin varmuuskopioihin.
 
+## PR 10 – minipelit osuvat ja punaiset merkit lähtevät
+
+**Minipelit**
+- Napit toimivat siinä, missä ne näkyvät. Pelialue mitattiin ennen kesken avautumisanimaation, joten peli luuli ruutua pienemmäksi kuin se oli. Vika koski kaikkia kahdeksaa minipeliä, pahiten pizzaa ja kukkojahtia.
+- Pelialue mitataan uudelleen, jos ruudun koko muuttuu kesken pelin.
+- Pizzan täytenapit ovat leveämmät, niissä lukee täytteen nimi, ja valittu täyte muuttuu vihreäksi.
+- Alimmat napit ovat iPhonen kotipalkin yläpuolella.
+- Pienellä ruudulla pizzan kyltti, kupla ja aikapalkki eivät mene päällekkäin.
+- Hirvihyppy: lyhytkin napautus vie esteen yli.
+- Puhelinpelien nimi ja pisteet erottuvat yläpalkissa. Ennen ne olivat valkoista vaalealla.
+
+**Punaiset merkit**
+- Merkki tarkoittaa uutta, ja se lähtee, kun sivun on katsonut. Sama sääntö on alapalkissa, Lisää-sivulla, kylien välilehdissä ja postilaatikossa.
+- Väki-napin ykkönen tuli johtajista, jotka saattoi palkata jo ennen kuin Johtajat-sivu aukesi. Nyt merkki syttyy vasta, kun sivu on auki, ja numero näkyy myös Johtajat-välilehdessä. Uuden johtajan kortissa lukee Uusi.
+- Yritykset-sivulla numero näkyy sen kylän välilehdessä, jossa uusi parannus on.
+- Lisää-sivun huutomerkki jää ruutuun, kunnes palkinto on nostettu, mutta alapalkin numero lähtee heti.
+- Tarrakorttien tuplat näkyvät muodossa ×3 eivätkä näytä ilmoituksilta.
+
 ## Ideat jonossa
 - Postikortin voi lähettää kyläläiselle, joka vastaa
 - Oma radiokanava, jonka soittolistan pelaaja kokoaa
@@ -247,6 +265,8 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Uusi merkki lisätään tiedostoon `js/symbolit.js`. Ääriviivan väri tulee muuttujasta `--ik` ja vaalea reuna muuttujasta `--tr`.
 - Tienumerot tulevat tiedostosta `js/tielinjat.js`, jonka `tools/pack_tiet.py` tekee OpenStreetMapin ja Overturen aineistosta.
 - `tools/build_web.py` tekee sivulle myös tiedostot `sw.js` (netittä pelaaminen) ja `versio.json` (uuden version huomaaminen). Jos netittä pelaaminen joskus sotkee jotain, kirjoita tiedostoon `versio.json` lisäksi `"sw":0`, niin pelit poistavat sen itse.
+- Punaiset merkit ovat tiedostossa `js/merkit.js`. Uusi merkki lisätään tauluun `RY` ja sen sivu tauluun `PAGE`. Älä näytä merkkiä, jota pelaaja ei saa pois.
+- Piirtoalueen koko luetaan aina arvoista `clientWidth` ja `clientHeight`. `getBoundingClientRect` antaa väärän koon, jos ikkuna on vielä avautumassa.
 - Mitä uutta -ikkunan teksti on tiedostossa `js/talteen.js`. Nosta samalla lukua `UN`, niin rivi näkyy taas kaikille.
 - Ei rakennusvaihetta: `index.html` lataa tiedostot `js/`-kansiosta järjestyksessä.
 - Äänet: `audio/music` pelin kappaleet, `audio/radio` radion musiikki ja puhe, `audio/puhe` puhelut, `audio/soitto` soitto- ja ilmoitusäänet, `audio/ads` mainokset.
