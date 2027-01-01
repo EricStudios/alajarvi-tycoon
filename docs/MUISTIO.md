@@ -251,7 +251,24 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Lisää-sivun huutomerkki jää ruutuun, kunnes palkinto on nostettu, mutta alapalkin numero lähtee heti.
 - Tarrakorttien tuplat näkyvät muodossa ×3 eivätkä näytä ilmoituksilta.
 
-## PR 11 – sisätilat, kovat kelit, varkaat ja puhuvat kyläläiset
+## PR 11 – sisätilat, kovat kelit, varkaat, viisaampi ChatKPT ja uudet puhelinpelit
+
+**ChatKPT ymmärtää**
+- Sovellus tuntee 583 yleistä kysymystä ja yli 3 000 tapaa kysyä ne: jutustelua, tunteita, ruokaa, koulua, tiedettä, Suomea, arkea ja hupsuttelua.
+- Se korjaa itse kirjoitusvirheet, puhekielen, puuttuvat pisteet, oudot välit, hymiöt ja toistuvat kirjaimet.
+- Jokaiselle tulkinnalle lasketaan todennäköisyys. Yli 72 prosentin varmuudella se vastaa suoraan, 15–72 prosentilla se kysyy ”Tarkoititko tätä?” ja alle sen se myöntää, ettei ymmärtänyt.
+- Myös vastaus tulkitaan: joo, juu, emmä, ehkä, ”se toinen” ja monta muuta. Kun pelaaja vahvistaa arvauksen, sovellus muistaa sen ja vastaa ensi kerralla suoraan.
+- Se osaa laskut, prosentit, yksiköt, päivämäärät ja kysymykset omasta pelistä, esimerkiksi mihin rahat kannattaa laittaa.
+- Aiheet-sivulla näkyy, montako kysymystä on löytynyt. Rajoilta 10–500 saa kahvia ja muikkuja.
+- Ristinolla, kivi-paperi-sakset, luvun arvaus, 18 arvoitusta, vitsejä, tarinoita ja runoja.
+- Jos viesti kertoo hädästä, sovellus antaa oikean auttavan numeron eikä vitsaile. Mitään viestejä ei lähetetä puhelimesta.
+
+**Puhelinpelit uusiksi**
+- Kaikissa kahdeksassa pelissä on nyt tauko, tähdet ja ennätys näkyvissä pelin aikana sekä lopussa tieto, paljonko seuraavaan tähteen puuttuu.
+- Muikkumato liukuu, kultamuikku antaa viisi pistettä ja kiviä ilmestyy. Kukkolennossa kerätään munkkeja, ja päivä vaihtuu yöksi. Munkkitorni nousee kylästä tähtiin. Hirvihypyssä on mustikoita ja kilometritauluja.
+- Pullapari on aikapeli, jossa pöydät suurenevat. Koiraspotissa on putki ja kultakoira. Angry Pigsissä on kolme erilaista possua ja räjähtävä laatikko. Pulla 2048:ssa saa perua yhden siirron.
+- Päivän peli vaihtuu joka päivä ja maksaa kerran tuplana.
+- Jokaisella pelillä on oma kappale, joka kiihtyy pisteiden mukana. Kolme tähteä tuo kappaleen soittoääneksi.
 
 **Sisätilat (taso 7, paikka tasolla 10)**
 - Rakennuksen kortissa on nappi Sisätilat. Huoneessa työntekijä seisoo tiskin takana, ja asiakkaat tulevat ovesta, jonottavat, ostavat ja käyttävät esineitä: istuvat sohvalla, laulavat lavalla, lämmittelevät uunilla.
@@ -313,6 +330,8 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Sää ja varkaat: säännöt `js/saa.js` ja `js/varas.js`, näkymä `js/vahti.js`. Kokeilu konsolissa: `GAME.saaTesti('lumi',1)` ja `GAME.varTesti()`.
 - Puhe: `js/puhe.js` kerää repliikit, ja erillinen puheohjelma (ei tässä repossa) puhuu ne ja kokoaa paketit `audio/puhe/k*.mp3`. Jos repliikin tekstiä muuttaa, se pitää puhua uudestaan. Ilman ääntä teksti näkyy silti.
 - Kylän kassarivi ja ”Mene ensin” -napit ovat tiedostossa `js/paikalla.js`. `U.muuKy(r)` kertoo, onko kylä muu kuin se, jossa ollaan.
+- ChatKPT: kysymykset ja vastaukset ovat tiedostoissa `js/kpttieto*.js`, muoto `Kysymys|muoto|muoto=vastaus//vastaus`. Päättely on tiedostossa `js/paattely.js` ja näkymä tiedostossa `js/kpt.js`. Kun lisäät kysymyksiä, aja `node tools/testaa_kpt.js` ja tarvittaessa `tools/kalibroi.js`, joka laskee todennäköisyyden kertoimet `P.KK` uudestaan.
+- Puhelinpelit ovat tiedostossa `js/puhpelit.js`. Yhteinen runko antaa pelille olion `o`: pisteet `add`, hiukkaset `fx`, teksti `fl`, tärinä `sh` ja loppu `end`. Kappaleet tekee `tools/make_pelimusa.py`.
 - Ei rakennusvaihetta: `index.html` lataa tiedostot `js/`-kansiosta järjestyksessä.
 - Äänet: `audio/music` pelin kappaleet, `audio/radio` radion musiikki ja puhe, `audio/puhe` puhelut, `audio/soitto` soitto- ja ilmoitusäänet, `audio/ads` mainokset.
 - Oikeita uutisia ja faktoja on vain ALE Uutisissa, tietovisassa ja Lakeus-sovelluksessa, ja niissä näkyy lähde. Lisäksi mainoksissa ja vaatteissa on oikeita paikallisia yrityksiä. Kaikki muu on keksittyä.
