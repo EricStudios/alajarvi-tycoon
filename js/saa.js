@@ -9,9 +9,15 @@ const has=s=>{let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCo
 const SA=G.SAAT={pouta:['Poutaa','sun',0,.1],pilvi:['Pilvistä','cloud',0,0],sade:['Sadetta','cloud-with-rain',.1,-.05],lumi:['Lumisadetta','snowflake',.08,0],tuuli:['Tuulista','maple-leaf',.05,0],sumu:['Sumua','cloud',.03,0]};
 const KA={t:['lumi','lumi','pilvi','pilvi','pouta','tuuli'],k:['pouta','pouta','pilvi','sade','tuuli','sumu'],s:['pouta','pouta','pouta','pilvi','sade','pouta'],h:['sade','sade','pilvi','tuuli','sumu','pouta']};
 const ULKO={tila:1,matka:1,lava:1,kauppa:0,ruoka:0,paja:0,koulu:0,museo:0};
-G.saaOn=(t=now())=>{const d=new Date(t),L=KA[G.kausiOik()];return L[has(d.getFullYear()+'/'+d.getMonth()+'/'+d.getDate()+'/'+(d.getHours()/3|0))*L.length|0]};
-G.saaNyt=()=>{const c=X().saa&&X().saa.c;return c&&c.v?({ukkonen:'sade',rae:'sade',vesi:'sade',lumi:'lumi',pakkanen:'pouta',helle:'pouta',myrsky:'tuuli'})[c.l]:G.saaOn()};
-G.saaX=z=>{if(!G.auki('saa'))return 1;const q=SA[G.saaNyt()];return 1+q[ULKO[G.alaOf(z)]?3:2]};
+// Alajärven kylissä on sama sää, kauempana omansa
+const VY=['','','','','/l','/k','/a','/s'],pvK=d=>d.getFullYear()+'/'+d.getMonth()+'/'+d.getDate();
+G.saaOn=(t=now(),r=S().cur)=>{const d=new Date(t),L=KA[G.kausiOik()];return L[has(pvK(d)+'/'+(d.getHours()/3|0)+VY[r])*L.length|0]};
+// pelin oman sään luvut: asteet, pilvet (%), tuuli (m/s) ja sade (mm tunnissa)
+const KKA=[-7,-7,-3,3,9,14,16,14,9,4,-1,-5];
+G.saaOma=(t=now(),r=S().cur)=>{const d=new Date(t),h=d.getHours(),l=(G.saaPohja||G.saaOn)(t,r),k=KKA[d.getMonth()],kv=e=>has('as'+pvK(e))*.7+has('as'+pvK(e)+VY[r]+'a')*.3,u=(h-12)/24,n=kv(d)*(1-Math.abs(u))+kv(new Date(t+Math.sign(u)*864e5))*Math.abs(u),q=has('tu'+pvK(d)+'/'+(h/3|0)+r),a=k+(n-.5)*(k<0?14:9)+Math.sin((h-9)/24*6.283)*(k<2?1.5:4.5)+(l==='pouta'?(k<0?-4:2):l==='sade'?-1:0)-(r===4?1:0)+(r===7?1:0)+(has('pa'+r)-.5);
+ return{l,a:Math.round(l==='lumi'?Math.min(0,a):l==='sade'?Math.max(1,a):a),p:l==='pouta'?q*30|0:60+q*40|0,w:Math.round(l==='tuuli'?8+q*5:1+q*5),s:l==='sade'?+(.4+q*3).toFixed(1):l==='lumi'?+(.3+q*1.5).toFixed(1):0}};
+G.saaNyt=(r=S().cur)=>{const c=X().saa&&X().saa.c;return c&&c.v&&(c.r===undefined||c.r===r)?({ukkonen:'sade',rae:'sade',vesi:'sade',lumi:'lumi',pakkanen:'pouta',helle:'pouta',myrsky:'tuuli'})[c.l]:G.saaOn(now(),r)};
+G.saaX=z=>{if(!G.auki('saa'))return 1;const q=SA[G.saaNyt(z.r)];return 1+q[ULKO[G.alaOf(z)]?3:2]};
 // ---------- kovat kelit: [nimi, kuvake, kaudet, varoitus ääneen, mitä käy, paljonko palovaaraa, jälki] ----------
 const KE=G.KELIT={
 ukkonen:['Ukkonen','high-voltage','s','Radio Alajärvi tässä, hei. Ukkonen lähestyy. Ottakaa pyykit sisään, ja koira myös.',.5,['Salama osui. Sulaketaulu sanoi poks.','Salama kiersi katon ja otti vain television.']],

@@ -345,7 +345,7 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Yli 10 000 sekoitettua ja väärin kirjoitettua viestiä: mikään ei kaadu. 940 kysymystä kuuden eri aiheen jälkeen: uusi kysymys ei sekoitu vanhaan.
 - Valuutat, junat ja revontulet kokeiltiin oikeilla palveluilla selaimessa. Sää ja Wikipedia kokeiltiin mallivastauksilla, koska ne rajoittivat testikonetta.
 
-## PR 13 – etusivu puhelimelle, ChatKPT:n keskustelut, Klaude ja oma kotinäyttö
+## PR 13 – etusivu puhelimelle, ChatKPT:n keskustelut, Klaude ja oma kotinäyttö (yhdistetty)
 
 **GitHubin etusivu**
 - Tehty puhelimelle: iso Pelaa-nappi heti alussa, oikeat kuvat pelin alusta ja vähän tekstiä. Ei paljasta pelin loppupuolta.
@@ -370,6 +370,49 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Tarrapussit voi näpytellä auki napauttamalla mihin vain tai pitämällä pohjassa. Kun kaikki on avattu, ikkuna sulkeutuu kahdessa sekunnissa ja kertoo siitä.
 - EricStudios-alku: logo kootaan paloista ja väistyy pyyhkäisten.
 - Noin kolmannes radion puheesta ja videomainoksista on oikeasti hyödyllistä. Kaksitoista tietoiskua, joiden lähde lukee lisätiedoissa. Niistä ei osteta mitään.
+
+## PR 14 – valtuusto, jossa on järkeä, ja oikea sää joka kylään
+
+**Valtuuston kokous**
+- Vanhat 28 satiiriaihetta ovat poissa. Niihin ei voinut vastata oikein, koska äänestys oli arpa.
+- Nyt jokaisessa asiassa on selvä kysymys, kaksi taustatietoa ja napeissa se, mitä kyllä ja ei tarkoittavat. Pelaaja arvaa, miten Alajärvellä päätettäisiin.
+- Asioita on 61 ja aiheita 49. 29 asiaa perustuu oikeisiin päätöksiin tai sääntöihin, ja lähde lukee tuloksessa. Loput ovat keksittyjä, ja niissä lukee ”Tulos on pelin arvio”. Jos oikean päätöksen äänimäärä ei ole tiedossa, sekin sanotaan.
+- Monesta aiheesta on kaksi tai kolme versiota, joissa oikea vastaus vaihtuu. Siksi pitää lukea taustat eikä muistaa vastausta.
+- Oikein: tyytyväisyys nousee ja saa 10 kahvia, joka kolmas oikea putkeen tuo tarrapussin. Väärin: tyytyväisyys laskee. Jokaisen kokouksen jälkeen kerrotaan, miksi niin kävi.
+- Yhdeksän peukalosääntöä kertyy pöytäkirjaan. Ne auttavat seuraavissa kokouksissa.
+- ”Kuuntele kylää” maksaa 5 kahvia ja kertoo, mitä kylällä sanotaan.
+
+**Oikea sää joka kylään**
+- Peli hakee tasolta 8 alkaen sään kahdeksaan oikeaan paikkaan yhdellä haulla, enintään kahden tunnin välein. Kytkin on sivulla Sää ja vartiointi. Pelaajasta ei lähetetä tietoja.
+- Sää vaikuttaa vain sen kylän paikkoihin. Myös kova keli iskee nyt vain omaan kylään.
+- Sää näkyy kellon vieressä, matkustusikkunassa ja sääsivulla.
+- Myyntiauto: katso ennuste ja lähetä tavarat kylään, jossa niille on paras sää. Auto on perillä 2–3 tunnin päästä, ja tulos lasketaan silloisesta säästä.
+- Sääveikkaus: montako astetta on kello 12. Tarkistetaan oikeasta säästä.
+- Ilman verkkoa kaikki toimii pelin omalla säällä, joka on nyt eri kylissä erilainen.
+
+**ChatKPT ja Klaude**
+- Sivupalkki romahti, kun keskustelun poisti, ja ”Kumoa” jäi palkin alle. Syy oli kahdessa paikassa käytetty tyyliluokan nimi. `tools/luokat.py` tarkistaa nyt myös kansion `js/kpt/`.
+
+**Selkeyttä**
+- Kunta: veron vaikutus ja kunnan kerroin omilla riveillään, ja palveluista kerrotaan, mitä ne tekevät. Mieliala on nyt kaikkialla tyytyväisyys.
+- Turvallisuus: ”Riski: Hyvä” on nyt ”Suojaus: Hyvä”. Pätevyyskorteissa lukee leimat, ja päiväputkessa ”2 pussia” eikä ”2×”.
+
+**Valtuuston lähteet**
+- Tulovero 9,1 %: https://www.jarviseudunsanomat.fi/arkisto/2025/10/30/alajarven-keskustaan-halutaan-avantouintipaikka/ ja https://alajarvi.fi/ajankohtaista/alajarven-talousarvio-2026-ja-taloussuunnitelma-2027-2028/
+- Vimpeli: https://yle.fi/a/3-8836411, Ähtäri: https://yle.fi/t/18-193080/fi
+- Valtuuston koko: https://www.jarviseudunsanomat.fi/arkisto/2024/11/26/alajarven-valtuusto-hyvaksyi-talousarvion-sopuisasti/
+- Uusikylän koulu: https://yle.fi/a/3-11086793, Ylikylän koulu: https://yle.fi/a/3-11756312
+- Geopark: https://www.jarviseudunsanomat.fi/arkisto/2025/10/22/alajarvi-evasi-kraatterijarvi-geoparkin-lisamaararahan/
+- Vauvabonus ja yli 75-vuotiaiden uinti: https://www.jarviseudunsanomat.fi/arkisto/2026/04/24/jpyp-selvitti-uudelle-vastaanottohallille-ei-ole-tarvetta-alajarvella/
+- Pihojen auraus: https://www.jarviseudunsanomat.fi/arkisto/2025/04/25/alajarvella-vastattiin-valtuustoaloitteeseen-pihojen-ja-pihateiden-auraus-kuuluu-asukkaan-vastuulle/
+- Tuulivoimakaava: https://alajarvi.fi/ajankohtaista/kaavoituskatsaus-2026/, datakeskustontit: https://www.jarviseudunsanomat.fi/avainsanat/kaupunginvaltuusto/
+- Koulukeskuksen paloilmoitin: https://www.jarviseudunsanomat.fi/arkisto/2026/09/30/valtuusto-myonsi-lisamaararahoja-alajarvella/
+- Vesimaksut: https://www.jarviseudunsanomat.fi/arkisto/2024/05/28/kraatterijarvi-geoparkin-palvelusopimus-jai-poydalle-alajarvella/
+- Kotihoidon kuntalisä: https://www.jarviseudunsanomat.fi/arkisto/2022/11/28/kotihoidon-kuntalisa-ei-saanut-kannatusta-alajarven-sivistyslautakunnassa/, omaishoitajat: https://www.jarviseudunsanomat.fi/arkisto/2022/05/30/omaishoitajat-maksutta-uimaan/
+- Kesätyötuki: https://alajarvi.fi/tyo-ja-yrittajyys/tyollistamista-tukevat-palvelut/nuorten-kesatyopaikkatuki/, yksityistiet: https://alajarvi.fi/asuminen-ja-ymparisto/kadut-ja-puistot/yksityistiet/
+- Tonttihuutokauppa: https://www.jarviseudunsanomat.fi/arkisto/2025/08/18/alajarven-ensimmainen-tonttihuutokauppa-onnistui-loistavasti-kullanmutka-ja-kanaharju-kiinnostivat-laajasti/, ”Väärä suunta”: https://yle.fi/a/74-20173664
+- Vesijumppa: https://www.jarviseudunsanomat.fi/arkisto/2025/04/26/valtuutetut-toivoivat-lisaa-vesijumppaa-muiden-kayttajien-palaute-evaa-toiveen/, Paavolan koulu: https://www.jarviseudunsanomat.fi/arkisto/2024/04/09/paavolan-koulun-suunnitteluun-lisamaararahaa/
+- Pohjahinta: https://www.jarviseudunsanomat.fi/arkisto/2020/04/27/kuntajakoselvitykseen-lahdosta-tapara-aanestys/, Posti: https://yle.fi/a/74-20095525
 
 ## Ideat jonossa
 - Pörssisähkön hinta ChatKPT:lle. Kokeiltiin, mutta porssisahko.net ei salli hakuja selaimesta (CORS), joten se jätettiin pois.
@@ -403,7 +446,8 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Kotinäytön paikat ovat tallennuksessa `ph.koti`: `p` on sovellus ja sen `[sivu, kohta]`, `d` alarivi. Koodi on tiedostossa `js/puhelin.js`.
 - Tietoiskut ovat tiedostossa `js/asiaa.js`. Jos lauseita muuttaa, ne pitää puhua uudestaan erillisellä puheohjelmalla. Päivän mainosten jako on funktiossa `U.adSet` (`js/stage.js`).
 - Nettihaut ovat tiedostossa `js/kpt/netti.js`: `KPTN.tunnista` päättää, mistä haetaan, ja jokaisella lähteellä on oma funktio. Uusi lähde tarvitsee luvan selaimelta (CORS) ja lisenssin, joka sallii käytön. Testivastaukset eivät hae oikeaa nettiä.
-- Oikean Alajärven sää on tiedostossa `js/oikeasaa.js`. `GAME.oikeaSaa()` palauttaa sään ja `GAME.revo()` revontulien voimakkuuden 0–1.
+- Oikea sää on tiedostossa `js/oikeasaa.js`. `GAME.saaLuku(aika,alue)` antaa asteet, pilvet, tuulen ja sateen, ja `o` kertoo, onko luku oikea vai pelin oma. `GAME.revo()` on revontulien voimakkuus 0–1. Myyntiauto ja sääveikkaus ovat tiedostossa `js/saatyo.js`.
+- Valtuuston asiat ovat tiedostossa `js/valtuusto.js`. Uusi asia on yksi rivi taulussa `A`. Aja sen jälkeen `node tools/testaa_valtuusto.js`. Tunnusta ei saa muuttaa, koska pöytäkirja viittaa siihen. Oikeaan asiaan tarvitaan lähde, eikä ihmisten nimiä mainita.
 - Puhelinpelit ovat tiedostossa `js/puhpelit.js`. Yhteinen runko antaa pelille olion `o`: pisteet `add`, hiukkaset `fx`, teksti `fl`, tärinä `sh` ja loppu `end`. Kappaleet tekee `tools/make_pelimusa.py`. Maailmat (taivas, maasto, ilma, hatut) piirtää `js/maailmat.js`: `o.w` on maailman numero 0–5, ja `o.taso()` siirtyy seuraavaan.
 - Kylän ennätykset ja maailmojen taustakuvat ovat tiedostossa `js/ennatys.js`. Kilpailijoiden tulokset lasketaan tähtien rajoista, joten ne muuttuvat, jos rajat muuttuvat.
 - Ei rakennusvaihetta: `index.html` lataa tiedostot `js/`-kansiosta järjestyksessä.
