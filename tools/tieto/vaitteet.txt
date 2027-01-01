@@ -1,0 +1,172 @@
+# 1 totta, 0 tarua|väite|claim|selitys|explanation
+0|Kiinan muuri näkyy kuusta|The Great Wall of China is visible from the Moon|Muuri on pitkä mutta kapea. Kuusta ei erota yhtään ihmisen rakennusta paljain silmin.|It is long but narrow. No single building can be seen from the Moon with the naked eye.
+0|Ihminen käyttää vain 10 prosenttia aivoistaan|We only use ten percent of our brain|Aivokuvissa lähes koko aivot ovat töissä vuorokauden aikana.|Brain scans show that almost all of it works during a day.
+0|Salama ei iske kahdesti samaan paikkaan|Lightning never strikes the same place twice|Korkeisiin paikkoihin se iskee monta kertaa vuodessa.|Tall places get hit many times a year.
+0|Kultakalalla on kolmen sekunnin muisti|A goldfish has a three second memory|Kokeissa kultakala muistaa asioita kuukausia.|In tests goldfish remember things for months.
+0|Härkä vihaa punaista väriä|Bulls hate the color red|Härkä ei juuri erota punaista. Se reagoi vaatteen liikkeeseen.|Bulls barely see red. They react to the movement.
+0|Strutsi työntää pään hiekkaan pelätessään|Ostriches bury their heads in the sand|Se kumartuu kääntämään muniaan tai painaa pään maata vasten.|It bends down to turn its eggs.
+0|Lepakot ovat sokeita|Bats are blind|Kaikki lepakot näkevät, ja lisäksi moni kaikuluotaa.|All bats can see, and many also use echolocation.
+0|Napoleon oli lyhyt|Napoleon was short|Hän oli noin 169-senttinen, aikansa keskimittaa.|He was about 169 cm, average for his time.
+0|Viikingeillä oli sarvikypärät|Vikings wore horned helmets|Sarvet keksittiin oopperan puvustukseen 1800-luvulla.|The horns were invented for opera costumes in the 1800s.
+0|Einstein reputti matematiikan|Einstein failed math|Hän osasi differentiaalilaskentaa jo noin 15-vuotiaana.|He knew calculus by about the age of 15.
+0|Sokeri tekee lapsista ylivilkkaita|Sugar makes kids hyperactive|Sokkokokeissa yhteyttä ei ole löytynyt. Juhlat kyllä vilkastuttavat.|Blind tests found no link. Parties do the job.
+0|Purukumi pysyy vatsassa seitsemän vuotta|Swallowed gum stays in your stomach for seven years|Se kulkee läpi muutamassa päivässä.|It passes through in a few days.
+0|Rystysten naksuttelu aiheuttaa nivelrikon|Cracking your knuckles causes arthritis|Ääni tulee kaasukuplasta nivelnesteessä. Yhteyttä nivelrikkoon ei ole löydetty.|The sound is a gas bubble. No link to arthritis has been found.
+0|Porkkana parantaa näköä pimeässä|Carrots improve your night vision|A-vitamiinin puute heikentää hämäränäköä, mutta lisäporkkana ei anna yönäköä.|Lack of vitamin A harms it, but extra carrots do not give night vision.
+0|Kynnet ja hiukset kasvavat kuoleman jälkeen|Nails and hair grow after death|Iho kuivuu ja vetäytyy, siksi siltä näyttää.|The skin dries and shrinks, so it only looks like it.
+0|Maapallo on litteä|The Earth is flat|Maa on navoiltaan hieman litistynyt pallo. Sen näkee jo laivan häviämisestä horisonttiin.|The Earth is a slightly flattened ball.
+0|Kuulento oli lavastettu|The Moon landing was faked|Kuusta tuotiin 382 kiloa kiveä, ja peilit heijastavat laseria sieltä yhä.|382 kilos of rock came back, and the mirrors there still reflect lasers.
+0|Rokotteet aiheuttavat autismia|Vaccines cause autism|Väite perustui vilpilliseen tutkimukseen, joka on vedetty pois. Miljoonien lasten aineistoissa yhteyttä ei ole.|It was based on a fraudulent study that was retracted. Data on millions of children show no link.
+0|Kylmä ilma aiheuttaa flunssan|Cold weather causes colds|Flunssan aiheuttaa virus. Talvella ollaan tiiviimmin sisällä.|Viruses do. In winter we just sit closer together indoors.
+0|Aurinko kiertää maata|The Sun orbits the Earth|Maa kiertää aurinkoa kerran vuodessa.|The Earth goes around the Sun once a year.
+0|Aurinko on keltainen|The Sun is yellow|Avaruudesta katsottuna aurinko on valkoinen.|Seen from space it is white.
+0|Sydney on Australian pääkaupunki|Sydney is the capital of Australia|Pääkaupunki on Canberra.|The capital is Canberra.
+0|Toronto on Kanadan pääkaupunki|Toronto is the capital of Canada|Pääkaupunki on Ottawa.|The capital is Ottawa.
+0|Istanbul on Turkin pääkaupunki|Istanbul is the capital of Turkey|Pääkaupunki on Ankara.|The capital is Ankara.
+0|Rio de Janeiro on Brasilian pääkaupunki|Rio is the capital of Brazil|Pääkaupunki on Brasília.|The capital is Brasília.
+0|New York on Yhdysvaltain pääkaupunki|New York is the capital of the USA|Pääkaupunki on Washington, D.C.|The capital is Washington, D.C.
+0|Karhu nukkuu talvihorrosta|Bears truly hibernate|Karhu nukkuu talviunta, jossa lämpö laskee vain vähän. Siili horrostaa oikeasti.|A bear sleeps lightly in winter. A hedgehog truly hibernates.
+0|Siilille pitää antaa maitoa|You should give milk to hedgehogs|Siili ei siedä laktoosia. Vettä ja kissanruokaa.|They cannot digest lactose. Give water and cat food.
+0|Hämähäkki on hyönteinen|A spider is an insect|Hämähäkillä on kahdeksan jalkaa, hyönteisellä kuusi.|Spiders have eight legs, insects six.
+0|Valas on kala|A whale is a fish|Valas on nisäkäs: se hengittää ilmaa ja imettää.|A whale is a mammal.
+0|Banaani kasvaa puussa|Bananas grow on trees|Banaanikasvi on jättiläismäinen ruoho.|The banana plant is a giant herb.
+0|Tomaatti on vihannes|A tomato is a vegetable|Kasvitieteessä tomaatti on marja. Keittiössä saa olla vihannes.|Botanically it is a berry. In the kitchen it may be a vegetable.
+1|Banaani on kasvitieteellisesti marja|A banana is botanically a berry|Ja mansikka ei ole.|And a strawberry is not.
+0|Mansikka on marja|A strawberry is a berry|Kasvitieteellisesti mansikka on epähedelmä: pikkuiset pähkylät pinnalla ovat hedelmät.|Botanically it is an accessory fruit.
+1|Hunaja ei pilaannu|Honey never spoils|Egyptin haudoista on löydetty tuhansia vuosia vanhaa hunajaa.|Honey thousands of years old has been found in Egyptian tombs.
+1|Mustekalalla on kolme sydäntä|An octopus has three hearts|Ja sininen veri.|And blue blood.
+1|Vesi voi olla yhtä aikaa jäänä, vetenä ja höyrynä|Water can boil and freeze at the same time|Kolmoispisteessä, 0,01 asteessa ja hyvin pienessä paineessa.|At the triple point, 0.01 °C and very low pressure.
+1|Venuksen päivä on pidempi kuin sen vuosi|A day on Venus is longer than its year|Pyörähdys kestää 243 Maan päivää ja kierros auringon ympäri 225.|It spins once in 243 Earth days and orbits in 225.
+1|Kleopatra eli lähempänä kuulentoa kuin pyramidien rakentamista|Cleopatra lived closer to the Moon landing than to the building of the pyramids|Pyramidit noin 2560 eaa., Kleopatra kuoli 30 eaa., kuuhun 1969.|Pyramids about 2560 BC, Cleopatra died 30 BC, Moon 1969.
+1|Oxfordin yliopisto on vanhempi kuin atsteekkien valtakunta|Oxford University is older than the Aztec Empire|Opetusta oli jo 1096, Tenochtitlan perustettiin 1325.|Teaching began by 1096, Tenochtitlan was founded in 1325.
+1|Hait ovat vanhempia kuin puut|Sharks are older than trees|Haita oli jo yli 400 miljoonaa vuotta sitten, puita noin 385.|Sharks over 400 million years ago, trees about 385.
+1|Skotlannin kansalliseläin on yksisarvinen|The national animal of Scotland is the unicorn|Se on ollut vaakunassa 1100-luvulta lähtien.|It has been in heraldry since the 1100s.
+1|Jääkarhun iho on musta|Polar bears have black skin|Karvat ovat läpinäkyviä ja näyttävät valkoisilta.|The fur is see-through and looks white.
+1|Flamingo on vaaleanpunainen ruokansa takia|Flamingos are pink because of their food|Väri tulee levistä ja äyriäisistä.|The colour comes from algae and shrimp.
+1|Kirahvilla ja ihmisellä on yhtä monta kaulanikamaa|Giraffes and humans have the same number of neck bones|Seitsemän kummallakin.|Seven each.
+1|Norsu ei osaa hypätä|Elephants cannot jump|Ne ovat liian painavia, eikä kaikkia jalkoja saa irti maasta.|They are too heavy.
+1|Kolibri osaa lentää taaksepäin|Hummingbirds can fly backwards|Se on ainoa lintu, joka tekee sen kunnolla.|The only bird that really can.
+1|Urosmerihevonen synnyttää poikaset|Male seahorses give birth|Naaras laskee munat uroksen pussiin.|The female lays the eggs in his pouch.
+1|Koala nukkuu noin 20 tuntia päivässä|Koalas sleep about 20 hours a day|Eukalyptus on huonoa polttoainetta.|Eucalyptus is poor fuel.
+1|Delfiini nukkuu puolet aivoista kerrallaan|Dolphins sleep with half their brain at a time|Toinen puoli muistaa hengittää.|The other half remembers to breathe.
+1|Suomessa on yli kolme miljoonaa saunaa|Finland has over three million saunas|Saunoja arvioidaan olevan yli kolme miljoonaa.|The estimate is over three million for 5.6 million people.
+1|Suomi on maailman onnellisin maa|Finland is the happiest country in the world|YK:n onnellisuusraportissa ykkönen joka vuosi 2018–2025.|Number one in the World Happiness Report every year from 2018 to 2025.
+1|Suomalaiset juovat eniten kahvia maailmassa|Finns drink the most coffee in the world|Noin 10–12 kiloa henkeä kohti vuodessa.|About 10–12 kilos per person a year.
+1|Suomessa on yli 180000 järveä|Finland has over 180000 lakes|187 888, kun yli 500 neliömetrin lammet lasketaan.|187,888 when ponds over 500 square metres count.
+1|Linux on suomalaisen kehittämä|Linux was created by a Finn|Linus Torvalds aloitti sen Helsingissä 1991.|Linus Torvalds started it in Helsinki in 1991.
+1|Tekstiviestin keksi suomalainen|A Finn invented the text message|Matti Makkosta kutsutaan tekstiviestin isäksi, vaikka hän korosti ryhmätyötä.|Matti Makkonen is called the father of SMS, though he stressed the team.
+1|Molotovin cocktail on suomalaisten nimeämä|Finns named the Molotov cocktail|Nimi syntyi talvisodassa pilkkana Molotoville.|The name was born in the Winter War to mock Molotov.
+1|Suomi maksoi sotakorvauksensa loppuun|Finland paid its war reparations in full|Viimeinen juna lähti syyskuussa 1952.|The last train left in September 1952.
+1|Ruisleipä on Suomen kansallisruoka|Rye bread is the national food of Finland|Se voitti äänestyksen 2017.|It won the vote in 2017.
+0|Suomi on osa Skandinaviaa|Finland is part of Scandinavia|Suomi on Pohjoismaa. Skandinaviaan luetaan yleensä Ruotsi, Norja ja Tanska.|Finland is a Nordic country. Scandinavia usually means Sweden, Norway and Denmark.
+0|Suomessa jääkarhut kävelevät kaduilla|Polar bears walk the streets in Finland|Suomessa ei ole villejä jääkarhuja. Hirvi voi kyllä kävellä.|There are no wild polar bears in Finland. A moose may walk by.
+0|Halti on kokonaan Suomessa|Halti is entirely in Finland|Huippu on Norjan puolella. Suomen korkein kohta on rinteessä, 1 324 metrissä.|The peak is in Norway. Finland's highest point is on the slope.
+0|Nokia on japanilainen yritys|Nokia is a Japanese company|Nokia on suomalainen, perustettu Tampereella 1865.|Nokia is Finnish, founded in Tampere in 1865.
+0|Joulupukki asuu Pohjoisnavalla|Santa lives at the North Pole|Väärin. Korvatunturilla. Tästä ei neuvotella.|Wrong. Korvatunturi, Finland. This is not negotiable.
+0|Mount Everest on korkein vuori juuresta mitattuna|Mount Everest is the tallest mountain from base to peak|Merenpinnasta mitattuna on, mutta juuresta mitattuna Havaijin Mauna Kea on korkeampi.|From sea level yes, but from base to top Mauna Kea in Hawaii is taller.
+0|Sahara on maailman suurin aavikko|The Sahara is the largest desert|Suurin aavikko on Etelämanner. Sahara on suurin kuuma aavikko.|The largest is Antarctica. The Sahara is the largest hot desert.
+0|Afrikka on maa|Africa is a country|Afrikka on maanosa, jossa on 54 valtiota.|Africa is a continent with 54 countries.
+1|Venäjä on suurempi kuin Pluto|Russia has a larger area than Pluto|Noin 17,1 ja 16,7 miljoonaa neliökilometriä. Suunnilleen tasoissa, Venäjä niukasti edellä.|About 17.1 and 16.7 million square kilometres.
+1|Vatikaani on maailman pienin valtio|Vatican City is the smallest country|0,49 neliökilometriä.|0.49 square kilometres.
+1|Kanadassa on eniten järviä maailmassa|Canada has the most lakes in the world|Enemmän kuin muissa maissa yhteensä, arvioiden mukaan.|By most estimates more than all other countries combined.
+0|Vesi johtaa sähköä aina hyvin|Pure water conducts electricity well|Täysin puhdas vesi johtaa huonosti. Suolat tekevät siitä johtimen. Älä silti kokeile.|Perfectly pure water is a poor conductor. The salts make it conduct. Do not test it.
+0|Timantti on ikuinen ja tuhoutumaton|Diamonds are indestructible|Timantti on kovin aine naarmuttaa, mutta se voi haljeta ja palaa kuumassa.|Hard to scratch, but it can crack and even burn.
+0|Lasi on hidasta nestettä|Glass is a slow flowing liquid|Lasi on kiinteää. Vanhat ikkunat ovat paksumpia alhaalta valmistustavan takia.|Glass is a solid. Old windows are uneven because of how they were made.
+0|Avaruudessa ei ole painovoimaa|There is no gravity in space|Painovoima ulottuu kaikkialle. Astronautit leijuvat, koska he putoavat jatkuvasti aseman mukana.|Gravity reaches everywhere. Astronauts float because they are falling all the time.
+0|Avaruudessa kuulee räjähdyksen|You can hear explosions in space|Tyhjiössä ääni ei kulje.|Sound does not travel in a vacuum.
+0|Kuun toinen puoli on aina pimeä|The far side of the Moon is always dark|Sekin saa auringonvaloa, mutta emme näe sitä Maasta.|It gets sunlight too, we just never see it from Earth.
+0|Kesä johtuu siitä että maa on lähempänä aurinkoa|Summer happens because the Earth is closer to the Sun|Maa on lähimpänä aurinkoa tammikuussa. Vuodenajat tulevat akselin kallistumasta.|The Earth is closest in January. Seasons come from the tilt.
+1|Maa on lähimpänä aurinkoa tammikuussa|The Earth is closest to the Sun in January|Noin 147 miljoonaa kilometriä, heinäkuussa 152.|About 147 million kilometres, in July 152.
+1|Valo auringosta saapuu noin kahdeksassa minuutissa|Sunlight takes about eight minutes to reach us|8 minuuttia ja 20 sekuntia.|8 minutes and 20 seconds.
+1|Saturnus kelluisi vedessä|Saturn would float in water|Sen tiheys on pienempi kuin veden. Kylpyamme puuttuu.|It is less dense than water. We just lack the bathtub.
+1|Neutronitähden teelusikallinen painaa miljardeja tonneja|A teaspoon of a neutron star weighs billions of tonnes|Atomien tyhjä tila on puristettu pois.|The empty space in atoms has been squeezed out.
+0|Edison keksi sähkön|Edison invented electricity|Sähkö on luonnonilmiö. Edison teki kestävän hehkulampun.|Electricity is a natural phenomenon. Edison made a lasting light bulb.
+0|Kolumbus oli ensimmäinen eurooppalainen Amerikassa|Columbus was the first European in America|Viikinki Leif Eriksson ehti noin 500 vuotta aiemmin.|The Viking Leif Erikson was there about 500 years earlier.
+0|Marie Antoinette sanoi syökööt kakkua|Marie Antoinette said let them eat cake|Lause on painettu muistiin ennen kuin hän edes tuli Ranskan kuningattareksi.|The line was in print before she became queen of France.
+0|Frankenstein on hirviön nimi|Frankenstein is the name of the monster|Frankenstein on tiedemies. Hirviöllä ei ole nimeä.|Frankenstein is the scientist. The monster has no name.
+0|Sherlock Holmes oli oikea ihminen|Sherlock Holmes was a real person|Hahmon keksi Arthur Conan Doyle 1887.|He was invented by Arthur Conan Doyle in 1887.
+0|Kalevala on yhden ihmisen keksimä satu|The Kalevala was invented by one person|Elias Lönnrot kokosi ja yhdisteli kansanrunoja, ja kirjoitti väleihin itse.|Elias Lönnrot compiled it from folk poems and wrote some links himself.
+0|Alkoholi lämmittää kehoa|Alcohol warms you up|Se laajentaa pintaverisuonet, ja lämpö karkaa. Keho jäähtyy.|It opens surface blood vessels and heat escapes.
+0|Raaka liha sulaa paremmin kuin kypsä|Raw meat is easier to digest than cooked|Kypsennys tekee siitä helpompaa ja turvallisempaa.|Cooking makes it easier and safer.
+0|Valkosuklaa sisältää kaakaomassaa|White chocolate contains cocoa solids|Siinä on vain kaakaovoita, sokeria ja maitoa.|Only cocoa butter, sugar and milk.
+0|Ruskea muna on terveellisempi kuin valkoinen|Brown eggs are healthier than white ones|Väri tulee kanan rodusta.|The colour comes from the breed.
+0|Mikroaaltouuni tekee ruoasta säteilevää|Microwaves make food radioactive|Aallot vain liikuttavat vesimolekyylejä, ja ruoka kuumenee.|The waves just move water molecules.
+0|Pudonnutta ruokaa voi syödä viiden sekunnin sisällä turvallisesti|The five second rule is true|Bakteerit tarttuvat heti. Lattian puhtaus ratkaisee.|Bacteria transfer at once. It depends on the floor.
+0|Vettä pitää juoda kaksi litraa päivässä|You must drink two litres of water a day|Ruoassakin on vettä. Useimmille riittää 1–1,5 litraa juomia.|Food has water too. 1–1.5 litres of drinks is enough for most.
+0|Parranajo tekee karvasta paksumpaa|Shaving makes hair grow thicker|Katkaistu pää vain tuntuu karheammalta.|The cut end just feels rougher.
+0|Koira näkee mustavalkoisena|Dogs see only black and white|Koira näkee sinistä ja keltaista.|Dogs see blue and yellow.
+0|Koiran vuosi on seitsemän ihmisvuotta|One dog year equals seven human years|Ensimmäinen vuosi vastaa noin viittätoista, myöhemmät noin viittä.|The first is about fifteen, later ones about five.
+0|Kissa laskeutuu aina jaloilleen|Cats always land on their feet|Yleensä, ei aina. Matalalta pudotessa se ei ehdi kääntyä.|Usually, not always.
+0|Kameli varastoi kyttyrään vettä|Camels store water in their humps|Kyttyrässä on rasvaa.|The hump is fat.
+0|Kameleontti vaihtaa väriä piiloutuakseen|Chameleons change color to hide|Enimmäkseen ne viestivät ja säätelevät lämpöä.|Mostly to communicate and control temperature.
+0|Sammakosta saa syyliä|Touching frogs gives you warts|Syylät tulevat ihmisten papilloomaviruksesta.|Warts come from a human virus.
+0|Kaikki käärmeet ovat myrkyllisiä|All snakes are venomous|Noin 600 lajia noin 4 000:sta on myrkyllisiä.|About 600 of some 4,000 species are.
+1|Kyy on Suomen ainoa myrkkykäärme|The adder is the only venomous snake in Finland|Rantakäärme on vaaraton.|The grass snake is harmless.
+1|Hyttynen on maailman vaarallisin eläin|The mosquito is the deadliest animal|Se levittää malariaa, johon kuolee satoja tuhansia vuodessa.|It spreads malaria, which kills hundreds of thousands a year.
+0|Hai on ihmiselle vaarallisin eläin|Sharks kill the most people|Hait tappavat alle kymmenen ihmistä vuodessa.|Sharks kill fewer than ten people a year.
+1|Muurahainen kantaa moninkertaisesti oman painonsa|Ants can carry many times their own weight|10–50 kertaa oman painonsa.|10–50 times their weight.
+1|Sinivalas on suurin eläin joka on koskaan elänyt|The blue whale is the largest animal ever|Jopa 30 metriä ja yli 150 tonnia. Painoennätystä on viime vuosina haastettu fossiileilla.|Up to 30 metres and over 150 tonnes.
+0|Dinosaurukset ja ihmiset elivät yhtä aikaa|Humans and dinosaurs lived at the same time|Väliä on noin 65 miljoonaa vuotta. Linnut ovat kyllä dinosauruksia.|There are about 65 million years between. Birds are dinosaurs, though.
+1|Linnut ovat dinosaurusten jälkeläisiä|Birds are descendants of dinosaurs|Kana on tyrannosauruksen kaukainen sukulainen.|A chicken is a distant relative of T. rex.
+0|Evoluution mukaan ihminen polveutuu simpanssista|Humans evolved from chimpanzees|Meillä on yhteinen esi-isä noin 6–7 miljoonan vuoden takaa.|We share a common ancestor from about 6–7 million years ago.
+1|Ihmisellä ja simpanssilla on lähes 99 prosenttia samaa DNA:ta|Humans share almost 99 percent of DNA with chimps|Noin 98,8 prosenttia vertailtavista osista.|About 98.8 percent of the comparable parts.
+0|Ihmisellä on vain viisi aistia|Humans have only five senses|Lisäksi ainakin tasapaino, lämpö, kipu ja asentoaisti.|Also balance, temperature, pain and body position.
+0|Veri on sinistä suonissa|Blood is blue inside the body|Veri on aina punaista. Iho siroaa valoa niin, että suonet näyttävät sinisiltä.|Blood is always red. Skin scatters light so veins look blue.
+0|Kielessä on makualueet eri mauille|The tongue has separate taste zones|Kaikki maut tuntuvat koko kielellä.|All tastes are sensed all over the tongue.
+0|Oikeakätinen käyttää vain vasenta aivopuoliskoa|People are either left-brained or right-brained|Kumpikin puolisko tekee töitä yhdessä.|Both halves work together.
+0|Antibiootti tehoaa flunssaan|Antibiotics cure a cold|Flunssa on virus, antibiootti tehoaa bakteereihin.|A cold is a virus, antibiotics work on bacteria.
+0|Homeopatia on todistettu toimivaksi|Homeopathy has been proven to work|Laajoissa katsauksissa vaikutus ei eroa lumelääkkeestä.|In large reviews it does not differ from placebo.
+0|5G levittää koronaa|5G spreads the coronavirus|Radioaalto ei voi kuljettaa virusta.|Radio waves cannot carry a virus.
+0|Lentokoneen vanat ovat myrkkyä|Chemtrails are real|Ne ovat vesihöyryä, joka jäätyy kiteiksi.|They are water vapour that freezes.
+0|Bermudan kolmiossa katoaa enemmän laivoja kuin muualla|More ships vanish in the Bermuda Triangle than elsewhere|Liikenteeseen nähden onnettomuuksia on tavallinen määrä.|Relative to traffic the number is normal.
+0|Area 51:llä säilytetään avaruusolentoja|There are aliens in Area 51|Siellä testattiin vakoilukoneita. Todisteita olennoista ei ole.|Spy planes were tested there. There is no evidence of aliens.
+0|Loch Nessin hirviö on olemassa|The Loch Ness monster exists|Kuuluisin kuva oli huijaus, ja järvestä on etsitty kaikella mahdollisella.|The most famous photo was a hoax.
+0|Ufot on todistettu avaruusolennoiksi|UFOs have been proven to be aliens|Tunnistamaton tarkoittaa vain, ettei kohdetta tunnistettu.|Unidentified only means it was not identified.
+0|Elvis elää|Elvis is alive|Elvis Presley kuoli 16.8.1977.|Elvis Presley died on 16 August 1977.
+0|Walt Disney on jäädytetty|Walt Disney was frozen|Hänet tuhkattiin 1966.|He was cremated in 1966.
+0|Titanic upposi koska ikkunat olivat auki|The Titanic sank because of open windows|Jäävuori repi rungon useasta kohdasta.|An iceberg opened the hull in several places.
+1|Titanicilla oli liian vähän pelastusveneitä|The Titanic had too few lifeboats|Paikkoja oli 1 178, ihmisiä noin 2 200.|There was room for 1,178 of about 2,200 people.
+1|Lyhyin sota kesti alle tunnin|The shortest war lasted less than an hour|Britannia ja Sansibar 1896, noin 38 minuuttia.|Britain and Zanzibar in 1896, about 38 minutes.
+0|Satavuotinen sota kesti sata vuotta|The Hundred Years War lasted a hundred years|Se kesti 116 vuotta, 1337–1453.|It lasted 116 years, 1337–1453.
+0|Lokakuun vallankumous oli lokakuussa|The October Revolution was in October|Nykyisen kalenterin mukaan 7. marraskuuta 1917.|By the modern calendar it was 7 November 1917.
+0|Espanjantauti alkoi Espanjasta|The Spanish flu started in Spain|Espanjan lehdet vain kirjoittivat siitä vapaasti sodan aikana.|Spanish newspapers just wrote about it freely.
+0|Suomi hävisi itsenäisyytensä talvisodassa|Finland lost its independence in the Winter War|Suomi menetti alueita mutta säilyi itsenäisenä.|Finland lost territory but stayed independent.
+0|Suomi oli Neuvostoliiton osa|Finland was part of the Soviet Union|Suomi oli osa Venäjän keisarikuntaa 1809–1917, ei koskaan Neuvostoliittoa.|Finland was part of the Russian Empire 1809–1917, never the Soviet Union.
+1|Suomessa naiset saivat äänioikeuden ensimmäisenä Euroopassa|Finland was the first in Europe to give women the vote|Vuonna 1906.|In 1906.
+0|Ruotsi on ollut viimeksi sodassa toisessa maailmansodassa|Sweden fought in World War II|Ruotsi oli puolueeton. Sen viimeisin sota päättyi 1814.|Sweden was neutral. Its last war ended in 1814.
+1|Sveitsissä on neljä kansalliskieltä|Switzerland has four national languages|Saksa, ranska, italia ja retoromania.|German, French, Italian and Romansh.
+1|Islannissa ei ole armeijaa|Iceland has no army|Maalla on kyllä rannikkovartiosto, ja se kuuluu Natoon.|It has a coast guard and is a NATO member.
+1|Norjassa on tunneli joka on yli 24 kilometriä pitkä|Norway has a road tunnel over 24 km long|Lærdalin tunneli, 24,5 kilometriä.|The Lærdal Tunnel, 24.5 kilometres.
+1|Kaksi kolmasosaa maapallosta on vettä|About 71 percent of the Earth is covered by water|Noin 71 prosenttia pinnasta.|About 71 percent of the surface.
+1|Ihminen on osaksi tähtien tomua|We are made of stardust|Kehon hiili, happi ja rauta syntyivät tähdissä.|The carbon, oxygen and iron were made in stars.
+1|Lehmillä on parhaat ystävät|Cows have best friends|Sydämen syke laskee, kun tuttu on vieressä.|Their heart rate drops when a friend is near.
+1|Sika on älykkäämpi kuin koira|Pigs are as smart as dogs|Monessa kokeessa sika pärjää vähintään yhtä hyvin.|In many tests pigs do at least as well.
+1|Hirvi osaa uida|Moose can swim|Kilometrejä, ja sukeltaakin.|For kilometres, and it even dives.
+1|Hirvi painaa yli 500 kiloa|A moose can weigh over 500 kilos|Iso sonni painaa jopa 600 kiloa.|A big bull can reach 600 kilos.
+1|Kana voi elää ilman päätä|A chicken lived without its head|Mike-kukko eli Yhdysvalloissa 18 kuukautta 1945–1947.|Mike lived for 18 months in the US in 1945–1947.
+1|Neptunuksessa sataa timantteja|It rains diamonds on Neptune|Tutkijat uskovat, että Neptunuksen sisällä sataa timantteja.|Scientists believe that diamonds rain inside Neptune.
+1|Minecraft on maailman myydyin videopeli|Minecraft is the best selling video game|Yli 300 miljoonaa kappaletta.|Over 300 million copies.
+1|Tetris on tehty Neuvostoliitossa|Tetris was made in the Soviet Union|Aleksei Pažitnov, Moskova 1984.|Alexey Pajitnov, Moscow 1984.
+1|Angry Birds on suomalainen|Angry Birds is Finnish|Rovio, Espoo 2009.|Rovio, Espoo 2009.
+1|Ketsuppia myytiin lääkkeenä|Ketchup was once sold as medicine|Yhdysvalloissa 1830-luvulla.|In the US in the 1830s.
+1|Kahvi on maailman suosituimpia juomia|Coffee is one of the most popular drinks in the world|Veden ja teen jälkeen.|After water and tea.
+0|Kahvi kuivattaa kehoa|Coffee dehydrates you|Kupillinen antaa enemmän nestettä kuin vie.|A cup gives more fluid than it takes.
+0|Alajärvi on Suomen pääkaupunki|Alajärvi is the capital of Finland|Ei vielä. Asiaa hoidetaan tässä pelissä.|Not yet. This game is working on it.
+1|Alvar Aalto suunnitteli Alajärven kaupungintalon|Alvar Aalto designed the town hall of Alajärvi|Ja kirjaston, terveystalon sekä paljon muuta.|And the library, the health centre and much more.
+1|Lappajärvi on meteoriittikraatteri|Lake Lappajärvi is a meteorite crater|Isku noin 78 miljoonaa vuotta sitten.|The impact was about 78 million years ago.
+0|Tekoäly tietää kaiken|AI knows everything|En edes tiedä, missä avaimesi ovat.|I do not even know where your keys are.
+0|Juustossa on reikiä hiirten takia|Cheese has holes because of mice|Reiät tekee bakteerien tuottama kaasu.|The holes come from gas made by bacteria.
+0|Susi hyökkää usein ihmisen kimppuun Suomessa|Wolves often attack people in Finland|Viimeisin varma tapaus on 1880-luvulta.|The last certain case is from the 1880s.
+1|Yksi pilvi painaa satoja tonneja|A cloud weighs hundreds of tonnes|Tavallinen kumpupilvi noin 500 tonnia. Pisarat ovat vain pieniä.|A normal cumulus is about 500 tonnes. The drops are just tiny.
+1|Sormenjäljet ovat yksilölliset|Fingerprints are unique|Myös identtisillä kaksosilla.|Even for identical twins.
+0|Identtisillä kaksosilla on samat sormenjäljet|Identical twins have the same fingerprints|Jäljet muotoutuvat kohdussa eri tavoin.|They form differently in the womb.
+0|Aikuinen ei opi enää uutta|Adults cannot learn new things|Aivot muovautuvat koko elämän.|The brain keeps changing for life.
+0|Täysikuu tekee ihmisistä hulluja|The full moon makes people crazy|Tilastoissa kuu ei vaikuta sairaaloihin eikä poliisiin.|Statistics show no effect on hospitals or police.
+1|Sanaa saippuakivikauppias voi lukea molempiin suuntiin|Saippuakivikauppias is a palindrome|Maailman pisimpiä palindromisanoja.|One of the longest palindrome words in the world.
+1|Suomen kielessä on viisitoista sijamuotoa|Finnish has fifteen cases|Ja niistä käytetään arjessa noin kahtatoista.|About twelve are used every day.
+0|Strutsi osaa lentää|Ostriches can fly|Se on lentokyvytön lintu, mutta juoksee noin 70 km/h.|It is a flightless bird, but it runs about 70 km/h.
+0|Pingviini osaa lentää|Penguins can fly|Siivet toimivat eväinä: se lentää vain veden alla.|Its wings work as flippers: it flies only under water.
+0|Kettu on kissaeläin|The fox is a cat|Kettu on koiraeläin, samaa sukua kuin susi.|The fox belongs to the dog family.
+1|Lepakko on nisäkäs|A bat is a mammal|Se on ainoa nisäkäs, joka todella lentää.|It is the only mammal that truly flies.
+0|Tomaatti on kasvitieteessä vihannes|Botanically a tomato is a vegetable|Kasvitieteessä se on marja. Keittiössä saa olla eri mieltä.|Botanically it is a berry.
+1|Maapallo kiertää aurinkoa|The Earth goes around the Sun|Yksi kierros kestää noin 365,25 päivää.|One round takes about 365.25 days.

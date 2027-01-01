@@ -1,0 +1,7 @@
+// Sanavartalot sanavektoreita varten: node tools/make_varret.js 2018_fi_50k.txt <ulos-kansio>
+const fs=require('fs'),J=__dirname+'/../js/kpt/';for(const f of['paattely','tieto1','tieto2','tieto3','tieto4','tieto5'])require(J+f+'.js');const P=globalThis.PAATTELY,M=new Map();
+for(const l of fs.readFileSync(process.argv[2],'utf8').split('\n')){const[w,n]=l.split(' ');if(!w||!/^[a-zåäö-]{2,}$/.test(w)||+n<4)continue;const s=P.siivoa(w);if(!/^[a-z]{2,}$/.test(s))continue;const v=P.varsi(s);if(!M.has(v))M.set(v,[0,[]]);const q=M.get(v);q[0]+=+n;q[1].push([w,+n])}
+const L=[...M].sort((a,b)=>b[1][0]-a[1][0]);fs.writeFileSync(process.argv[3]+'/varret.json',JSON.stringify(L.slice(0,16000)));
+const on=new Set();const lis=t=>{for(const w of String(t).toLowerCase().split(/[^a-zåäö]+/))if(w.length>2)on.add(P.varsi(P.siivoa(w)))};for(const o of'abcde')for(const[,t]of globalThis.KPTT[o])for(const l of t.trim().split('\n'))l.split(' § ')[0].split('=')[0].split('|').forEach(lis);
+for(const l of fs.readFileSync(__dirname+'/tieto/tapahtumat.txt','utf8').split('\n')){const q=l.split('|');lis(q[1]);lis(q[3])}for(const l of fs.readFileSync(__dirname+'/tieto/vaitteet.txt','utf8').split('\n'))lis(l.split('|')[1]);
+const O=[];for(const v of on)if(M.has(v))O.push([v,M.get(v)]);fs.writeFileSync(process.argv[3]+'/lisavarret.json',JSON.stringify(O));console.log('vartaloita',L.length,'omia',O.length,'/',on.size);

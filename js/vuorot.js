@@ -7,10 +7,10 @@
 const G=g.GAME,U=g.UI,{A,ic,ava}=U,SND=g.SND,$=s=>document.querySelector(s),nyt=()=>performance.now();
 let tapT=-1e4;addEventListener('pointerdown',()=>{tapT=nyt()},true);
 // ---------- päällimmäinen näkymä ----------
-const pinta=U.pinta=()=>!U.started?'alku':U.adOn&&U.adOn()?'mainos':$('#pul:not(.bye),.rng:not(.bye)')?'puhelu':$('#ark:not(.bye)')?'arkku':$('#hype:not(.bye)')?'huippu':$('#mini').classList.contains('on')?'minipeli':U.stOn&&U.stOn()?'puhe':U.moOpen()?'ikkuna':$('#ph:not(.bye)')?'puhelin':U.trav?'matka':U.tab?'lehti':'kartta';
+const pinta=U.pinta=()=>!U.started?'alku':U.adOn&&U.adOn()?'mainos':$('#pul:not(.bye),.rng:not(.bye)')?'puhelu':$('#ark:not(.bye)')?'arkku':$('#hype:not(.bye)')?'huippu':$('#mini').classList.contains('on')?'minipeli':U.stOn&&U.stOn()?'puhe':U.moOpen()?'ikkuna':$('#ph:not(.bye)')?'puhelin':$('#sisa:not(.bye)')?'sisa':U.trav?'matka':U.tab?'lehti':'kartta';
 const PERUS={kartta:1,lehti:1},perus=()=>!!PERUS[pinta()];U.kart=()=>pinta()==='kartta';
 // jokin lyhyt asia on juuri ruudulla: seuraava odottaa
-const varattu=U.varattu=()=>!!$('#ilm:not(.out),#tas:not(.out),#yll:not(.ulos),.bnr:not(.bye),.toast:not(.bye),#hyp2');
+const varattu=U.varattu=()=>!!(U.vahti&&U.vahti())||!!$('#ilm:not(.out),#tas:not(.out),#yll:not(.ulos),.bnr:not(.bye),.toast:not(.bye),#hyp2');
 // ääni vain, jos pelaaja on itse pelissä eikä puhelimessa tai mainoksessa
 U.aani=(n,o)=>{if(perus())SND.play(n,o)};
 // ---------- paikka alareunassa: valikon, kortin ja tapahtumanapin yläpuolella ----------
@@ -27,7 +27,7 @@ U.ilmL=(m=6)=>{const l=L0().slice(0,m);return l.length?`<h3 class="gh ilh">Äske
 // o: auto = peli kertoo itse, k = saman asian avain, yh = yhdistä samaan, ph = kuuluu puhelimeen, s = ääni, kun ilmoitus näkyy, ttl = vanhenee, heti = ei odota taukoa
 U.toast=(i,h,t='',y,o={})=>{if(typeof o!=='object')o={};const n=nyt(),oma=!o.auto&&n-tapT<700,p=pinta(),q={i,h,t,y,o,k:o.k||i+h,at:n};
  if($('#ph:not(.bye)')&&(o.ph||oma)&&p==='puhelin'&&g.PHN){PHN.note(h,t);return}
- if(oma&&(PERUS[p]||p==='ikkuna')){if(nay&&n-nay.at<1500)J.unshift(...nay.q);seur=Math.max(seur,n+4200);yksi(q,1);return}
+ if(oma&&(PERUS[p]||p==='ikkuna'||p==='sisa')){if(nay&&n-nay.at<1500)J.unshift(...nay.q);seur=Math.max(seur,n+4200);yksi(q,1);return}
  if(o.auto)muista(q);const v=J.find(e=>e.k===q.k);if(v){if(o.yh){v.m=(v.m||1)+1;o.yh(v,q)}else v.t=t;return}if(o.auto&&G.S.set.ilm===0&&!o.heti)return;J.push(q);if(J.length>14)J.shift()};
 // peli kertoo jotain itse
 U.kerro=(i,h,t,y,o)=>U.toast(i,h,t,y,{...o,auto:1});
@@ -59,5 +59,5 @@ const r0=U.ring;U.ring=(...a)=>{tauko(80e3);return r0(...a)};
 let loppu=0;const i0=U.ilmo;U.ilmo=(w,t,go,n=0)=>{const p=pinta();if(!(PERUS[p]||p==='puhelin')||p==='puhelin'&&$('.pnt')||p!=='puhelin'&&(varattu()||Date.now()-loppu<14e3&&!/^NYT/.test(t))){if(n<40)setTimeout(()=>U.ilmo(w,t,go,n+1),1000);return}tauko(55e3);seur=Math.max(seur,nyt()+8500);return i0(w,t,go)};
 G.on('ilo',()=>tauko(30e3));
 // puhelimen, mainoksen ja muiden jälkeen saa ensin rauhassa katsoa karttaa
-const JALK={puhelin:15e3,mainos:25e3,minipeli:12e3,huippu:15e3,arkku:12e3,puhe:12e3,puhelu:40e3,lehti:5e3,alku:35e3,matka:6e3};let ed='alku';setInterval(()=>{const p=pinta();if(p!==ed){if(JALK[ed])tauko(JALK[ed]);if(ed==='puhelu'||ed==='ikkuna'||ed==='mainos')loppu=Date.now();if(ed==='alku')seur=nyt()+6000;ed=p}},300);
+const JALK={sisa:9e3,puhelin:15e3,mainos:25e3,minipeli:12e3,huippu:15e3,arkku:12e3,puhe:12e3,puhelu:40e3,lehti:5e3,alku:35e3,matka:6e3};let ed='alku';setInterval(()=>{const p=pinta();if(p!==ed){if(JALK[ed])tauko(JALK[ed]);if(ed==='puhelu'||ed==='ikkuna'||ed==='mainos')loppu=Date.now();if(ed==='alku')seur=nyt()+6000;ed=p}},300);
 })(globalThis);

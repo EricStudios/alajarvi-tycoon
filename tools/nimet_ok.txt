@@ -50,3 +50,9 @@ U.sideK
 U.sideR
 U.spawn
 U.special
+U.meet<js/stage.js
+U.special<js/plus.js
+U.special<js/valikko.js
+U.rumor<js/stage.js
+A.meet<js/stage.js
+A.rumor<js/stage.js

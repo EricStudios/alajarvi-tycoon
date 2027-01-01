@@ -8,7 +8,7 @@ const hereilla=U.hereilla=(c,h=G.tunti())=>{const q=HEREILLA[c]||[6,23];return h
 const juttu=()=>{const s=X().ph.seen,A=SAT.meet,o=i=>A[i][1]<S().reg&&(A[i][1]<0||A[i][1]===S().cur);let c=A.map((m,i)=>i).filter(o),v=c.filter(i=>!s.includes(i));if(!v.length){for(const i of c){const k=s.indexOf(i);if(k>=0)s.splice(k,1)}v=c}const h=v.filter(i=>hereilla(A[i][0]));return G.pick(h.length?h:v)};
 const kuka=c=>g.AVA.chars[c]?c:'naapuri';
 U.kylalainen=k=>{
- if(k==='meet'){const t=G.quest(),su=t&&t.m==='suos'&&!G.questOk();if(su||R()<.42){const q=G.suosArvo();if(q){for(let i=0;i<8&&!hereilla(q.ch);i++)q.ch=G.pick(Object.keys(HEREILLA).slice(0,7));return['meet','Juttutuokio','waving-hand',1,q.ch,{q}]}}const i=juttu();return['meet','Juttutuokio','waving-hand',1,kuka(SAT.meet[i][0]),{i}]}
+ if(k==='meet'){const t=G.quest(),su=t&&t.m==='suos'&&!G.questOk();if(su||R()<.42){let q=G.suosArvo();for(let i=0;q&&i<8&&!hereilla(q.ch);i++)q=G.suosArvo();if(q){return['meet','Juttutuokio','waving-hand',1,q.ch,{q}]}}const i=juttu();return['meet','Juttutuokio','waving-hand',1,kuka(SAT.meet[i][0]),{i}]}
  if(k==='huhu'){const i=G.rumPick();return['huhu','Huhu','speech-balloon',1,kuka(L.rumor[i][0]),{i}]}
  if(k==='murre')return['murre','Murremummo','graduation-cap',1,'mummo'];
  if(k==='kauppa'&&G.kauTee){const o=G.kauTee();G.kauTuli();return['kauppa','Kauppias','money-bag',1,o.w,o]}

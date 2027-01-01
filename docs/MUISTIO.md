@@ -233,7 +233,7 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Teksti "käy vain keskustassa" ei mene rahasumman päälle.
 - Pelin alusta aloittaminen jättää vanhan pelin varmuuskopioihin.
 
-## PR 10 – minipelit osuvat ja punaiset merkit lähtevät
+## PR 10 – minipelit osuvat ja punaiset merkit lähtevät (yhdistetty)
 
 **Minipelit**
 - Napit toimivat siinä, missä ne näkyvät. Pelialue mitattiin ennen kesken avautumisanimaation, joten peli luuli ruutua pienemmäksi kuin se oli. Vika koski kaikkia kahdeksaa minipeliä, pahiten pizzaa ja kukkojahtia.
@@ -251,7 +251,102 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Lisää-sivun huutomerkki jää ruutuun, kunnes palkinto on nostettu, mutta alapalkin numero lähtee heti.
 - Tarrakorttien tuplat näkyvät muodossa ×3 eivätkä näytä ilmoituksilta.
 
+## PR 11 – sisätilat, kovat kelit, varkaat, ChatKPT ja puhelinpelien maailmat
+
+**ChatKPT: oma pieni tekoäly puhelimeen**
+- Kaikki lasketaan pelaajan puhelimessa. Sovellus ladataan vasta, kun se avataan (latausruutu, alle kaksi sekuntia), ja suljettuna se ei tee mitään eikä varaa muistia.
+- Ymmärtää suomea, puhekieltä, kirjoitusvirheitä, englantia ja niiden sekoitusta (finglish). Vastaa samalla kielellä.
+- Kysymyspankki: 877 kysymystä suomeksi ja englanniksi ja tuhansia tapoja kysyä ne. Sanojen merkitykset verrataan vektoreina, joten myös ennen näkemätön lause voi löytää vastauksen.
+- Tietopankki: 27 297 ihmistä syntymä- ja kuolinvuosineen, 599 tapahtumaa (sodat, onnettomuudet, keksinnöt, isot uutiset vuoden 2026 loppuun), 199 maata, alkuaineet, planeetat, eläimet ja 171 yleistä väitettä.
+- Tarkistaa väitteitä: ”onko totta, että…”, väärin muistettu vuosi, maa, virka tai ennätys. Kertoo oikean tiedon ja varmuutensa.
+- Kun sovellus on epävarma, se kysyy: ”Tarkoititko tätä?”, ”Kumpaa tarkoitit?” tai ehdottaa lähintä aihetta. Näppäimistön hakkaamiseen se vastaa ”Vai niin”, ”Jaahas” tai ”En osaa vastata tuohon”.
+- Muistaa keskustelun (”milloin hän kuoli?”, ”entä Ruotsi?”) ja asiat, jotka pyydetään muistamaan. ”Unohda kaikki” tyhjentää muistin.
+- Taidot: laskut, yhtälöt, lainat, yksiköt, päivät, tiivistäminen, oikoluku, sähköpostit, CV, kutsut, runot (oma runokone oppi Kalevalasta), tarinat, budjetti, treeniohjelma, kaaviot, piirrokset, sävellykset, Python-koodin kirjoitus ja ajo, tiedostojen ja kuvien pienennys.
+- Nettihaku: PR 11:ssä kysyttiin lupa joka kerta. PR 12 muutti tämän, katso alta.
+- Rehellisyys: sovellus kertoo, mitä se ei osaa (ostaa, lähettää, tunnistaa kuvia), eikä väitä olevansa varma. Terveys-, laki- ja raha-asioissa se ohjaa ammattilaiselle, ja hädän merkeistä se antaa auttavan numeron: kriisipuhelin 09 2525 0111, Nollalinja 080 005 005, hätänumero 112.
+- Ristinolla, kivi-paperi-sakset, luvun arvaus, arvoitukset, vitsit ja löydettyjen kysymysten palkinnot.
+- Tiedot ja lisenssit on lueteltu pelin sivulla Tietoa pelistä. Omat luettelot ovat kansiossa tools/tieto.
+
+**Puhelinpelit: kuusi maailmaa**
+- Kaikissa kahdeksassa pelissä on kuusi tasoa: kesä, ruska, talvi, juhannusyö, tivoli ja kuu. Taivas, maasto, esteet, hahmon päähine ja pelin sääntö vaihtuvat. Kuudennen jälkeen alkaa nopeampi kierros.
+- Muikkumato: herkut avaavat kolon, sitten puunrunkoja, jäätä, kaivoja ja karusellihevosia. Kukkolento: heiluvat rungot ja kuun kevyt painovoima. Munkkitorni: munkit, piirakat, lumi, täytekakku, paketit ja juusto, kaikki liikkuvat eri tavalla. Hirvihyppy: uudet esteet ja trampoliini.
+- Pullapari: kuusi korttipakkaa, jäisiä kortteja, kokkopari ja paikkaa vaihtavat kortit. Koiraspotti: uusi taso antaa lisää aikaa. Angry Pigs: tuuli, liukas jää, pallolla lentävä lintu. Pulla 2048: uusi pöytä ja uusi peruutus.
+- Saavutetun tason voi valita aloitukseksi, ja siitä saa puhelimeen maailman taustakuvan.
+- Kylän ennätykset: joka pelissä kuusi kyläläistä on edellä. Ohitettu kyläläinen voi ottaa paikkansa takaisin enintään kerran päivässä ja laittaa siitä viestin.
+- Tauko, tähdet, päivän peli tuplapalkinnolla ja jokaisella pelillä oma kappale, jonka kolme tähteä tuo soittoääneksi.
+
+**Sisätilat (taso 7, paikka tasolla 10)**
+- Rakennuksen kortissa on nappi Sisätilat. Huoneessa työntekijä seisoo tiskin takana, ja asiakkaat tulevat ovesta, jonottavat, ostavat ja käyttävät esineitä: istuvat sohvalla, laulavat lavalla, lämmittelevät uunilla.
+- Erilaisia huoneita on 8 ja esineitä 42. Jokaisessa huoneessa on kolme paikkaa: pieni, keskikokoinen ja iso.
+- Muokkaa-nappi tyhjentää huoneen ja näyttää paikat. Jokaiseen sopii neljä esinettä: yksi on asiakkaiden toive, yksi kelpaa, yksi on turha ja yksi haittaa myyntiä. Sama esine voi olla toisessa paikassa oikea ja toisessa väärä.
+- Hinnat kirpaisevat. Pieni maksaa noin puolen tunnin tulot ja iso puolen päivän poissaolotulot. Ensimmäinen pieni esine on halvempi, jotta alkuun pääsee.
+- Ennen kauppaa työntekijä sanoo mielipiteensä. Iso esine asennetaan puolessa tunnissa, ja sitten tulevat avajaiset: peite pois, väki katsomaan ja tulos näkyviin.
+- Huone kertoo, paljonko sisustus on maksanut takaisin. Jokaisessa huoneessa yksi kolmesta paikasta on lempikohta, joka tuottaa enemmän, ja kolme osumaa samassa huoneessa antaa vielä lisän.
+- Väärän esineen voi myydä, mutta rahasta saa vain osan. Mikään valinta ei jumita peliä.
+
+**Vihjeet**
+- Toiveen kuulee harvoin: sähköpostista (5–9 tunnin välein), kyläläiseltä kartalla, asiakkaalta huoneessa tai varkaalta, jolle antaa pullan. Kuultu toive jää paikan muistilistaan.
+- Vihje ei sano esineen nimeä. ”Varpaat jäätyivät siellä” tarkoittaa takkaa.
+
+**Kovat kelit (taso 8)**
+- Päivän sää vaihtuu kolmen tunnin välein ja näkyy kellon vieressä, kartalla ja huoneen ikkunassa. Se muuttaa tuloja vähän.
+- Joskus tulee kova keli: ukkonen, rakeet, helle, myrsky, rankkasade, lumimyrsky tai pakkanen vuodenajan mukaan. Radio varoittaa, ja pelaaja valitsee: riski, talkoot kahvilla tai ammattilaiset rahalla.
+- Huonokuntoinen paikka voi mennä hetkeksi kiinni. Pahimmassa tapauksessa se syttyy, ja palo sammutetaan napauttamalla.
+- Keli etenee vain, kun kartta on auki. Poissa ollessa ei tapahdu mitään.
+
+**Varkaat (taso 9)**
+- Varas juoksee tietä pitkin säkki selässä. Kolme napautusta, ja rahat palaavat. Sitten päätetään: Sakarille, pulla ja juttutuokio vai torin siivous.
+- Lisää-sivulla on Sää ja vartiointi: katot, lukot ja kamerat kylittäin, paikkojen kunto ja ennuste.
+
+**Luontevat kysymykset ja puhe**
+- Kyläläisillä on 32 uutta laskemiseen ja riskiin liittyvää kysymystä, jotka kuulostavat oikeilta ihmisiltä: ehtiikö kakku, riittääkö maali, kannattaako halpa auto.
+- Kauppiaat puhuvat omalla tavallaan. Luvut ovat erillisellä lapulla, ja välilehdet ovat pelaajan kysymyksiä: Kuka olet? Annas kun lasken.
+- Repliikit kuuluvat ääneen noin 40 eri äänellä, ja teksti kirjoittuu puheen tahdissa. Säätö on asetuksissa kohdassa Puhe.
+
+**Kylien kassat selviksi**
+- Yritykset-sivulla näkyy katsotun kylän oma kassa: kolikko, rahat ja tulot. Yläpalkissa on edelleen sen kylän raha, jossa pelaaja on.
+- Yrityksiä kehitetään paikan päällä. Toisen kylän napit ovat harmaita, ja painallus kertoo ”Mene ensin Kurejoelle”. Toinen painallus vie suoraan paikan kortille. Sama koskee hankkeita ja uutta alkua.
+- Mene tänne -nappi vie kylään ja avaa saman listan uudelleen.
+- Työntekijöitä voi palkata ja kouluttaa mistä vain. Väki-sivu on ryhmitelty kylittäin, ja otsikossa on kassa, josta palkka lähtee.
+
+**Korjauksia**
+- Minne matka -ikkunan kartta oli tyhjä, jos sen avasi puolen minuutin sisällä pelin alusta. Nyt kartta näkyy heti, ja kylien kohdalla on niiden omat kolikot.
+- Yritykset aukeaa aina siihen kylään, jossa ollaan, ja valittu välilehti vieritetään näkyviin.
+- Pyyhkäise sivusta -vihje ja työntekijän arvo näkyvät taas oikein.
+
+## PR 12 – ChatKPT, joka tietää, ja oikean Alajärven sää
+
+**Vastaa suoraan**
+- Kun kysymys on selvä, vastaus tulee heti. Lupakysymykset ovat poissa. Jos jokin jää auki, sovellus kysyy luontevasti: ”Alajärven sää vai jonkin muun paikan?”, ”Haluatko, että selvitän?”
+- Tuoreet tiedot: sää missä vain (nyt, huomenna, viikonloppu, koko viikko), junat asemalta toiselle, valuutat, revontulien näkyvyys ja Wikipedian aiheet, myös ”kerro lisää”.
+- Lähde on pienellä harmaalla vastauksen alla, koska lisenssit vaativat sen. Keskustelussa siitä ei puhuta.
+- ”Päivän katsaus” tai päivän ensimmäinen ”huomenta” aamulla kokoaa päivän: päivämäärä ja juhla, sää, revontulet ja oman pelin seuraava tehtävä.
+- Turva: haetaan vain kiinteältä listalta avoimia palveluja. Ulos lähtee hakusana tai paikan nimi, ei koskaan keskustelua, pelaajan nimeä eikä pelin tietoja. Puhelinnumerot, sähköpostit ja muut henkilötiedot pysäytetään. Jos palvelu on ruuhkautunut, sovellus odottaa hetken ja vastaa omilla tiedoillaan.
+
+**Laskut, kello ja päivät omin sanoin**
+- ”Paljonko on 1+1”, ”what's 7 times 8 minus 6”, ”paljonko is kakskyt plus kolkyt”, ”takki 80 euroa, alennus 25 prosenttia” ja ”montako 20 cm palaa saa 3 metrin laudasta” toimivat. Myös alv, palkka, keskinopeus, prosentit, murtoluvut, yksiköt, lukujonot ja yhtälöt.
+- Kello, viikko, kuun vaihe, auringonnousu, koulujen loma-ajat ja ”kauanko on aikaa” mihin tahansa päivään tai kellonaikaan.
+- Kun lause on monitulkintainen, vastauksessa näkyy laskun muoto ja ”Luin tehtävän näin. Korjaa, jos jokin meni väärin.”
+
+**Oman pelin tilanne ilman paljastuksia**
+- Kertoo rahat, tulot, tason, väen, parhaan ja heikoimman paikan, sään ja mitä kannattaa tehdä seuraavaksi.
+- Ei kerro tulevia kyliä, loppua, kätköjä, vihjeiden oikeita vastauksia eikä visojen ratkaisuja. Silloin se sanoo, että yllätys pysyy yllätyksenä.
+
+**Keskustelun jatko**
+- ”Mitä?” kertoo edellisen uudestaan, ”en tajuu” yksinkertaistaa, ”entä Ouluun?”, ”entä 250?”, ”entä huomenna?” ja ”entä jaettuna kahdella?” jatkavat siitä, mihin jäätiin.
+
+**Yllätys: oikean Alajärven sää**
+- Kytkin sivulla Sää ja vartiointi. Kartalla sataa, kun Alajärvellä sataa, kellon vieressä on oikea lämpötila ja yöllä kuu.
+- Revontulet piirtyvät kartan taivaalle silloin, kun ne oikeasti voivat näkyä Alajärvellä. Ilmoitus tulee enintään kerran yössä.
+- Oikea sää haetaan enintään kahden tunnin välein. Se vaikuttaa tuloihin yhtä vähän kuin pelin oma sää eikä muuta kovien kelien sääntöjä.
+
+**Testattu**
+- Tuhansia satunnaisia laskuja ja aikakysymyksiä kahdella kielellä, satoja keskusteluja ja kaikki 275 puhekielistä viestiä: ei yhtään väärää vastausta.
+- Yli 10 000 sekoitettua ja väärin kirjoitettua viestiä: mikään ei kaadu. 940 kysymystä kuuden eri aiheen jälkeen: uusi kysymys ei sekoitu vanhaan.
+- Valuutat, junat ja revontulet kokeiltiin oikeilla palveluilla selaimessa. Sää ja Wikipedia kokeiltiin mallivastauksilla, koska ne rajoittivat testikonetta.
+
 ## Ideat jonossa
+- Pörssisähkön hinta ChatKPT:lle. Kokeiltiin, mutta porssisahko.net ei salli hakuja selaimesta (CORS), joten se jätettiin pois.
 - Postikortin voi lähettää kyläläiselle, joka vastaa
 - Oma radiokanava, jonka soittolistan pelaaja kokoaa
 - Kylien välinen talkoohaaste yhteistä tavoitetta varten
@@ -268,9 +363,22 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Punaiset merkit ovat tiedostossa `js/merkit.js`. Uusi merkki lisätään tauluun `RY` ja sen sivu tauluun `PAGE`. Älä näytä merkkiä, jota pelaaja ei saa pois.
 - Piirtoalueen koko luetaan aina arvoista `clientWidth` ja `clientHeight`. `getBoundingClientRect` antaa väärän koon, jos ikkuna on vielä avautumassa.
 - Mitä uutta -ikkunan teksti on tiedostossa `js/talteen.js`. Nosta samalla lukua `UN`, niin rivi näkyy taas kaikille.
+- Sisätilat: säännöt ja tekstit `js/sisa.js`, piirrokset `js/sisakuva.js`, näkymä `js/sisanay.js`. Uusi esine tarvitsee rivin tauluun `G.SIT` ja kuvan `SISK.it`-tauluun. Oikea vastaus lasketaan paikan tunnuksesta, joten tunnusta ei saa muuttaa.
+- Sää ja varkaat: säännöt `js/saa.js` ja `js/varas.js`, näkymä `js/vahti.js`. Kokeilu konsolissa: `GAME.saaTesti('lumi',1)` ja `GAME.varTesti()`.
+- Puhe: `js/puhe.js` kerää repliikit, ja erillinen puheohjelma (ei tässä repossa) puhuu ne ja kokoaa paketit `audio/puhe/k*.mp3`. Jos repliikin tekstiä muuttaa, se pitää puhua uudestaan. Ilman ääntä teksti näkyy silti.
+- Kylän kassarivi ja ”Mene ensin” -napit ovat tiedostossa `js/paikalla.js`. `U.muuKy(r)` kertoo, onko kylä muu kuin se, jossa ollaan.
+- ChatKPT: `js/kpt.js` on pieni käynnistin, ja kaikki muu on kansiossa `js/kpt/`. Kysymykset ovat tiedostoissa `tieto1–6.js`, muoto `Kysymys|muoto|muoto=vastaus//vastaus`. Uudet kysymykset lisätään loppuun tiedostoon `tieto6.js`, jossa samalla rivillä on myös englanti: `suomi=vastaus § english=answer`. Muihin lisääminen siirtää numeroita, joihin `tools/tieto/en.txt` viittaa.
+- ChatKPT:n päättely on tiedostossa `paattely.js`, keskustelu `aivot.js`, faktat ja väitteet `tietaja.js`, laskut ja kellonajat lauseina `arki.js`, erikoislaskut `taidot.js`, nettihaut `netti.js`, kirjoittaminen `luova.js` ja Python `python.js`. Koneella tehdyt tiedostot: `tietopankki.js` (`tools/make_tietopankki.py`), `sanat.js` (`tools/make_sanat.py`), `en.js` (`tools/make_en.js`) ja `kalevala.js` (`tools/make_kalevala.py`).
+- Kun muutat ChatKPT:tä, aja `node tools/testaa_kpt.js`. Keskustelutestit ovat tiedostoissa `tools/tieto/testit.txt` ja `tools/tieto/arki.txt`, muoto `viesti > odotettu`. `node tools/testaa_arki.js 9000` keksii satunnaisia laskuja ja aikakysymyksiä kahdella kielellä ja laskee oikean vastauksen itse, joten se löytää virheitä, joita kukaan ei ole osannut kirjoittaa listaan. `node tools/testaa_sumea.js` sekoittaa sanoja ja kirjoitusvirheitä ja tarkistaa, ettei mikään kaadu. `node tools/testaa_konteksti.js` kysyy samat asiat eri aiheiden jälkeen ja näyttää, jos uusi kysymys sekoittuu edelliseen. `tools/kalibroi.js` laskee todennäköisyyden kertoimet uudestaan.
+- Julkaistavassa versiossa `tools/niputa_kpt.py` yhdistää kansion `js/kpt/` neljäksi nipuksi. Ne tallentuvat netittä käyttöä varten vasta ensimmäisen avauksen jälkeen. Tässä repossa `js/kpt/` sisältää siis niput, ja käsin kirjoitetut osat ovat luettavina kansiossa `tools/kpt/`.
+- Nettihaut ovat tiedostossa `js/kpt/netti.js`: `KPTN.tunnista` päättää, mistä haetaan, ja jokaisella lähteellä on oma funktio. Uusi lähde tarvitsee luvan selaimelta (CORS) ja lisenssin, joka sallii käytön. Testivastaukset eivät hae oikeaa nettiä.
+- Oikean Alajärven sää on tiedostossa `js/oikeasaa.js`. `GAME.oikeaSaa()` palauttaa sään ja `GAME.revo()` revontulien voimakkuuden 0–1.
+- Puhelinpelit ovat tiedostossa `js/puhpelit.js`. Yhteinen runko antaa pelille olion `o`: pisteet `add`, hiukkaset `fx`, teksti `fl`, tärinä `sh` ja loppu `end`. Kappaleet tekee `tools/make_pelimusa.py`. Maailmat (taivas, maasto, ilma, hatut) piirtää `js/maailmat.js`: `o.w` on maailman numero 0–5, ja `o.taso()` siirtyy seuraavaan.
+- Kylän ennätykset ja maailmojen taustakuvat ovat tiedostossa `js/ennatys.js`. Kilpailijoiden tulokset lasketaan tähtien rajoista, joten ne muuttuvat, jos rajat muuttuvat.
 - Ei rakennusvaihetta: `index.html` lataa tiedostot `js/`-kansiosta järjestyksessä.
 - Äänet: `audio/music` pelin kappaleet, `audio/radio` radion musiikki ja puhe, `audio/puhe` puhelut, `audio/soitto` soitto- ja ilmoitusäänet, `audio/ads` mainokset.
 - Oikeita uutisia ja faktoja on vain ALE Uutisissa, tietovisassa ja Lakeus-sovelluksessa, ja niissä näkyy lähde. Lisäksi mainoksissa ja vaatteissa on oikeita paikallisia yrityksiä. Kaikki muu on keksittyä.
+- Osa tiedostoista lisää toimintoja vasta tapahtumassa `load`. Jos niitä pitää täydentää, täydennyskin tehdään `load`-vaiheessa. `tools/nimet.py` huomaa, jos tämä unohtuu.
 - Tyyliluokan ja toiminnon nimi saa olla käytössä vain yhdessä asiassa. Aja ennen julkaisua `tools/luokat.py` (luokat) ja `tools/nimet.py` (`U.`, `A.`, `P.` ja `G.`-nimet).
 - Simulaatiot: `tools/sim2.js` koko peli, `tools/alkusim.js` ensimmäinen tunti, `tools/porsaat.js` porsaanreiät (tarvitsee tallennuksen), `tools/kellotesti.js` kello ja kauppiaat.
 - Uusi mainosyritys: rivi ja piirros `js/oikeat.js`, ääni `audio/ads/<tunnus>.mp3`.

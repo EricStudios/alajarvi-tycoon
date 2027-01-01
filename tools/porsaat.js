@@ -1,5 +1,5 @@
 // Porsaanreikien testi: yrittää huijata kylien kassoja ja kertoo, montako minuuttia tuloja kikalla saa. Ajo: node porsaat.js <tallennus.json>
-const p=__dirname+'/../js/';for(const f of['data','maamerkit','quiz','local','quiz2','society','engine','live','crew','kassat','paivat','tasot','rahat','porssi','turva','kausi','loyto','avaus','ilo','kello','kaupat'])require(p+f+'.js');const G=GAME,D=DATA;let T=1.8e12;G.setClock(()=>T);const fs=require('fs');let bad=0;
+const p=__dirname+'/../js/';for(const f of['data','maamerkit','quiz','local','quiz2','society','engine','live','crew','kassat','paivat','tasot','rahat','porssi','turva','kausi','loyto','avaus','ilo','kello','kaupat','sisa','saa','varas'])require(p+f+'.js');const G=GAME,D=DATA;let T=1.8e12;G.setClock(()=>T);const fs=require('fs');let bad=0;
 const uusi=()=>{const s=G.load(JSON.parse(fs.readFileSync(process.argv[2],'utf8')));T=s.last+1e3;G.touch();G.M();return s};const min=(r,v)=>v/G.mins(1,r),ok=(n,v,raja)=>{const o=v<=raja;if(!o)bad++;console.log(o?'ok  ':'VIKA',n,v.toFixed(2),'min (raja '+raja+')')};
 let S=uusi();const r1=S.reg-2;
 // 1) säästö pienessä kylässä, nosto isossa
@@ -26,4 +26,10 @@ S=uusi();S.cur=0;S.kas[0]=G.mins(200,0);G.M();G.dep(1);const b0=min(0,S.bank.sav
 const kasin=(hakkaa,zid,kier)=>{const S=uusi(),z=D.bi[zid],b=S.biz[zid]={n:Math.max(1,S.biz[zid]?.n||1),p:0,ml:0,up:0};if(G.CR)delete G.CR.v[zid];S.buff=[];S.kas[z.r]=0;G.touch();G.M();for(const k in S.biz)if(k!==zid)S.biz[k].kii=1e9;const R0=Math.random;Math.random=()=>.5;let t=0,n=0,sum=0;const T1=G.T(z),dt=T1/50;const L=[];G.on('cycle',(q,v)=>{if(q.id===zid){n++;sum+=v}});G.on('putki',(q,v)=>L.push([n,v]));while(n<kier){for(let i=0;i<hakkaa;i++)G.tapBiz(z);if(!hakkaa)G.tapBiz(z);const f=G.M().biz[z.id];const p0=b.p;b.a=b.a||0;/* vain tämän paikan osa ajasta */T+=dt*1e3;G.tick(dt);t+=dt;if(t>T1*kier*3)break}Math.random=R0;return{t,n,sum,L,T:T1}};
 {kasin(1,'munkki',20);const a=kasin(1,'munkki',20),b2=kasin(500,'munkki',20);ok('hakkaaminen nopeuttaa kierroksia (%)',Math.abs(b2.t/a.t-1)*100,.5);ok('hakkaaminen lisää palkkiota (%)',Math.abs(b2.sum/a.sum-1)*100,.5);const c=kasin(1,'munkki',100);ok('100 kierroksen bonus (% palkkioista)',Math.abs(c.L[0][1]/c.sum*100-5),.01);ok('bonuksia sadassa kierroksessa (kpl)',c.L.length,1)}
 {const S=uusi(),z=D.biz.find(z=>S.biz[z.id]?.ml);const k=S.kas[z.r];for(let i=0;i<5000;i++)G.tapBiz(z);ok('vetäjän paikan hakkaaminen (€)',S.kas[z.r]-k,0)}
+// 12) sisätilat: osta ja myy ei tuota, eikä halpaa hintaa saa uudella alulla
+{const S=uusi();S.x.lv=40;S.cur=r1;const z=D.reg[r1].biz.find(z=>S.biz[z.id]?.n>=10);S.kas[r1]=G.mins(5e3,r1);G.touch();G.M();for(let s=0;s<3;s++){const k=S.kas[r1],h=G.sisHinta(z,s);G.sisOsta(z,s,G.sisOik(z,s));T+=3e6;G.sisMyy(z,s);ok('osta ja myy, paikka '+s+' (€ voittoa / hinta)',(S.kas[r1]-k)/h,-.6)}
+ const h0=G.sisHinta(z,2)/G.mins(1,r1),hu=G.mins(1,r1);S.runR[r1]=G.tahNeed(D.reg[r1]);G.uusiAlku(D.reg[r1]);G.touch();G.M();ok('ison esineen hinta uuden alun jälkeen on yhä tuntuva (osuus vanhasta, käänteisluku)',h0*hu/G.sisHinta(z,2),3);
+ ok('suojaus ei ole ilmainen uuden alun jälkeen (käänteisluku)',45*hu/G.suoH(r1,'katto'),3)}
+// 13) varas: kiinniotto ei tuota rahaa tyhjästä
+{const S=uusi();S.x.lv=40;S.cur=r1;G.touch();G.M();const k=S.kas[r1];let n=0;for(let i=0;i<300;i++){const c=G.varAlku();if(c&&!c.lukko){G.varKiinni();n++}}ok('300 kiinniottoa, kassa kasvoi (%)',(S.kas[r1]/k-1)*100,.001)}
 console.log(bad?bad+' VIKAA':'KAIKKI OK');

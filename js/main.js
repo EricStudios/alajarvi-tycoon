@@ -4,7 +4,7 @@ const D=g.DATA,G=g.GAME,U=g.UI,{A,V,E,W,ic,ava,esc,btn}=U,SND=g.SND,MAP=g.MAP,F=
 const wx=lo=>(lo-22.68)/2.66,wy=la=>(63.30-la)/.83;
 // ---------- kartan napautus ----------
 const tap=(k,o,x,y)=>{if(U.tab){U.close();return}SND.vib(8);MAP.ring(x,y,k==='ev'?'#ffcf4a':'#fff');if(!k){SND.play('soft',{v:.35});U.desel();return}if(k==='vih')return A.vihje(o.id);
- if(k==='find'){U.find(o);return}if(k==='taulu'){SND.play('pop2');A.juliste();return}if(k==='ev'&&U.evGo&&U.evGo[o.p[0]]){if(!o.pysy&&o.p[0]!=='kauppa'){MAP.evDel(o);MAP.lahtee&&MAP.lahtee(o)}SND.play('pop2');U.evGo[o.p[0]](o);return}
+ if(k==='find'){U.find(o);return}if(U.osu&&U.osu[k]){U.osu[k](o,x,y);return}if(k==='taulu'){SND.play('pop2');A.juliste();return}if(k==='ev'&&U.evGo&&U.evGo[o.p[0]]){if(!o.pysy&&o.p[0]!=='kauppa'){MAP.evDel(o);MAP.lahtee&&MAP.lahtee(o)}SND.play('pop2');U.evGo[o.p[0]](o);return}
  if(k==='evd'){A.evjoin();return}if(k==='tie'){A.tieK(o);return}
  if(k==='ev'){MAP.evDel(o);const r=G.popGet(o.p[0]),c=$('#map').getBoundingClientRect(),p=[c.left+x,c.top+y];const s={hirvi:'whoosh2',posti:'pack',muikku:'splash',ufo:'ufo',koira:'dog',kahvi:'drink',raha:'cash'}[o.p[0]];SND.play(s,{v:.9});SND.play('star',{v:.5,at:.12});MAP.burst(o.x,o.y,18);SND.vib([12,25,12]);if(r.v){U.coins(...p,8);MAP.float(o.x,o.y-50,'+'+F(r.v)+' €','#ffe27a')}if(r.k){U.coins(...p,3,'hot-beverage','#kah');MAP.float(o.x,o.y-80,'+'+r.k+' kahvia','#fff')}if(r.pk){U.toast('ticket','Posti-Pate toi tarrapussin!','Avaa se oikeasta reunasta.',1)}if(r.b)U.toast(o.p[2],o.p[1]+'!',r.b,1);U.dirty();return}
  if(k==='biz'){const b=S.biz[o.id];MAP.pulse(o.id);if(MAP.kauko())U.desel();else if(U.sel!==o){U.select(o);SND.play('pop',{v:.6})}if(b&&b.n)U.tyo(o,1);return}
