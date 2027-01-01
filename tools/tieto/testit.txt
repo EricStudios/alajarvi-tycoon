@@ -10,7 +10,12 @@ oon surullinen > \w | mun koira kuoli > osaa
 mikä on ranskan pääkaupunki > Pariisi | oletko varma > käsin|tietopankki
 mikä on ranskan pääkaupunki | väärin > oikein|oikea | se on lyon > kirjasin|muistan | mikä on ranskan pääkaupunki > lyon
 miksi taivas on sininen > \w | lyhyemmin > \w | vaihe vaiheelta > 1\.
+missä hän syntyi > Kuka | Mannerheim > Mannerheim | milloin hän kuoli > 1951
+kuka oli Mannerheim > Mannerheim | onko totta että kiinan muuri näkyy kuuhun > Ei pidä | ja missä hän syntyi > Louhisaar
+milloin se tapahtui > Mikä tapahtuma | talvisota > 1939
 ## tarkentavat kysymykset
+kuka hän on > Kuka
+where was he born > Who
 laske budjetti > \? | tulot 2000 vuokra 600 ruoka 400 > 1.?000
 kirjoita viesti Pekalle > mitä viestissä | että tulen myöhässä > KOODI.*myöhä
 tee koodi > mitä koodin | fibonacci > KOODI
@@ -88,6 +93,14 @@ onko totta että strutsi lentää > ei pidä
 paavo nurmi oli kirjailija > ei pidä|Nurmi
 onko tukholma suurempi kuin helsinki > \w
 ## tietopankki
+kuka on Jari Sillanpää > ei ole tietopankissani
+kuka on F. E. Sillanpää > kirjailija
+kuka oli presidentti Koivisto > Mauno
+who was President Kennedy > John
+kuka on samuel jackson > näyttelijä
+kuka on Jussi Halonen > ei ole tietopankissani
+kuka on volodimir selenskyi > Ukraina
+kuka on alex stubb > presidentti
 kuka on alexander stubb > president
 milloin michael jackson kuoli > 2009
 kuka kuoli vuonna 1977 > \w
@@ -167,6 +180,13 @@ kun sanon hep niin vastaa hei kaveri > opin | hep > hei kaveri
 muista että nimeni on Kalle > muistan | mikä mun nimi on > Kalle
 remember that my dog is called Rex > remember | what is my dog called > Rex
 ## arki
+sää kauhavalla > Kauhava | onko ylistarossa kylmä ilma > Ylistaro
+ilmajoen keli > Ilmajoki
+sataako kyyjärvellä > Kyyjärvi
+moi, millanen sää siellä alajärvellä on > Alajärvi
+onko hyvä sää kalastaa > Alajärvi
+weather in oulu > Oulu
+paris weather tomorrow > Paris
 ostin eilen uuden auton > ostit.*\?
 olin eilen kalassa > saalis|iso
 kumpi on parempi kissa vai koira > kissa|koira

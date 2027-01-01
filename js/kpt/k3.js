@@ -1541,7 +1541,7 @@ Henrietta Maria of France|clfb|d29y|pu:FR|Louvre Palace
 Paul McCartney|f75c||mu:GB|Liverpool
 Paavi Hadrianus V+Pope Adrian V|9fgo|9zi3|us:IT|Genoa
 Kurt Gödel|ewyo|fh6a|mt:CZ|Brno
-Jacqueline Kennedy Onassis|f3ik|fls3|pu:US|Southampton (village), New York
+Jacqueline Kennedy Onassis+jackie kennedy+jacqueline kennedy|f3ik|fls3|pu:US|Southampton (village), New York
 Pertinax|ze4|1i6e|po:IT|Alba, Piedmont
 Dalida|f4ht|fjsm|la:EG|Cairo
 Alfred the Great|=849|71b3|po:GB|Wantage
@@ -1571,7 +1571,7 @@ Konrad Lorenz|ew9l|fkb4|bi:AT|Vienna
 Saint Dominic|95mc|9jzq|us:ES|Caleruega
 Ingrid Bergman|ezle|fih6|na:SE|Stockholm
 Saint Sebastian|=300|28m7|us:FR|Narbonne
-Volodymyr Zelensky|fh6l||po:UA|Kryvyi Rih
+Volodymyr Zelenskyi+volodimir zelenskyi+volodimir selenskyi+volodymyr zelenskyy+zelenskyy+zelenski+zelenskyi+selenskyi|fh6l||po:UA|Kryvyi Rih
 William Harvey|cci6|cytg|le:GB|Folkestone
 Jean-Bédel Bokassa|f152|fmh2|po:CF|Bobangui
 Muhammad al-Idrisi|=1100|=1165|gg:ES|Ceuta
@@ -4382,7 +4382,7 @@ Turgut Özal|f30e|flh2|po:TR|Malatya
 C. V. Raman|es1g|ff5r|fy:IN|Tiruchirappalli
 Julio Cortázar|ezb6|fivy|ki:BE|Ixelles
 Albert Claude|ev2y|fiok|bi:BE|Neufchâteau, Luxembourg Province
-Prince William+Prince William, Duke of Cambridge|fif9||ku:GB|St Mary's Hospital, London
+Prinssi William+Prince William, Duke of Cambridge+prince william|fif9||ku:GB|St Mary's Hospital, London
 Emerson Fittipaldi|f8eu||aj:BR|São Paulo
 Marcelo Rebelo de Sousa|f8z5||po:PT|Lisbon
 Jacob Burckhardt|e86m|eui8|hs:CH|Basel
@@ -14698,7 +14698,7 @@ Adolphus Frederick II+Adolphus Frederick II, Duke of Mecklenburg-Strelitz|cz7f|d
 Karl von Habsburg|fcdq||po:DE|
 Sozomen|=400|=450|hs:|
 Dionne Warwick|f6pz||la:US|
-Alexander Stubb|feez||po:FI|Helsinki
+Alexander Stubb+aleksander stubb+alex stubb|feez||po:FI|Helsinki
 Elizabeth of Denmark, Electress of Brandenburg|bmcz|c62r|pu:DK|
 Jean II+Jean II, Duke of Alençon|b0uq|bjvs|hl:FR|
 Tom Lister Jr.|fbnu|ft9l|na:US|
