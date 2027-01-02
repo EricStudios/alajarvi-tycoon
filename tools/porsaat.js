@@ -1,5 +1,5 @@
 // Porsaanreikien testi: yrittää huijata kylien kassoja ja kertoo, montako minuuttia tuloja kikalla saa. Ajo: node porsaat.js <tallennus.json>
-const p=__dirname+'/../js/';for(const f of['data','maamerkit','quiz','local','quiz2','society','engine','live','crew','kassat','paivat','tasot','rahat','porssi','turva','kausi','loyto','avaus','ilo','kello','kaupat','sisa','saa','varas'])require(p+f+'.js');const G=GAME,D=DATA;let T=1.8e12;G.setClock(()=>T);const fs=require('fs');let bad=0;
+const p=__dirname+'/../js/';for(const f of['data','maamerkit','quiz','local','quiz2','society','engine','live','crew','kassat','paivat','tasot','rahat','porssi','turva','kausi','loyto','avaus','ilo','kello','kaupat','sisa','saa','varas','ykkonen'])require(p+f+'.js');const G=GAME,D=DATA;let T=1.8e12;G.setClock(()=>T);const fs=require('fs');let bad=0;
 const uusi=()=>{const s=G.load(JSON.parse(fs.readFileSync(process.argv[2],'utf8')));T=s.last+1e3;G.touch();G.M();return s};const min=(r,v)=>v/G.mins(1,r),ok=(n,v,raja)=>{const o=v<=raja;if(!o)bad++;console.log(o?'ok  ':'VIKA',n,v.toFixed(2),'min (raja '+raja+')')};
 let S=uusi();const r1=S.reg-2;
 // 1) säästö pienessä kylässä, nosto isossa
