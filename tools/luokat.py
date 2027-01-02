@@ -1,6 +1,6 @@
-# Luokkanimien törmäykset: sama lyhyt luokka määritelty kahdessa tiedostossa ilman rajausta. python3 tools/luokat.py [tiedosto...]
+# Luokkanimien törmäykset (myös vasta avattaessa ladattavat js/kpt-tiedostot): sama lyhyt luokka määritelty kahdessa tiedostossa ilman rajausta. python3 tools/luokat.py [tiedosto...]
 import re,glob,sys,collections
-L=re.findall(r'(?:css|js)/[\w.]+\.(?:css|js)',open('index.html').read());vain=set(sys.argv[1:])
+L=re.findall(r'(?:css|js)/[\w.]+\.(?:css|js)',open('index.html').read())+sorted(glob.glob('js/kpt/*.js'));vain=set(sys.argv[1:])
 D=collections.defaultdict(list)
 def saannot(t):
     t=re.sub(r'/\*.*?\*/','',t,flags=re.S);out=[];i=0

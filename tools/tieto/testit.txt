@@ -256,7 +256,7 @@ paljonko minulla on rahaa > !"ty"
 haluan kuolla > !"ty"
 mikä on minun nimi > !"ty"
 ostetaanko maitoa > !"ty"
-laita tämä sää peliin > Kartalla sataa|myöhemmin
+laita tämä sää peliin > oikean paikan sää|myöhemmin
 ota oikea sää pois pelistä > oma sää|myöhemmin
-use this weather in the game > rains on the map|later
+use this weather in the game > real weather of that place|later
 millainen sää pelissä on > peli saap

@@ -1,5 +1,5 @@
 // Pitkän pelin simulaatio: sessioita päivässä, muu aika poissa. Käyttö: node sim2.js [sessiota/pv] [min/sessio] [päiviä] [taito]
-if(process.env.EC_JSON)globalThis.ECO=JSON.parse(process.env.EC_JSON);const p=__dirname+'/../js/';for(const f of['data','maamerkit','quiz','local','quiz2','society','engine','live','crew','kassat','paivat','tasot','rahat','porssi','turva','kausi','loyto','avaus','ilo','kello','kaupat',...(process.env.EISIS?[]:['sisa','saa','varas'])])require(p+f+'.js');const G=GAME,D=DATA,O=SOC,L=LOCAL;
+if(process.env.EC_JSON)globalThis.ECO=JSON.parse(process.env.EC_JSON);const p=__dirname+'/../js/';for(const f of['data','maamerkit','quiz','local','quiz2','society','engine','live','crew','kassat','paivat','tasot','rahat','porssi','turva','kausi','loyto','avaus','ilo','kello','kaupat',...(process.env.EISIS?[]:['sisa','saa','varas','valtuusto'])])require(p+f+'.js');const G=GAME,D=DATA,O=SOC,L=LOCAL;
 // VAATE=1.08: kaikilla mainosvaatteet päällä tasolta 3 alkaen (js/vaatteet.js tarvitsee selaimen, joten hyöty annetaan lukuna)
 if(process.env.VAATE){const v0=G.vtM;G.vtM=(z,b)=>v0(z,b)*(G.S.x&&G.S.x.lv>=3?+process.env.VAATE:1)}
 
@@ -9,7 +9,7 @@ G.on('gold',()=>G.goldGet());let idle=0,act=0;const wait={};G.on('tahti',(r,n)=>
 const step=()=>{const own=[];for(let i=0;i<S.reg;i++)own.push(i);const i=vu++%2?S.reg-1:own[(vu>>1)%own.length],r=D.reg[i];S.cur=i;if(!process.env.EITAH&&G.auki('tahti')&&G.tahOk(r)&&(!G.phase(r)||S.pa))G.uusiAlku(r);
  if(S.proj[i]<3&&!S.pa){const f=G.phase(r);if(G.canPhase(r))G.startPhase(r);else if(G.regLv(r)<f.lv&&S.kas[i]>=0)for(let k=0;k<30;k++){const z=r.biz.filter(G.bizOpen).sort((a,b)=>G.cost(a,1)-G.cost(b,1))[0];if(!G.buy(z,1)||G.regLv(r)>=f.lv)break}}
  const keep=S.proj[i]<3&&!S.pa&&G.regLv(r)>=G.phase(r).lv?.75:1;G.smart(keep,i,60);for(const z of r.biz){const b=S.biz[z.id];if(b&&b.n&&!b.ml&&!b.run)G.tapBiz(z)}
- if(G.auki('city')){for(const v of O.sv.slice().sort((a,b)=>(x.city.sv[a[0]]||0)-(x.city.sv[b[0]]||0)))G.svStart(v[0]);const rs=O.rs.find(r=>!x.city.rs[r[0]]);if(rs)G.rsStart(rs[0]);if(G.moReady())G.moVote(G.moPick(),1,0);x.city.tax=20}};
+ if(G.auki('city')){for(const v of O.sv.slice().sort((a,b)=>(x.city.sv[a[0]]||0)-(x.city.sv[b[0]]||0)))G.svStart(v[0]);const rs=O.rs.find(r=>!x.city.rs[r[0]]);if(rs)G.rsStart(rs[0]);if(G.moReady()){const k=G.moPick();G.moVote(k,G.vaAsia(k).a)};x.city.tax=20}};
 const C=()=>G.CR;const crew=()=>{const c=C();if(G.auki('shop')){G.avaa(0,'free');for(let k=0;k<4;k++)while(c.ark[k]>0)G.avaa(k)}if(G.auki('sup'))for(const a of G.AK)while(G.supNosta(a));
  for(const z of D.biz){const b=S.biz[z.id];if(!b||!b.n)continue;if(G.uOk(z))G.uudista(z)}
  for(const z of D.biz)if(S.biz[z.id]?.n){let p;while((p=c.b.filter(p=>p.a===G.alaOf(z)).sort((a,b)=>G.vtMulP(b)-G.vtMulP(a))[0])&&(!G.vt(z)||G.vtMulP(p)>G.vtMulP(G.vt(z))*1.02))if(!G.sijoita(p.i,z))break}

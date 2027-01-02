@@ -729,7 +729,7 @@ paljastatko lopun > peli spoileri
 montako tasoa pelissä on > peli spoileri
 kauanko pelin läpäisy kestää > peli spoileri
 mitä teen jos varas tulee > Napauta
-miten saan oikean sään peliin > sääkuvake
+miten saan oikean sään peliin > joka kylässä
 mikä on energian yksikkö > Joule
 what is the biggest animal > blue whale
 capital of norway > Oslo\.
@@ -752,3 +752,11 @@ anna resepti lettuihin > maitoa
 mitä ruokaa tekisin kanasta > Kanapannu
 kuka voittaa vaalit > en tiedä
 herätä mut kello 7 > Asia selvä
+
+## PR 14: valtuusto, myyntiauto ja sääveikkaus
+miten valtuusto toimii > miten Alajärvellä päätettäisiin
+mitä valtuustossa pitää vastata > miten Alajärvellä päätettäisiin
+miten myyntiauto toimii > paras sää
+miten sääveikkaus toimii > kello 12
+how does the sales truck work > best weather
+miten nostan tyytyväisyyttä > palveluja
