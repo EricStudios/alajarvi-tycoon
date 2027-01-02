@@ -760,3 +760,8 @@ miten myyntiauto toimii > paras sää
 miten sääveikkaus toimii > kello 12
 how does the sales truck work > best weather
 miten nostan tyytyväisyyttä > palveluja
+kuka on kylän ykkönen > viidessä lyhyessä kisassa
+miten voitan nestorin > Laatu voittaa hinnan
+miten nopeutan hanketta > talkookahvit
+how do i speed up a project > coffee
+how does the bidding game work > Quality beats price

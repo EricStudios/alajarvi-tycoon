@@ -371,7 +371,7 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - EricStudios-alku: logo kootaan paloista ja väistyy pyyhkäisten.
 - Noin kolmannes radion puheesta ja videomainoksista on oikeasti hyödyllistä. Kaksitoista tietoiskua, joiden lähde lukee lisätiedoissa. Niistä ei osteta mitään.
 
-## PR 14 – valtuusto, jossa on järkeä, ja oikea sää joka kylään
+## PR 14 – valtuusto, jossa on järkeä, ja oikea sää joka kylään (yhdistetty)
 
 **Valtuuston kokous**
 - Vanhat 28 satiiriaihetta ovat poissa. Niihin ei voinut vastata oikein, koska äänestys oli arpa.
@@ -414,11 +414,53 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Vesijumppa: https://www.jarviseudunsanomat.fi/arkisto/2025/04/26/valtuutetut-toivoivat-lisaa-vesijumppaa-muiden-kayttajien-palaute-evaa-toiveen/, Paavolan koulu: https://www.jarviseudunsanomat.fi/arkisto/2024/04/09/paavolan-koulun-suunnitteluun-lisamaararahaa/
 - Pohjahinta: https://www.jarviseudunsanomat.fi/arkisto/2020/04/27/kuntajakoselvitykseen-lahdosta-tapara-aanestys/, Posti: https://yle.fi/a/74-20095525
 
+## PR 15 – peli etenee nopeammin, ja joka kylässä on vastustaja
+
+**Miksi**
+- Tasoilla 5–10 ei tapahtunut tarpeeksi. Simulaatiossa taso 10 tuli vasta 2 tunnin 45 minuutin jälkeen, ja Kurejoen hankkeen kolme vaihetta odottivat oikeaa aikaa 90 min, 5 h ja 10 h. Raha ei ollut este, vaan odottaminen.
+
+**Uusi vauhti (simulaatio, pelaaja ostaa koko ajan järkevästi)**
+
+| | Ennen | Nyt |
+|---|---|---|
+| Taso 10 yhtäjaksoisesti pelaten | noin 2 h 45 min | noin 25–35 min |
+| Kurejoen hankkeet yhteensä | 16,5 h | 51 min |
+| Koko peli, 5 × 8 min päivässä | 53 päivää | noin 10 päivää |
+| Koko peli, 3 × 6 min päivässä | ei mitattu | noin 19 päivää |
+| Koko peli, 2 × 5 min päivässä | ei mitattu | noin 32 päivää |
+
+- Simulaatio pelaa paremmin kuin ihminen, joten oikea pelaaja tarvitsee enemmän aikaa.
+- Hankkeiden kestot ovat kylittäin 1,5–5 min, 6–30 min, 0,5–4 h ja siitä ylöspäin. Pisin yksittäinen vaihe on 36 h. Kesken oleva hanke lyhenee päivityksessä.
+- Tuplaus tulee nyt myös tasoilla 10 ja 150. Kylien hintakertoimet, tasojen kokemusrajat, löytöpaikkojen välit ja palvelujen kestot on mitoitettu uudestaan.
+- Lisää-sivu kertoo tasopalkin alla, mitä seuraavaksi aukeaa.
+
+**Kylän ykkönen**
+- Kurejoelta alkaen joka kylässä on vastustaja, joka voitetaan viidessä lyhyessä kisassa. Kisat: tienauskisa, tasokisa, laatikkojahti ja tarjouskisa. Aukeaa tasolla 6.
+- Voitto nostaa kylän tuloja pysyvästi 10 % ja antaa kokemusta ja kahvia. Kesken oleva hanke nopeutuu. Viides voitto tekee pelaajasta kylän ykkösen.
+- Häviöstä ei mene mitään, ja uusinnan saa heti. Jokainen tappio hidastaa vastustajaa hieman, joten kisaan ei jää jumiin.
+- Tarjouskisassa luvataan hinta, laatu tai vauhti. Jokaisella vastustajalla on tapa, jonka voi oppia. Kun tavan tietää, voittaa 70–98 %, arvaamalla noin puolet.
+- Vastustajat ovat keksittyjä.
+
+**Talkookahvit**
+- Hankkeen ikkunassa voi keittää kahvia talkooväelle. Jokainen kerta lyhentää hanketta 10 %, enintään kolmesti vaihetta kohti.
+
+**Korjattu**
+- Kunta, Seurat, Mökit ja Turvallisuus: nappi venyi ja nimi puristui yhden sanan levyiseksi, kun rahat eivät riittäneet.
+- Tienauskisassa ja laatikkojahdissa esineet tulevat aina näkyvään paikkaan, ja ilmoitukset odottavat kisan loppuun.
+
+**Vertailu muihin peleihin**
+- AdVenture Capitalist: ensimmäinen uusi alku kestää yleensä ”a day or two”: https://adventure-capitalist.fandom.com/wiki/Angel/Hard_Reset
+- Pelin idean oppii noin tunnissa: https://www.sportsplayoffidletycoon.com/best/idle-tycoon-games/
+- Pieni tavoite 30–90 sekunnin välein: https://github.com/sp80808/recording-studio-tycoon/issues/260
+- Seuraava avautuva asia ja matka siihen näkyviin: https://dev.to/idlecultivation/minute-42-notes-from-a-game-pacing-design-pass-with-a-stopwatch-1j6m
+- Tarkkoja minuuttiaikoja muista peleistä ei löytynyt, joten vertailu on suuntaa antava.
+
 ## Ideat jonossa
 - Pörssisähkön hinta ChatKPT:lle. Kokeiltiin, mutta porssisahko.net ei salli hakuja selaimesta (CORS), joten se jätettiin pois.
 - Postikortin voi lähettää kyläläiselle, joka vastaa
 - Oma radiokanava, jonka soittolistan pelaaja kokoaa
 - Kylien välinen talkoohaaste yhteistä tavoitetta varten
+- Mestaruuden jälkeen kylän ykkösen uusintaottelu kerran viikossa
 - Lisää puhelintehtäviä, joissa kaksi soittajaa on eri mieltä
 - Kesän ja syksyn omat tapahtumat, kun vuodenaika vaihtuu
 
@@ -448,6 +490,8 @@ Lukitut näkyvät harmaina tason kanssa, ja palkkion saa kerran päivässä.
 - Nettihaut ovat tiedostossa `js/kpt/netti.js`: `KPTN.tunnista` päättää, mistä haetaan, ja jokaisella lähteellä on oma funktio. Uusi lähde tarvitsee luvan selaimelta (CORS) ja lisenssin, joka sallii käytön. Testivastaukset eivät hae oikeaa nettiä.
 - Oikea sää on tiedostossa `js/oikeasaa.js`. `GAME.saaLuku(aika,alue)` antaa asteet, pilvet, tuulen ja sateen, ja `o` kertoo, onko luku oikea vai pelin oma. `GAME.revo()` on revontulien voimakkuus 0–1. Myyntiauto ja sääveikkaus ovat tiedostossa `js/saatyo.js`.
 - Valtuuston asiat ovat tiedostossa `js/valtuusto.js`. Uusi asia on yksi rivi taulussa `A`. Aja sen jälkeen `node tools/testaa_valtuusto.js`. Tunnusta ei saa muuttaa, koska pöytäkirja viittaa siihen. Oikeaan asiaan tarvitaan lähde, eikä ihmisten nimiä mainita.
+- Kylän ykkönen ja talkookahvit ovat tiedostossa `js/ykkonen.js`. Vastustajan tapa on funktio `ta`, ja se valitsee ennen kuin pelaajan valintaa katsotaan. Aja muutosten jälkeen `node tools/testaa_kisat.js`.
+- Pelin vauhti: hintakertoimet, tuplaukset ja hankkeiden kestot `js/data.js`, tasojen kokemusrajat `js/ilo.js`, löytöpaikat `js/loyto.js`. Mittaa muutokset: `node tools/alkusim.js 120 3` (ensimmäiset tunnit, 3 s välein yksi teko) ja `node tools/sim2.js 5 8 40` (5 × 8 min päivässä, 40 päivää).
 - Puhelinpelit ovat tiedostossa `js/puhpelit.js`. Yhteinen runko antaa pelille olion `o`: pisteet `add`, hiukkaset `fx`, teksti `fl`, tärinä `sh` ja loppu `end`. Kappaleet tekee `tools/make_pelimusa.py`. Maailmat (taivas, maasto, ilma, hatut) piirtää `js/maailmat.js`: `o.w` on maailman numero 0–5, ja `o.taso()` siirtyy seuraavaan.
 - Kylän ennätykset ja maailmojen taustakuvat ovat tiedostossa `js/ennatys.js`. Kilpailijoiden tulokset lasketaan tähtien rajoista, joten ne muuttuvat, jos rajat muuttuvat.
 - Ei rakennusvaihetta: `index.html` lataa tiedostot `js/`-kansiosta järjestyksessä.

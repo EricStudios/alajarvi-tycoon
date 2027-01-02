@@ -2,7 +2,7 @@
 // laskemalla, päättelemällä, kalenterista tai kauppiaan taustoista. Tulos on aina sama, vaikka pelin lataisi uudestaan. Kaikki kauppiaat ovat keksittyjä
 (function(g){
 const G=g.GAME,D=g.DATA,S=()=>G.S,X=()=>G.S.x,now=()=>G.now(),R=Math.random,pick=a=>a[R()*a.length|0],va=(a,b)=>a+(R()*(b-a+1)|0),PAIV=12,AUKI=4;
-G.UN.kaup=['Kauppiaat','handshake',6];
+G.UN.kaup=['Kauppiaat','handshake',11];
 // ---------- kauppiaat: [tunnus, nimi, esittely, lähisukulainen] ----------
 const KA=G.KAU=[
 ['kRane','Romu-Rane','Ostaa ja myy kaikkea, mikä ei ehdi karkuun. Peräkärry on aina täynnä.','Rane on kiltti poika. Ollut aina.'],
