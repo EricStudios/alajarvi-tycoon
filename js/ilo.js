@@ -1,13 +1,13 @@
 // Ilon rytmi: alku etenee nopeasti, yllätyksiä tulee itsestään, jokainen taso antaa valita kortin, ja suosittelusta saa kanta-asiakkaita
 (function(g){
 const G=g.GAME,D=g.DATA,S=()=>G.S,X=()=>G.S.x,R=Math.random,now=()=>G.now(),pick=a=>a[R()*a.length|0];
-// ---------- tasot: ensimmäiset kymmenen tulevat reippaasti ----------
-const NE=[0,45,105,180,270,360,450,560,700,880,1120,1480,1900],n0=G.need;G.need=l=>l<NE.length?NE[l]:n0(l);
+// ---------- tasot: ensimmäiset viisitoista tulevat reippaasti, noin tunnissa taso 10 ----------
+const NE=[0,45,95,150,200,245,290,335,375,405,430,455,490,540,610];G.need=l=>l<NE.length?NE[l]:Math.round(610+125*Math.pow(l-14,1.3));
 const ilo=G.ilo=()=>X().ilo||={t:35,n:0,v:'',k:0,kv:null,pb:{},jas:[]};
 // ---------- alun tehtävät: pieniä ja tiheästi. Uudet ovat listan lopussa, jotta vanhat tallennukset pysyvät ehjinä ----------
 const Q=(t,m,n,k,go)=>({t,m,n,k,go}),nq=G.quests.length;
-G.quests.push(Q('Sali tasolle 10','lv:sali',10,3,'b:sali'),Q('Avaa Mansikkatila','lv:mansikka',1,4,'b:mansikka'),Q('Valitse tasokortti','kortti',1,4,'kortit'),Q('Palkkaa 3 työntekijää','mgr',3,5,'mgr'),Q('Kuuntele yksi huhu: totta vai ei?','rumor',1,4,'huhu'),Q('Avaa Saukon korjaamo','lv:korjaamo',1,5,'b:korjaamo'),Q('Suosittele omaa paikkaasi kyläläiselle','suos',1,6,'map'),Q('Mansikkatila tasolle 25','lv:mansikka',25,5,'b:mansikka'),Q('Avaa radio','radioN',1,5,'radio'),Q('Saukonkylän sali tasolle 50','lv:sali',50,6,'b:sali'),Q('Osta lippu tapahtumaan','lippu',1,8,'liput'),Q('Avaa Kurejoen toinen paikka','lv:mehu',1,6,'b:mehu'),Q('Vastaa yhteen puheluun','call',1,6,'phone'));
-const J=[0,1,2,3,nq,5,nq+1,nq+2,nq+3,nq+4,nq+5,6,4,nq+6,nq+7,nq+8,7,8,nq+9,nq+10,19,9,10,nq+11,nq+12];for(let i=0;i<nq;i++)if(!J.includes(i))J.push(i);G.qJ=J;
+G.quests.push(Q('Sali tasolle 10','lv:sali',10,3,'b:sali'),Q('Avaa Mansikkatila','lv:mansikka',1,4,'b:mansikka'),Q('Valitse tasokortti','kortti',1,4,'kortit'),Q('Palkkaa 3 työntekijää','mgr',3,5,'mgr'),Q('Kuuntele yksi huhu: totta vai ei?','rumor',1,4,'huhu'),Q('Avaa Saukon korjaamo','lv:korjaamo',1,5,'b:korjaamo'),Q('Suosittele omaa paikkaasi kyläläiselle','suos',1,6,'map'),Q('Mansikkatila tasolle 25','lv:mansikka',25,5,'b:mansikka'),Q('Avaa radio','radioN',1,5,'radio'),Q('Saukonkylän sali tasolle 50','lv:sali',50,6,'b:sali'),Q('Osta lippu tapahtumaan','lippu',1,8,'liput'),Q('Avaa Kurejoen toinen paikka','lv:mehu',1,6,'b:mehu'),Q('Vastaa yhteen puheluun','call',1,6,'phone'),Q('Voita kisa Kurejoen ykköstä vastaan','ykV',1,8,'yk'),Q('Keitä talkookahvit hankkeelle','talko',1,6,'talko'),Q('Voita Kurejoen ykkönen','ykK1',5,12,'yk'));
+const J=[0,1,2,3,nq,5,nq+1,nq+2,nq+3,nq+4,nq+5,6,4,nq+6,nq+7,nq+8,7,8,nq+9,nq+10,19,9,nq+13,nq+14,10,nq+11,nq+12,nq+15];for(let i=0;i<nq;i++)if(!J.includes(i))J.push(i);G.qJ=J;
 // ---------- paikan hetkellinen vauhti ja kanta-asiakkaat ----------
 const v0=G.vtTmp;G.vtTmp=z=>{const o=ilo(),t=now(),p=o.pb[z.id];let k=v0?v0(z):1;if(p&&p.e>t)k*=p.x;for(const j of o.jas)if(j.b===z.id&&j.e>t)k*=1.15;return k};
 G.jasN=id=>{const t=now();return ilo().jas.filter(j=>j.b===id&&j.e>t).length};
@@ -42,7 +42,7 @@ hanke:[14,()=>!!S().pa&&S().pa.end-now()>4*6e4,g=>[`Hanke ${g?40:15} min nopeamm
 pussi:[8,()=>G.auki('album'),g=>[(g?4:2)+' tarrapussia','ticket'],g=>{S().packs+=g?4:2;return'Pussit odottavat'}],
 arkku:[7,()=>G.auki('shop'),g=>[g?'Kapioarkku':'Työkalupakki',g?'wrapped-gift':'toolbox'],g=>{G.CR.ark[g?2:1]++;return'Avaa se kaupassa'}]};
 G.on('level',l=>{const o=ilo();o.k=Math.min(8,(o.k||0)+1)});
-G.on('mile',()=>X()&&G.addXp(5));G.on('loyto',()=>G.addXp(8));
+G.on('mile',(z,n)=>X()&&G.addXp(n>=200?14:n>=100?12:n>=50?9:7));G.on('loyto',()=>G.addXp(20));
 G.kortit=()=>{const o=ilo();if(!(o.k>0))return null;if(!o.kv||!o.kv.every(q=>KO[q[0]]&&KO[q[0]][1]()&&(!q[1]||S().biz[q[1]]?.n))){const L=Object.keys(KO).filter(k=>KO[k][1]()),v=[];while(v.length<3&&L.length){let s=L.reduce((s,k)=>s+KO[k][0],0)*R();const i=L.findIndex(k=>(s-=KO[k][0])<=0),k=L.splice(Math.max(0,i),1)[0],z=k==='x3'||k==='tasot'?paras()[Math.min(paras().length-1,R()*3|0)]:null;v.push([k,z?z.id:0,R()<.12?1:0])}o.kv=v}return o.kv.map(q=>{const z=q[1]&&D.bi[q[1]],[n,ic,a]=KO[q[0]][2](q[2],z);return{n,ic,a:a||'',g:q[2],id:q[1]}})};
 G.korOta=i=>{const L=G.kortit();if(!L||!L[i])return null;const o=ilo(),q=o.kv[i],t=KO[q[0]][3](q[2],q[1]&&D.bi[q[1]]);o.k--;o.kv=null;G.inc('kortti');G.touch();return{...L[i],t}};
 })(globalThis);

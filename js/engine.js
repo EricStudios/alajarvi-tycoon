@@ -34,7 +34,7 @@ function calc(){const t=now();S.buff=S.buff.filter(b=>b.end>t);
  M.off=cl(.5+tv('off')+lv('off')+RS('off')+(G.CR&&G.CR.ura>=5?.2:0),0,2);M.offCap=(10+(S.tree.yo||0)*2+(G.et?G.et('yo'):0))*3600;M.proj=Math.min(.08,tv('proj')+lv('proj'));M.event=1+lv('event')+RS('event');M.kasi=G.CR&&G.CR.ura>=1?1.2:1;M.vote=1+lv('votes');M.slots=3+(S.tree.jory||0)+(G.CR&&G.CR.ura>=4?1:0);
  const Q=M.r=D.reg.map((r,i)=>({man:0,man0:0,yo:0,full:0,t:Math.pow(2,S.tah[i]||0)}));let ts=0;for(const q of S.tah)ts+=q;M.all*=1+.02*ts;M.biz={};M.biz0={};M.cf={};
  for(const z of D.biz){const b=S.biz[z.id];M.cf[z.id]=G.vtCost?G.vtCost(z):1;if(!b||!b.n){M.biz[z.id]=M.biz0[z.id]=0;continue}
-  let v=b.n*z.ips*G.mile(b.n)*Math.pow(EC.upX,b.up||0)*(1+.25*Math.max(0,(b.ml||0)-1))*(z.r<5?M.alaj:M.naap)*(1+.5*(S.proj[z.r]||0));
+  let v=b.n*z.ips*G.mile(b.n)*Math.pow(EC.upX,b.up||0)*(1+.25*Math.max(0,(b.ml||0)-1))*(z.r<5?M.alaj:M.naap)*(1+.5*(S.proj[z.r]||0))*(G.ykX?G.ykX(z.r):1);
   const rl=lv('reg'+z.r);if(rl)v*=1+rl;if(G.vtM)v*=G.vtM(z,b);const q=Q[z.r];v*=M.all*q.t;M.biz0[z.id]=v;if(b.ml){q.man0+=v;if(G.vtYo)q.yo+=v*G.vtYo(z)}
   if(S.boost&&S.boost.id===z.id&&S.boost.end>t)v*=3;if(G.vtTmp)v*=G.vtTmp(z);v*=M.buff;M.biz[z.id]=v;q.full+=v;if(b.ml)q.man+=v}
 

@@ -6,28 +6,28 @@ const D=g.DATA={};
 D.reg=[
 {id:'saukonkyla',n:'Saukonkylä',in:'Saukonkylässä',b:[23.68867,62.92743,23.79933,62.99457],c:'#c44b35',tag:'Kylä, josta kaikki alkaa',
  intro:'Taskussa on muutama euro, rasvakattila kuumenee ja koko kylä tuoksuu munkille. Tästä alkaa matka, jonka päässä Alajärvi on Suomen pääkaupunki.',
- pn:'Saukonkylän sali 2.0',pi:'classical-building',ph:[['Talkoot salin pihalla',2.5,400],['Uusi lava ja äänentoisto',7,700],['Avajaisillat',13,1100]]},
+ pn:'Saukonkylän sali 2.0',pi:'classical-building',ph:[['Talkoot salin pihalla',1.5,400],['Uusi lava ja äänentoisto',3,700],['Avajaisillat',5,1100]]},
 {id:'kurejoki',n:'Kurejoki',in:'Kurejoella',b:[23.61478,62.96644,23.76522,63.05756],c:'#d98b2b',tag:'Peltoja, puutarhoja ja JAMI',
  intro:'Joki virtaa Alajärvestä Lappajärveen, ja sen varrella kasvaa kaikki. Täällä opit, että hevosvoimia on monenlaisia.',
- pn:'Kurejoen suurnavetta',pi:'cow',ph:[['Kaavoitus ja maansiirto',90,900],['Runko pystyyn',300,1500],['Robottilypsy käyntiin',600,2600]]},
+ pn:'Kurejoen suurnavetta',pi:'cow',ph:[['Kaavoitus ja maansiirto',6,900],['Runko pystyyn',15,1500],['Robottilypsy käyntiin',30,2600]]},
 {id:'keskusta',n:'Alajärven keskusta',ly:'Keskusta',in:'Alajärven keskustassa',b:[23.77987,62.98252,23.84913,63.02448],c:'#2b8aa8',tag:'Aaltojen kaupunki',
  intro:'Kitro kohisee, Pysäkillä soi ja Järvikadulla paistuu Alajärvi-pizza. Nyt tehdään isoa bisnestä.',
- pn:'Aalto-torni',pi:'tokyo-tower',ph:[['Arkkitehtikilpailu',600,2500],['Perustukset järven rantaan',1200,4500],['Torni valmistuu',2160,8000]]},
+ pn:'Aalto-torni',pi:'tokyo-tower',ph:[['Arkkitehtikilpailu',30,2500],['Perustukset järven rantaan',90,4500],['Torni valmistuu',240,8000]]},
 {id:'hoisko',n:'Hoisko ja Luoma-aho',ly:'Hoisko',in:'Hoiskossa ja Luoma-aholla',b:[23.80956,63.01763,23.93644,63.09437],c:'#6a7d8c',tag:'Tehtaita ja tanssilavoja',
  intro:'Pohjoisessa puretaan rekkoja päivät ja tanssitaan illat. Kraatterin reuna häämöttää horisontissa.',
- pn:'Kraatterin luotijuna-asema',pi:'locomotive',ph:[['Ratalinja kartalle',1152,6000],['Kiskot ja sillat',2016,10000],['Ensimmäinen juna Helsinkiin',3456,16000]]},
+ pn:'Kraatterin luotijuna-asema',pi:'locomotive',ph:[['Ratalinja kartalle',180,6000],['Kiskot ja sillat',480,10000],['Ensimmäinen juna Helsinkiin',900,16000]]},
 {id:'lehtimaki',n:'Lehtimäki',in:'Lehtimäellä',b:[23.84231,62.75744,23.99169,62.84856],c:'#4f7fb8',tag:'Lakeuden Lappi',
  intro:'Lumi tulee tänne ensimmäisenä. Valkealammella hiihdetään, saunotaan ja lasketaan rahaa villasukat jalassa.',
- pn:'Lakeuden Lapin hiihtokeskus',pi:'skis',ph:[['Lumitykit ja ladut',1555,12000],['Gondolihissi Suokonmäelle',2851,20000],['Maailmancupin avaus',4406,32000]]},
+ pn:'Lakeuden Lapin hiihtokeskus',pi:'skis',ph:[['Lumitykit ja ladut',300,12000],['Gondolihissi Suokonmäelle',840,20000],['Maailmancupin avaus',1440,32000]]},
 {id:'kivijarvi',n:'Kivijärvi',in:'Kivijärvellä',b:[25.01839,63.09083,25.14161,63.16517],c:'#1f7f86',tag:'Kukkoja ja mökkejä',
  intro:'Täällä kirkon paikan päätti kukko. Laiturilla ei ole kiire, mutta mökkikauppa käy.',
- pn:'Kelluva kukkokylpylä',pi:'rooster',ph:[['Ponttonit vesille',2074,22000],['Saunalautat ja altaat',3629,34000],['Kukon kiekaisu',5702,52000]]},
+ pn:'Kelluva kukkokylpylä',pi:'rooster',ph:[['Ponttonit vesille',480,22000],['Saunalautat ja altaat',1080,34000],['Kukon kiekaisu',1440,52000]]},
 {id:'alavus',n:'Alavus ja Tuuri',ly:'Alavus',in:'Alavudella ja Tuurissa',b:[23.59484,62.54844,23.74316,62.63956],c:'#e0a21b',tag:'Leipää ja onnea',
  intro:'Nallenpesän uunista tulee pullaa ja Tuurin kultainen hevosenkenkä kiiltää. Nyt käydään kauppaa isolla vaihteella.',
- pn:'Maailman suurin kyläkauppa',pi:'shopping-bags',ph:[['Parkkipaikka miljoonalle autolle',2520,38000],['Hevosenkenkä avaruuteen näkyväksi',4536,56000],['Kaikkien aikojen avajaiset',7056,82000]]},
+ pn:'Maailman suurin kyläkauppa',pi:'shopping-bags',ph:[['Parkkipaikka miljoonalle autolle',600,38000],['Hevosenkenkä avaruuteen näkyväksi',1440,56000],['Kaikkien aikojen avajaiset',1800,82000]]},
 {id:'seinajoki',n:'Seinäjoki',in:'Seinäjoella',b:[22.78097,62.74763,22.88703,62.81237],c:'#a32d4c',tag:'Lakeuden suurkaupunki',
  intro:'Lakeuden Risti, tango ja rock. Kun Seinäjoki on puolellasi, koko Suomi kuuntelee.',
- pn:'Pääkaupunkihaku',pi:'crown',ph:[['Maakunnan yhteinen rintama',10368,75000],['Eduskuntatalo Alajärvelle',13824,125000],['Kansanäänestys',17280,0]]}];
+ pn:'Pääkaupunkihaku',pi:'crown',ph:[['Maakunnan yhteinen rintama',900,75000],['Eduskuntatalo Alajärvelle',1800,125000],['Kansanäänestys',2160,0]]}];
 D.goal=700000;D.startPop=9002;
 // ---------- YRITYKSET ---------- [id, nimi, lon, lat, ikoni, rakennustyyppi, väri, tuote, johtajan nimi, hahmo]
 const B=[
@@ -90,11 +90,11 @@ const B=[
 ['risti','Lakeuden Risti',22.8453,62.7868,'church','church','#f2efe6','vierailijaa','Suntio Sointu','sointu']];
 const cnt=[7,7,8,7,7,7,7,7];let k=0;D.biz=[];D.bi={};
 // Taloussäädöt (tools/sim.js mittaa näillä pelin keston)
-const E=D.eco=Object.assign({c0:[4,60,900,1.5e4,2.5e5,4e6,6e7,1e9],kr:[1,20,600,2e4,2.5e5,1.5e6,1e7,5e7],vr:.35,ve:.01,v0:9,ta:[10,1.5],ratio:[6,7.5,8.5,9.5,10.5,11.5,12.5,13.5],jump:6,pay0:10,pp:2.2,payG:1.14,g0:1.15,g1:.012,g2:.002,mile:[25,50,100,200,300,400,500,600,700,800,900,1000],mileX:2,upLv:[5,20,50,100,175],upC:[20,900,9e4,8e7,5e12],upX:2.2,mgr:24,cycle:[[4,8,14,22,35,60,100,150],[8,16,28,45,75,130,240,600],[4,9,18,35,75,180,600,2700],[6,14,30,70,180,480,1800,9000],[8,20,50,130,360,1200,5400,25200],[10,30,80,240,720,2700,10800,50400],[14,45,140,480,1500,5400,21600,93600],[20,70,240,900,3600,14400,50400,144000]],ph:[[1,10,60],[1.5,120,1.2e4],[1.5,250,6e4]]},g.ECO||{});
+const E=D.eco=Object.assign({c0:[4,60,900,1.5e4,2.5e5,4e6,6e7,1e9],kr:[1,6,150,1e4,2e5,1.5e6,1e7,5e7],vr:.35,ve:.01,v0:9,ta:[10,1.5],ratio:[6,7.5,8.5,9.5,10.5,11.5,12.5,13.5],jump:6,pay0:10,pp:2.2,payG:1.14,g0:1.15,g1:.012,g2:.002,mile:[10,25,50,100,150,200,300,400,500,600,700,800,900,1000],mileX:2,upLv:[5,20,50,100,175],upC:[20,900,9e4,8e7,5e12],upX:2.2,mgr:24,cycle:[[4,8,14,22,35,60,100,150],[8,16,28,45,75,130,240,600],[4,9,18,35,75,180,600,2700],[6,14,30,70,180,480,1800,9000],[8,20,50,130,360,1200,5400,25200],[10,30,80,240,720,2700,10800,50400],[14,45,140,480,1500,5400,21600,93600],[20,70,240,900,3600,14400,50400,144000]],ph:[[1,10,60],[1,8,50],[1.5,80,3e3],[1.5,250,3e4],[1.5,250,6e4]]},g.ECO||{});
 D.reg.forEach((r,ri)=>{let c=r.c0=E.c0[ri];r.i=ri;r.biz=[];for(let j=0;j<cnt[ri];j++,k++){const a=B[k];if(j)c*=E.ratio[ri];
  const z={k,id:a[0],n:a[1],lon:a[2],lat:a[3],ic:a[4],t:a[5],c:a[6],pr:a[7],mn:a[8],ma:a[9],r:ri,j,cost:c,g:E.g0+E.g1*(j%4)+E.g2*ri,ips:c/(E.pay0*E.kr[ri]*Math.pow(j+1,E.pp)*Math.pow(E.payG,j)),T:E.cycle[ri][j]};
  z.x=(z.lon-r.b[0])/(r.b[2]-r.b[0]);z.y=(r.b[3]-z.lat)/(r.b[3]-r.b[1]);D.biz.push(z);D.bi[z.id]=z;r.biz.push(z)}
- r.cv=c;r.hr=ri?r.biz[Math.min(3,cnt[ri]-1)].cost/900:0;r.phCost=E.ph[Math.min(2,ri)].map(q=>q*c);r.phLv=ri?[cnt[ri]*6,cnt[ri]*18,cnt[ri]*32]:[60,130,210]});
+ r.cv=c;r.hr=ri?r.biz[Math.min(3,cnt[ri]-1)].cost/900:0;r.phCost=E.ph[Math.min(E.ph.length-1,ri)].map(q=>q*c);r.phLv=ri?[cnt[ri]*6,cnt[ri]*18,cnt[ri]*32]:[60,130,210]});
 const UP={ // päivitysten nimet rakennustyypeittäin
 cart:['Isompi rasvakattila','Vaaleanpunainen kuorrute','Kylän paras kahvi','Munkkidrone','Kultainen munkki'],
 def:['Kunnon opaste','Uudet työvälineet','Paikallislehden juttu','Automaatio','Maailmanmaine'],

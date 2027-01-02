@@ -20,7 +20,7 @@ G.svSum=()=>O.sv.reduce((s,v)=>s+(x.city.sv[v[0]]||0),0);
 G.mul=()=>{const l=x.loc;const loc=1+cnt(l.w)*.005+cnt(l.f)*.01+cnt(l.n)*.008+cnt(l.r)*.003+cnt(l.p)*.01+cnt(l.c)*.01,lv=1+(x.lv-1)*.02,sv=1+G.svSum()*.02,md=.8+x.city.mood*.004,tx=1+(x.city.tax-20)*.02,vr=1+x.hy.v/100;return{loc,lv,vr,city:sv*md*tx*(1+rs('all')),all:loc*lv*vr*sv*md*tx*(1+rs('all'))}};
 G.moodT=()=>cl(46+G.svSum()*.32+rs('mood')*1.2-(x.city.tax-20)*3.6+x.city.dr+Math.min(8,G.maineLv()*.8),5,100);
 // ---------- kunta: palvelut ja kehityshankkeet oikeassa ajassa ----------
-G.svDur=l=>4*Math.pow(1.8,l)*60;G.svCost=l=>G.mins(1.5+l*2.2);G.svMax=12;G.slots=()=>2+(x.lv>=20?1:0);
+G.svDur=l=>3.5*Math.pow(1.66,l)*60;G.svCost=l=>G.mins(1.5+l*2.2);G.svMax=12;G.slots=()=>2+(x.lv>=20?1:0);
 G.svStart=id=>{const l=x.city.sv[id]||0,b=x.city.bl;if(l>=G.svMax||b.length>=G.slots()||b.some(q=>q.id===id)||!G.pay(G.svCost(l)))return false;const t=now();b.push({id,s:t,end:t+G.svDur(l)*1000});return true};
 G.rsStart=id=>{const r=O.rs.find(r=>r[0]===id);if(x.city.rb||x.city.rs[id]||!r||!G.pay(G.minsC(2+r[2]*.5)))return false;const t=now();x.city.rb={id,s:t,end:t+r[2]*3600e3};return true};
 const cityDone=()=>{const t=now(),c=x.city;for(let i=c.bl.length-1;i>=0;i--)if(c.bl[i].end<=t){const id=c.bl[i].id;c.bl.splice(i,1);c.sv[id]=(c.sv[id]||0)+1;G.inc('svc');G.addKahvi(2+c.sv[id],1);G.touch();G.emit('svc',O.sv.find(v=>v[0]===id),c.sv[id])}if(c.rb&&c.rb.end<=t){const id=c.rb.id;c.rs[id]=1;c.rb=null;G.inc('rs');S.packs++;G.addKahvi(12,1);G.touch();G.emit('rs',O.rs.find(r=>r[0]===id))}};
